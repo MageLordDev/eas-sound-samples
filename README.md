@@ -49,3 +49,16 @@ print(c4["midi"])           # 60
 ## License
 
 MIT (same as original)
+
+## Additional Instruments (Orchestra Samples)
+
+The `instruments/` folder contains Philharmonia-style multi-sample libraries for:
+
+- banjo, bass clarinet, bassoon, cello, clarinet
+- contrabassoon, double bass, flute, guitar, mandolin
+- oboe, percussion, saxophone, trombone, trumpet
+- viola, violin
+
+Each instrument is provided as a separate `.zip`.  
+See `instruments/notes.json` for the full mapping of note → sample files (including dynamics, duration and articulation).
+
