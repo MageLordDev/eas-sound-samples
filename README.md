@@ -1,64 +1,31 @@
-# Piano Sound Samples (Standardized)
+# Piano & Multi-Instrument Sound Samples
 
-Standardized collection of piano 88-key sound samples with staff and keyboard images.
+Standardized free sample collection for music production, games, and learning.
 
-**Original source:** [Leethring/piano-sound-samples](https://github.com/Leethring/piano-sound-samples) (MIT License)
+## Contents
 
-## Changes in this version
+### Piano
+- `samples/piano/` – 88-key piano (A0–C8) with staff & keyboard images  
+- Root `notes.json` – full note → file mapping + MIDI numbers
 
-- File names converted to **Scientific Pitch Notation** (A0 – C8)
-- Sharps use `#` (e.g. `C#4`), flats use `b` (e.g. `Db4`)
-- All sample paths collected in `notes.json`
-- Organized under `samples/piano/`
-- Instrument name standardized as "Acoustic Grand Piano" / "piano"
+### Orchestra / Band instruments
+- `instruments/` – 17 instruments (violin, viola, cello, winds, brass, guitar, percussion…) as individual zips  
+- `instruments/notes.json` – detailed mapping (note, dynamics, articulation)
 
-## Structure
+### Additional free libraries
+- `external/meta-open-sound/` – Meta Nylon & Steel Guitar (OGG previews, CC0)
+- See **[ATTRIBUTIONS.md](ATTRIBUTIONS.md)** for full list of sources, licenses and download links:
+  - Karoryfer Samples (finger/picked/character basses, etc.)
+  - FreePats (clean & distorted electric guitar, acoustic guitar – SFZ/SF2/WAV)
+  - VCSL – Versilian Community Sample Library (large CC0 orchestral/world set)
+  - Meta Open Sound full WAV releases
 
-```
-samples/piano/
-  A0.mp3          # audio
-  A0.png          # staff (MuseScore)
-  A0.jpg          # keyboard screenshot (when available)
-  A0.mscz         # MuseScore source
-  ...
-notes.json        # complete mapping of every note → file paths + MIDI number
-```
-
-## notes.json
-
-Contains for each note:
-
-- `note` – standard name (A0, C#4, Bb3, …)
-- `midi` – MIDI note number
-- `original` – original filename base from the source repo
-- `files` – relative paths for available extensions (mp3, png, jpg, mscz)
-
-## Usage example
-
-```python
-import json
-with open("notes.json") as f:
-    data = json.load(f)
-
-# Get middle C
-c4 = next(n for n in data["notes"] if n["note"] == "C4")
-print(c4["files"]["mp3"])   # samples/piano/C4.mp3
-print(c4["midi"])           # 60
-```
+## Naming
+Scientific Pitch Notation (A0–C8). Sharps = `#`, flats = `b`.
 
 ## License
+Individual folders keep their original licenses (MIT, CC0, etc.).  
+See ATTRIBUTIONS.md for details.
 
-MIT (same as original)
-
-## Additional Instruments (Orchestra Samples)
-
-The `instruments/` folder contains Philharmonia-style multi-sample libraries for:
-
-- banjo, bass clarinet, bassoon, cello, clarinet
-- contrabassoon, double bass, flute, guitar, mandolin
-- oboe, percussion, saxophone, trombone, trumpet
-- viola, violin
-
-Each instrument is provided as a separate `.zip`.  
-See `instruments/notes.json` for the full mapping of note → sample files (including dynamics, duration and articulation).
-
+## Credits
+All original authors retained. This repo only reorganizes and attributes.
