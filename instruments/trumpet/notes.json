@@ -1,0 +1,2523 @@
+{
+  "instrument": "trumpet",
+  "name": "trumpet",
+  "zip": "trumpet.zip",
+  "total_samples": 485,
+  "notes": {
+    "A#2": [
+      {
+        "file": "trumpet_As2_long_pianissimo_normal.mp3",
+        "size": 34701,
+        "path_in_zip": "trumpet_As2_long_pianissimo_normal.mp3"
+      }
+    ],
+    "A#3": [
+      {
+        "file": "trumpet_As3_025_forte_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_As3_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_025_fortissimo_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_As3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_025_pianissimo_normal.mp3",
+        "size": 7952,
+        "path_in_zip": "trumpet_As3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_05_forte_normal.mp3",
+        "size": 11297,
+        "path_in_zip": "trumpet_As3_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_05_fortissimo_normal.mp3",
+        "size": 9834,
+        "path_in_zip": "trumpet_As3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_05_pianissimo_normal.mp3",
+        "size": 11505,
+        "path_in_zip": "trumpet_As3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_15_fortissimo_normal.mp3",
+        "size": 20074,
+        "path_in_zip": "trumpet_As3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_15_pianissimo_normal.mp3",
+        "size": 22371,
+        "path_in_zip": "trumpet_As3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_1_forte_normal.mp3",
+        "size": 21537,
+        "path_in_zip": "trumpet_As3_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_1_fortissimo_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_As3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_1_pianissimo_normal.mp3",
+        "size": 14221,
+        "path_in_zip": "trumpet_As3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_long_forte_normal.mp3",
+        "size": 18193,
+        "path_in_zip": "trumpet_As3_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_long_mezzo-piano_normal.mp3",
+        "size": 14431,
+        "path_in_zip": "trumpet_As3_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_long_pianissimo_normal.mp3",
+        "size": 12341,
+        "path_in_zip": "trumpet_As3_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_long_piano_normal.mp3",
+        "size": 14849,
+        "path_in_zip": "trumpet_As3_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_As3_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 75453,
+        "path_in_zip": "trumpet_As3_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "trumpet_As3_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 97605,
+        "path_in_zip": "trumpet_As3_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "trumpet_As3_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 80887,
+        "path_in_zip": "trumpet_As3_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "trumpet_As3_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 93844,
+        "path_in_zip": "trumpet_As3_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "trumpet_As3_phrase_mezzo-forte_staccato.mp3",
+        "size": 86111,
+        "path_in_zip": "trumpet_As3_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "trumpet_As3_phrase_mezzo-forte_tenuto.mp3",
+        "size": 108890,
+        "path_in_zip": "trumpet_As3_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "trumpet_As3_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 96351,
+        "path_in_zip": "trumpet_As3_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "trumpet_As3_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 104084,
+        "path_in_zip": "trumpet_As3_phrase_mezzo-forte_triple-tonguing.mp3"
+      }
+    ],
+    "A#4": [
+      {
+        "file": "trumpet_As4_025_forte_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_As4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_025_fortissimo_normal.mp3",
+        "size": 8371,
+        "path_in_zip": "trumpet_As4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_025_pianissimo_normal.mp3",
+        "size": 7952,
+        "path_in_zip": "trumpet_As4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_05_forte_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_As4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_05_fortissimo_normal.mp3",
+        "size": 10670,
+        "path_in_zip": "trumpet_As4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_05_pianissimo_normal.mp3",
+        "size": 11505,
+        "path_in_zip": "trumpet_As4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_15_forte_normal.mp3",
+        "size": 22164,
+        "path_in_zip": "trumpet_As4_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_15_fortissimo_normal.mp3",
+        "size": 23208,
+        "path_in_zip": "trumpet_As4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_15_pianissimo_normal.mp3",
+        "size": 23626,
+        "path_in_zip": "trumpet_As4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_1_fortissimo_normal.mp3",
+        "size": 12759,
+        "path_in_zip": "trumpet_As4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_1_pianissimo_normal.mp3",
+        "size": 15057,
+        "path_in_zip": "trumpet_As4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 83395,
+        "path_in_zip": "trumpet_As4_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "trumpet_As4_phrase_mezzo-forte_normal.mp3",
+        "size": 20283,
+        "path_in_zip": "trumpet_As4_phrase_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As4_phrase_mezzo-forte_staccato.mp3",
+        "size": 97396,
+        "path_in_zip": "trumpet_As4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "trumpet_As4_very-long_fortissimo_normal.mp3",
+        "size": 17984,
+        "path_in_zip": "trumpet_As4_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "A#5": [
+      {
+        "file": "trumpet_As5_025_forte_normal.mp3",
+        "size": 7535,
+        "path_in_zip": "trumpet_As5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_025_mezzo-forte_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_As5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_05_forte_normal.mp3",
+        "size": 10043,
+        "path_in_zip": "trumpet_As5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_05_mezzo-forte_normal.mp3",
+        "size": 9834,
+        "path_in_zip": "trumpet_As5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_15_forte_normal.mp3",
+        "size": 18820,
+        "path_in_zip": "trumpet_As5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_15_pianissimo_normal.mp3",
+        "size": 23835,
+        "path_in_zip": "trumpet_As5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_1_forte_normal.mp3",
+        "size": 20701,
+        "path_in_zip": "trumpet_As5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_1_pianissimo_normal.mp3",
+        "size": 13177,
+        "path_in_zip": "trumpet_As5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_long_forte_normal.mp3",
+        "size": 14849,
+        "path_in_zip": "trumpet_As5_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_long_mezzo-piano_normal.mp3",
+        "size": 13596,
+        "path_in_zip": "trumpet_As5_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_long_pianissimo_normal.mp3",
+        "size": 18820,
+        "path_in_zip": "trumpet_As5_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_long_piano_normal.mp3",
+        "size": 14013,
+        "path_in_zip": "trumpet_As5_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_As5_very-long_fortissimo_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_As5_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "A2": [
+      {
+        "file": "trumpet_A2_long_pianissimo_normal.mp3",
+        "size": 21954,
+        "path_in_zip": "trumpet_A2_long_pianissimo_normal.mp3"
+      }
+    ],
+    "A3": [
+      {
+        "file": "trumpet_A3_025_forte_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_A3_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_025_fortissimo_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_A3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_025_pianissimo_normal.mp3",
+        "size": 8161,
+        "path_in_zip": "trumpet_A3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_05_forte_normal.mp3",
+        "size": 9207,
+        "path_in_zip": "trumpet_A3_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_05_fortissimo_normal.mp3",
+        "size": 12132,
+        "path_in_zip": "trumpet_A3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_05_pianissimo_normal.mp3",
+        "size": 10042,
+        "path_in_zip": "trumpet_A3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_15_forte_normal.mp3",
+        "size": 20492,
+        "path_in_zip": "trumpet_A3_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_15_pianissimo_normal.mp3",
+        "size": 20282,
+        "path_in_zip": "trumpet_A3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_1_forte_normal.mp3",
+        "size": 13177,
+        "path_in_zip": "trumpet_A3_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_1_fortissimo_normal.mp3",
+        "size": 23417,
+        "path_in_zip": "trumpet_A3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_1_pianissimo_normal.mp3",
+        "size": 13176,
+        "path_in_zip": "trumpet_A3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_phrase_crescendo_normal.mp3",
+        "size": 82141,
+        "path_in_zip": "trumpet_A3_phrase_crescendo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A3_very-long_piano_normal.mp3",
+        "size": 567391,
+        "path_in_zip": "trumpet_A3_very-long_piano_normal.mp3"
+      }
+    ],
+    "A4": [
+      {
+        "file": "trumpet_A4_025_forte_normal.mp3",
+        "size": 7744,
+        "path_in_zip": "trumpet_A4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_025_fortissimo_normal.mp3",
+        "size": 8789,
+        "path_in_zip": "trumpet_A4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_025_pianissimo_normal.mp3",
+        "size": 8579,
+        "path_in_zip": "trumpet_A4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_05_forte_normal.mp3",
+        "size": 10879,
+        "path_in_zip": "trumpet_A4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_05_fortissimo_normal.mp3",
+        "size": 10879,
+        "path_in_zip": "trumpet_A4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_05_pianissimo_normal.mp3",
+        "size": 11505,
+        "path_in_zip": "trumpet_A4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_15_forte_normal.mp3",
+        "size": 22581,
+        "path_in_zip": "trumpet_A4_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_15_fortissimo_normal.mp3",
+        "size": 24044,
+        "path_in_zip": "trumpet_A4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_15_pianissimo_normal.mp3",
+        "size": 22580,
+        "path_in_zip": "trumpet_A4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_1_forte_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_A4_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_1_fortissimo_normal.mp3",
+        "size": 13804,
+        "path_in_zip": "trumpet_A4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_1_pianissimo_normal.mp3",
+        "size": 15057,
+        "path_in_zip": "trumpet_A4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_long_forte_normal.mp3",
+        "size": 16312,
+        "path_in_zip": "trumpet_A4_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_long_mezzo-piano_normal.mp3",
+        "size": 14013,
+        "path_in_zip": "trumpet_A4_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_long_pianissimo_normal.mp3",
+        "size": 16103,
+        "path_in_zip": "trumpet_A4_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_long_piano_normal.mp3",
+        "size": 14431,
+        "path_in_zip": "trumpet_A4_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_phrase_crescendo_normal.mp3",
+        "size": 82768,
+        "path_in_zip": "trumpet_A4_phrase_crescendo_normal.mp3"
+      },
+      {
+        "file": "trumpet_A4_phrase_forte_glissando.mp3",
+        "size": 30732,
+        "path_in_zip": "trumpet_A4_phrase_forte_glissando.mp3"
+      }
+    ],
+    "A5": [
+      {
+        "file": "trumpet_A5_025_forte_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_A5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A5_025_mezzo-forte_normal.mp3",
+        "size": 7535,
+        "path_in_zip": "trumpet_A5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A5_05_forte_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_A5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A5_05_mezzo-forte_normal.mp3",
+        "size": 10043,
+        "path_in_zip": "trumpet_A5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A5_15_forte_normal.mp3",
+        "size": 19238,
+        "path_in_zip": "trumpet_A5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A5_15_mezzo-forte_normal.mp3",
+        "size": 25716,
+        "path_in_zip": "trumpet_A5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A5_1_forte_normal.mp3",
+        "size": 21328,
+        "path_in_zip": "trumpet_A5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A5_1_mezzo-forte_normal.mp3",
+        "size": 14013,
+        "path_in_zip": "trumpet_A5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_A5_phrase_forte_glissando.mp3",
+        "size": 28433,
+        "path_in_zip": "trumpet_A5_phrase_forte_glissando.mp3"
+      },
+      {
+        "file": "trumpet_A5_very-long_fortissimo_normal.mp3",
+        "size": 16312,
+        "path_in_zip": "trumpet_A5_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "B3": [
+      {
+        "file": "trumpet_B3_025_forte_normal.mp3",
+        "size": 8371,
+        "path_in_zip": "trumpet_B3_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_025_fortissimo_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_B3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_025_pianissimo_normal.mp3",
+        "size": 7952,
+        "path_in_zip": "trumpet_B3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_05_forte_normal.mp3",
+        "size": 8998,
+        "path_in_zip": "trumpet_B3_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_05_fortissimo_normal.mp3",
+        "size": 11297,
+        "path_in_zip": "trumpet_B3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_05_pianissimo_normal.mp3",
+        "size": 10878,
+        "path_in_zip": "trumpet_B3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_15_pianissimo_normal.mp3",
+        "size": 21745,
+        "path_in_zip": "trumpet_B3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_1_forte_normal.mp3",
+        "size": 20492,
+        "path_in_zip": "trumpet_B3_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_1_fortissimo_normal.mp3",
+        "size": 23626,
+        "path_in_zip": "trumpet_B3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_1_pianissimo_normal.mp3",
+        "size": 14639,
+        "path_in_zip": "trumpet_B3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B3_phrase_forte_minor-trill.mp3",
+        "size": 12132,
+        "path_in_zip": "trumpet_B3_phrase_forte_minor-trill.mp3"
+      },
+      {
+        "file": "trumpet_B3_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 47868,
+        "path_in_zip": "trumpet_B3_phrase_mezzo-forte_triple-tonguing.mp3"
+      }
+    ],
+    "B4": [
+      {
+        "file": "trumpet_B4_025_forte_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_B4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_025_fortissimo_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_B4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_025_pianissimo_normal.mp3",
+        "size": 8371,
+        "path_in_zip": "trumpet_B4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_05_forte_normal.mp3",
+        "size": 11715,
+        "path_in_zip": "trumpet_B4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_05_fortissimo_normal.mp3",
+        "size": 10252,
+        "path_in_zip": "trumpet_B4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_05_pianissimo_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_B4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_15_forte_normal.mp3",
+        "size": 22164,
+        "path_in_zip": "trumpet_B4_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_15_fortissimo_normal.mp3",
+        "size": 22372,
+        "path_in_zip": "trumpet_B4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_15_pianissimo_normal.mp3",
+        "size": 22790,
+        "path_in_zip": "trumpet_B4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_1_fortissimo_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_B4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_1_pianissimo_normal.mp3",
+        "size": 13177,
+        "path_in_zip": "trumpet_B4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B4_phrase_forte_minor-trill.mp3",
+        "size": 14222,
+        "path_in_zip": "trumpet_B4_phrase_forte_minor-trill.mp3"
+      },
+      {
+        "file": "trumpet_B4_phrase_forte_tremolo.mp3",
+        "size": 58526,
+        "path_in_zip": "trumpet_B4_phrase_forte_tremolo.mp3"
+      },
+      {
+        "file": "trumpet_B4_very-long_fortissimo_normal.mp3",
+        "size": 18820,
+        "path_in_zip": "trumpet_B4_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "B5": [
+      {
+        "file": "trumpet_B5_025_forte_normal.mp3",
+        "size": 7535,
+        "path_in_zip": "trumpet_B5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B5_025_mezzo-forte_normal.mp3",
+        "size": 7744,
+        "path_in_zip": "trumpet_B5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B5_05_forte_normal.mp3",
+        "size": 10461,
+        "path_in_zip": "trumpet_B5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B5_05_mezzo-forte_normal.mp3",
+        "size": 12132,
+        "path_in_zip": "trumpet_B5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B5_15_forte_normal.mp3",
+        "size": 20701,
+        "path_in_zip": "trumpet_B5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B5_15_pianissimo_normal.mp3",
+        "size": 21119,
+        "path_in_zip": "trumpet_B5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_B5_1_forte_normal.mp3",
+        "size": 11506,
+        "path_in_zip": "trumpet_B5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B5_1_mezzo-forte_normal.mp3",
+        "size": 12759,
+        "path_in_zip": "trumpet_B5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_B5_phrase_forte_minor-trill.mp3",
+        "size": 14431,
+        "path_in_zip": "trumpet_B5_phrase_forte_minor-trill.mp3"
+      },
+      {
+        "file": "trumpet_B5_very-long_fortissimo_normal.mp3",
+        "size": 15058,
+        "path_in_zip": "trumpet_B5_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "C#3": [
+      {
+        "file": "trumpet_Cs3_long_pianissimo_normal.mp3",
+        "size": 21745,
+        "path_in_zip": "trumpet_Cs3_long_pianissimo_normal.mp3"
+      }
+    ],
+    "C#4": [
+      {
+        "file": "trumpet_Cs4_025_forte_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_Cs4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_025_fortissimo_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_Cs4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_025_pianissimo_normal.mp3",
+        "size": 7534,
+        "path_in_zip": "trumpet_Cs4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_05_forte_normal.mp3",
+        "size": 9207,
+        "path_in_zip": "trumpet_Cs4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_05_fortissimo_normal.mp3",
+        "size": 11297,
+        "path_in_zip": "trumpet_Cs4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_05_pianissimo_normal.mp3",
+        "size": 10669,
+        "path_in_zip": "trumpet_Cs4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_15_forte_normal.mp3",
+        "size": 20492,
+        "path_in_zip": "trumpet_Cs4_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_15_pianissimo_normal.mp3",
+        "size": 20700,
+        "path_in_zip": "trumpet_Cs4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_1_forte_normal.mp3",
+        "size": 10461,
+        "path_in_zip": "trumpet_Cs4_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_1_fortissimo_normal.mp3",
+        "size": 22790,
+        "path_in_zip": "trumpet_Cs4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_1_pianissimo_normal.mp3",
+        "size": 12758,
+        "path_in_zip": "trumpet_Cs4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs4_phrase_forte_tremolo.mp3",
+        "size": 50376,
+        "path_in_zip": "trumpet_Cs4_phrase_forte_tremolo.mp3"
+      }
+    ],
+    "C#5": [
+      {
+        "file": "trumpet_Cs5_025_forte_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_Cs5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_025_fortissimo_normal.mp3",
+        "size": 7744,
+        "path_in_zip": "trumpet_Cs5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_025_pianissimo_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_Cs5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_05_forte_normal.mp3",
+        "size": 10461,
+        "path_in_zip": "trumpet_Cs5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_05_fortissimo_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_Cs5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_05_pianissimo_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_Cs5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_15_forte_normal.mp3",
+        "size": 22372,
+        "path_in_zip": "trumpet_Cs5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_15_fortissimo_normal.mp3",
+        "size": 22999,
+        "path_in_zip": "trumpet_Cs5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_15_pianissimo_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_Cs5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_1_forte_normal.mp3",
+        "size": 11715,
+        "path_in_zip": "trumpet_Cs5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_1_pianissimo_normal.mp3",
+        "size": 12968,
+        "path_in_zip": "trumpet_Cs5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_long_pianissimo_normal.mp3",
+        "size": 17775,
+        "path_in_zip": "trumpet_Cs5_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_long_piano_normal.mp3",
+        "size": 15476,
+        "path_in_zip": "trumpet_Cs5_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs5_very-long_fortissimo_normal.mp3",
+        "size": 19029,
+        "path_in_zip": "trumpet_Cs5_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "C#6": [
+      {
+        "file": "trumpet_Cs6_025_forte_normal.mp3",
+        "size": 7117,
+        "path_in_zip": "trumpet_Cs6_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs6_025_mezzo-forte_normal.mp3",
+        "size": 7326,
+        "path_in_zip": "trumpet_Cs6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs6_05_forte_normal.mp3",
+        "size": 10879,
+        "path_in_zip": "trumpet_Cs6_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs6_05_mezzo-forte_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_Cs6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs6_15_forte_normal.mp3",
+        "size": 12341,
+        "path_in_zip": "trumpet_Cs6_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs6_15_mezzo-forte_normal.mp3",
+        "size": 23208,
+        "path_in_zip": "trumpet_Cs6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs6_1_forte_normal.mp3",
+        "size": 19238,
+        "path_in_zip": "trumpet_Cs6_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs6_1_mezzo-forte_normal.mp3",
+        "size": 12968,
+        "path_in_zip": "trumpet_Cs6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Cs6_very-long_fortissimo_normal.mp3",
+        "size": 17357,
+        "path_in_zip": "trumpet_Cs6_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "C4": [
+      {
+        "file": "trumpet_C4_025_forte_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_C4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_025_fortissimo_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_C4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_025_pianissimo_normal.mp3",
+        "size": 7743,
+        "path_in_zip": "trumpet_C4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_05_forte_normal.mp3",
+        "size": 9625,
+        "path_in_zip": "trumpet_C4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_05_fortissimo_normal.mp3",
+        "size": 11715,
+        "path_in_zip": "trumpet_C4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_05_pianissimo_normal.mp3",
+        "size": 10878,
+        "path_in_zip": "trumpet_C4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_15_pianissimo_normal.mp3",
+        "size": 20909,
+        "path_in_zip": "trumpet_C4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_1_forte_normal.mp3",
+        "size": 21328,
+        "path_in_zip": "trumpet_C4_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_1_fortissimo_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_C4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_1_pianissimo_normal.mp3",
+        "size": 13803,
+        "path_in_zip": "trumpet_C4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C4_phrase_crescendo_normal.mp3",
+        "size": 83186,
+        "path_in_zip": "trumpet_C4_phrase_crescendo_normal.mp3"
+      }
+    ],
+    "C5": [
+      {
+        "file": "trumpet_C5_025_forte_normal.mp3",
+        "size": 8998,
+        "path_in_zip": "trumpet_C5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_025_fortissimo_normal.mp3",
+        "size": 8789,
+        "path_in_zip": "trumpet_C5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_025_pianissimo_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_C5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_05_forte_normal.mp3",
+        "size": 10670,
+        "path_in_zip": "trumpet_C5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_05_fortissimo_normal.mp3",
+        "size": 10043,
+        "path_in_zip": "trumpet_C5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_05_pianissimo_normal.mp3",
+        "size": 11506,
+        "path_in_zip": "trumpet_C5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_15_forte_normal.mp3",
+        "size": 23835,
+        "path_in_zip": "trumpet_C5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_15_fortissimo_normal.mp3",
+        "size": 24253,
+        "path_in_zip": "trumpet_C5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_15_pianissimo_normal.mp3",
+        "size": 20910,
+        "path_in_zip": "trumpet_C5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_1_forte_normal.mp3",
+        "size": 12341,
+        "path_in_zip": "trumpet_C5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_1_fortissimo_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_C5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_1_pianissimo_normal.mp3",
+        "size": 13386,
+        "path_in_zip": "trumpet_C5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_long_forte_normal.mp3",
+        "size": 16312,
+        "path_in_zip": "trumpet_C5_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_long_mezzo-piano_normal.mp3",
+        "size": 10670,
+        "path_in_zip": "trumpet_C5_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_long_piano_normal.mp3",
+        "size": 15058,
+        "path_in_zip": "trumpet_C5_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_phrase_crescendo_normal.mp3",
+        "size": 88828,
+        "path_in_zip": "trumpet_C5_phrase_crescendo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C5_phrase_forte_glissando.mp3",
+        "size": 30105,
+        "path_in_zip": "trumpet_C5_phrase_forte_glissando.mp3"
+      },
+      {
+        "file": "trumpet_C5_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 89873,
+        "path_in_zip": "trumpet_C5_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "trumpet_C5_phrase_mezzo-forte_staccato.mp3",
+        "size": 83604,
+        "path_in_zip": "trumpet_C5_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "trumpet_C5_very-long_fortissimo_normal.mp3",
+        "size": 19656,
+        "path_in_zip": "trumpet_C5_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "C6": [
+      {
+        "file": "trumpet_C6_025_forte_normal.mp3",
+        "size": 7535,
+        "path_in_zip": "trumpet_C6_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C6_025_mezzo-forte_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_C6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C6_05_forte_normal.mp3",
+        "size": 10670,
+        "path_in_zip": "trumpet_C6_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C6_05_mezzo-forte_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_C6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C6_15_forte_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_C6_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C6_15_pianissimo_normal.mp3",
+        "size": 23835,
+        "path_in_zip": "trumpet_C6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C6_1_forte_normal.mp3",
+        "size": 19656,
+        "path_in_zip": "trumpet_C6_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_C6_1_pianissimo_normal.mp3",
+        "size": 13386,
+        "path_in_zip": "trumpet_C6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_C6_phrase_cresc-decresc_normal.mp3",
+        "size": 91545,
+        "path_in_zip": "trumpet_C6_phrase_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "trumpet_C6_very-long_fortissimo_normal.mp3",
+        "size": 11715,
+        "path_in_zip": "trumpet_C6_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "D#3": [
+      {
+        "file": "trumpet_Ds3_long_forte_normal.mp3",
+        "size": 14640,
+        "path_in_zip": "trumpet_Ds3_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds3_phrase_cresc-decresc_normal.mp3",
+        "size": 66885,
+        "path_in_zip": "trumpet_Ds3_phrase_cresc-decresc_normal.mp3"
+      }
+    ],
+    "D#4": [
+      {
+        "file": "trumpet_Ds4_025_forte_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_Ds4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_025_fortissimo_normal.mp3",
+        "size": 7744,
+        "path_in_zip": "trumpet_Ds4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_025_pianissimo_normal.mp3",
+        "size": 7534,
+        "path_in_zip": "trumpet_Ds4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_05_forte_normal.mp3",
+        "size": 8998,
+        "path_in_zip": "trumpet_Ds4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_05_fortissimo_normal.mp3",
+        "size": 12550,
+        "path_in_zip": "trumpet_Ds4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_05_pianissimo_normal.mp3",
+        "size": 10042,
+        "path_in_zip": "trumpet_Ds4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_15_forte_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_Ds4_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_15_pianissimo_normal.mp3",
+        "size": 22580,
+        "path_in_zip": "trumpet_Ds4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_1_forte_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_Ds4_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_1_fortissimo_normal.mp3",
+        "size": 22790,
+        "path_in_zip": "trumpet_Ds4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_1_pianissimo_normal.mp3",
+        "size": 14848,
+        "path_in_zip": "trumpet_Ds4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds4_phrase_mezzo-forte_tenuto.mp3",
+        "size": 94470,
+        "path_in_zip": "trumpet_Ds4_phrase_mezzo-forte_tenuto.mp3"
+      }
+    ],
+    "D#5": [
+      {
+        "file": "trumpet_Ds5_025_forte_normal.mp3",
+        "size": 8371,
+        "path_in_zip": "trumpet_Ds5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_025_fortissimo_normal.mp3",
+        "size": 7744,
+        "path_in_zip": "trumpet_Ds5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_025_pianissimo_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_Ds5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_05_forte_normal.mp3",
+        "size": 8998,
+        "path_in_zip": "trumpet_Ds5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_05_fortissimo_normal.mp3",
+        "size": 12132,
+        "path_in_zip": "trumpet_Ds5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_05_pianissimo_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_Ds5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_15_forte_normal.mp3",
+        "size": 22581,
+        "path_in_zip": "trumpet_Ds5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_15_fortissimo_normal.mp3",
+        "size": 21955,
+        "path_in_zip": "trumpet_Ds5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_15_pianissimo_normal.mp3",
+        "size": 22581,
+        "path_in_zip": "trumpet_Ds5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_1_forte_normal.mp3",
+        "size": 11506,
+        "path_in_zip": "trumpet_Ds5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_1_pianissimo_normal.mp3",
+        "size": 14013,
+        "path_in_zip": "trumpet_Ds5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_long_forte_normal.mp3",
+        "size": 15476,
+        "path_in_zip": "trumpet_Ds5_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_long_mezzo-forte_normal.mp3",
+        "size": 12968,
+        "path_in_zip": "trumpet_Ds5_long_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_long_pianissimo_normal.mp3",
+        "size": 15894,
+        "path_in_zip": "trumpet_Ds5_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_long_piano_normal.mp3",
+        "size": 13595,
+        "path_in_zip": "trumpet_Ds5_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 101158,
+        "path_in_zip": "trumpet_Ds5_phrase_mezzo-forte_triple-tonguing.mp3"
+      },
+      {
+        "file": "trumpet_Ds5_very-long_fortissimo_normal.mp3",
+        "size": 14849,
+        "path_in_zip": "trumpet_Ds5_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "D#6": [
+      {
+        "file": "trumpet_Ds6_025_forte_normal.mp3",
+        "size": 7326,
+        "path_in_zip": "trumpet_Ds6_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds6_05_forte_normal.mp3",
+        "size": 10252,
+        "path_in_zip": "trumpet_Ds6_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds6_15_forte_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_Ds6_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Ds6_1_forte_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_Ds6_1_forte_normal.mp3"
+      }
+    ],
+    "D4": [
+      {
+        "file": "trumpet_D4_025_forte_normal.mp3",
+        "size": 8371,
+        "path_in_zip": "trumpet_D4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_025_fortissimo_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_D4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_025_pianissimo_normal.mp3",
+        "size": 7743,
+        "path_in_zip": "trumpet_D4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_05_forte_normal.mp3",
+        "size": 10043,
+        "path_in_zip": "trumpet_D4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_05_fortissimo_normal.mp3",
+        "size": 12341,
+        "path_in_zip": "trumpet_D4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_05_pianissimo_normal.mp3",
+        "size": 10460,
+        "path_in_zip": "trumpet_D4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_15_pianissimo_normal.mp3",
+        "size": 22580,
+        "path_in_zip": "trumpet_D4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_1_forte_normal.mp3",
+        "size": 20492,
+        "path_in_zip": "trumpet_D4_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_1_fortissimo_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_D4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_1_pianissimo_normal.mp3",
+        "size": 15057,
+        "path_in_zip": "trumpet_D4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_long_forte_normal.mp3",
+        "size": 17566,
+        "path_in_zip": "trumpet_D4_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_long_mezzo-piano_normal.mp3",
+        "size": 14013,
+        "path_in_zip": "trumpet_D4_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_long_pianissimo_normal.mp3",
+        "size": 16730,
+        "path_in_zip": "trumpet_D4_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_long_piano_normal.mp3",
+        "size": 17566,
+        "path_in_zip": "trumpet_D4_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_D4_phrase_forte_minor-trill.mp3",
+        "size": 12759,
+        "path_in_zip": "trumpet_D4_phrase_forte_minor-trill.mp3"
+      }
+    ],
+    "D5": [
+      {
+        "file": "trumpet_D5_025_forte_normal.mp3",
+        "size": 8371,
+        "path_in_zip": "trumpet_D5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_025_fortissimo_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_D5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_025_pianissimo_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_D5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_05_forte_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_D5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_05_fortissimo_normal.mp3",
+        "size": 9834,
+        "path_in_zip": "trumpet_D5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_05_pianissimo_normal.mp3",
+        "size": 10879,
+        "path_in_zip": "trumpet_D5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_15_forte_normal.mp3",
+        "size": 22372,
+        "path_in_zip": "trumpet_D5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_15_fortissimo_normal.mp3",
+        "size": 24671,
+        "path_in_zip": "trumpet_D5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_15_pianissimo_normal.mp3",
+        "size": 24044,
+        "path_in_zip": "trumpet_D5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_1_forte_normal.mp3",
+        "size": 11715,
+        "path_in_zip": "trumpet_D5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_1_fortissimo_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_D5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_1_pianissimo_normal.mp3",
+        "size": 12550,
+        "path_in_zip": "trumpet_D5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_long_mezzo-piano_normal.mp3",
+        "size": 6282,
+        "path_in_zip": "trumpet_D5_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_D5_phrase_forte_glissando.mp3",
+        "size": 27806,
+        "path_in_zip": "trumpet_D5_phrase_forte_glissando.mp3"
+      },
+      {
+        "file": "trumpet_D5_phrase_forte_minor-trill.mp3",
+        "size": 15058,
+        "path_in_zip": "trumpet_D5_phrase_forte_minor-trill.mp3"
+      },
+      {
+        "file": "trumpet_D5_very-long_fortissimo_normal.mp3",
+        "size": 17984,
+        "path_in_zip": "trumpet_D5_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "D6": [
+      {
+        "file": "trumpet_D6_025_forte_normal.mp3",
+        "size": 7326,
+        "path_in_zip": "trumpet_D6_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_025_mezzo-forte_normal.mp3",
+        "size": 12968,
+        "path_in_zip": "trumpet_D6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_05_forte_normal.mp3",
+        "size": 10670,
+        "path_in_zip": "trumpet_D6_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_05_mezzo-forte_normal.mp3",
+        "size": 24880,
+        "path_in_zip": "trumpet_D6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_05_pianissimo_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_D6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_15_forte_normal.mp3",
+        "size": 12132,
+        "path_in_zip": "trumpet_D6_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_1_forte_normal.mp3",
+        "size": 22790,
+        "path_in_zip": "trumpet_D6_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_1_pianissimo_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_D6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_long_forte_normal.mp3",
+        "size": 17357,
+        "path_in_zip": "trumpet_D6_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_long_mezzo-piano_normal.mp3",
+        "size": 15686,
+        "path_in_zip": "trumpet_D6_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_long_pianissimo_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_D6_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_long_piano_normal.mp3",
+        "size": 16312,
+        "path_in_zip": "trumpet_D6_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_D6_phrase_forte_minor-trill.mp3",
+        "size": 13177,
+        "path_in_zip": "trumpet_D6_phrase_forte_minor-trill.mp3"
+      }
+    ],
+    "E2": [
+      {
+        "file": "trumpet_E2_long_pianissimo_normal.mp3",
+        "size": 26760,
+        "path_in_zip": "trumpet_E2_long_pianissimo_normal.mp3"
+      }
+    ],
+    "E3": [
+      {
+        "file": "trumpet_E3_025_mezzo-forte_normal.mp3",
+        "size": 7326,
+        "path_in_zip": "trumpet_E3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_025_pianissimo_normal.mp3",
+        "size": 7952,
+        "path_in_zip": "trumpet_E3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_05_forte_normal.mp3",
+        "size": 10670,
+        "path_in_zip": "trumpet_E3_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_05_fortissimo_normal.mp3",
+        "size": 15894,
+        "path_in_zip": "trumpet_E3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_05_pianissimo_normal.mp3",
+        "size": 10460,
+        "path_in_zip": "trumpet_E3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_15_forte_normal.mp3",
+        "size": 20492,
+        "path_in_zip": "trumpet_E3_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_15_pianissimo_normal.mp3",
+        "size": 22163,
+        "path_in_zip": "trumpet_E3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_1_forte_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_E3_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_1_fortissimo_normal.mp3",
+        "size": 22790,
+        "path_in_zip": "trumpet_E3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_1_pianissimo_normal.mp3",
+        "size": 15057,
+        "path_in_zip": "trumpet_E3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_phrase_cresc-decresc_normal.mp3",
+        "size": 66885,
+        "path_in_zip": "trumpet_E3_phrase_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "trumpet_E3_phrase_forte_minor-trill.mp3",
+        "size": 9834,
+        "path_in_zip": "trumpet_E3_phrase_forte_minor-trill.mp3"
+      }
+    ],
+    "E4": [
+      {
+        "file": "trumpet_E4_025_forte_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_E4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_025_fortissimo_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_E4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_025_pianissimo_normal.mp3",
+        "size": 7743,
+        "path_in_zip": "trumpet_E4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_05_forte_normal.mp3",
+        "size": 9416,
+        "path_in_zip": "trumpet_E4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_05_fortissimo_normal.mp3",
+        "size": 10252,
+        "path_in_zip": "trumpet_E4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_05_pianissimo_normal.mp3",
+        "size": 11087,
+        "path_in_zip": "trumpet_E4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_15_forte_normal.mp3",
+        "size": 20701,
+        "path_in_zip": "trumpet_E4_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_15_fortissimo_normal.mp3",
+        "size": 22372,
+        "path_in_zip": "trumpet_E4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_15_pianissimo_normal.mp3",
+        "size": 21745,
+        "path_in_zip": "trumpet_E4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_1_forte_normal.mp3",
+        "size": 11297,
+        "path_in_zip": "trumpet_E4_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_1_fortissimo_normal.mp3",
+        "size": 12550,
+        "path_in_zip": "trumpet_E4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_1_pianissimo_normal.mp3",
+        "size": 13176,
+        "path_in_zip": "trumpet_E4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_long_pianissimo_normal.mp3",
+        "size": 15058,
+        "path_in_zip": "trumpet_E4_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_phrase_cresc-decresc_normal.mp3",
+        "size": 96978,
+        "path_in_zip": "trumpet_E4_phrase_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "trumpet_E4_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 87783,
+        "path_in_zip": "trumpet_E4_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "trumpet_E4_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 103875,
+        "path_in_zip": "trumpet_E4_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "trumpet_E4_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 85902,
+        "path_in_zip": "trumpet_E4_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "trumpet_E4_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 91127,
+        "path_in_zip": "trumpet_E4_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "trumpet_E4_phrase_mezzo-forte_staccato.mp3",
+        "size": 86529,
+        "path_in_zip": "trumpet_E4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "trumpet_E4_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 86529,
+        "path_in_zip": "trumpet_E4_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "trumpet_E4_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 98650,
+        "path_in_zip": "trumpet_E4_phrase_mezzo-forte_triple-tonguing.mp3"
+      },
+      {
+        "file": "trumpet_E4_very-long_forte_normal.mp3",
+        "size": 120593,
+        "path_in_zip": "trumpet_E4_very-long_forte_normal.mp3"
+      }
+    ],
+    "E5": [
+      {
+        "file": "trumpet_E5_025_forte_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_E5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_025_fortissimo_normal.mp3",
+        "size": 7535,
+        "path_in_zip": "trumpet_E5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_025_pianissimo_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_E5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_05_forte_normal.mp3",
+        "size": 9834,
+        "path_in_zip": "trumpet_E5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_05_fortissimo_normal.mp3",
+        "size": 11715,
+        "path_in_zip": "trumpet_E5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_05_pianissimo_normal.mp3",
+        "size": 10461,
+        "path_in_zip": "trumpet_E5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_15_forte_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_E5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_15_pianissimo_normal.mp3",
+        "size": 12550,
+        "path_in_zip": "trumpet_E5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_1_forte_normal.mp3",
+        "size": 11506,
+        "path_in_zip": "trumpet_E5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_1_fortissimo_normal.mp3",
+        "size": 23208,
+        "path_in_zip": "trumpet_E5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_1_pianissimo_normal.mp3",
+        "size": 14431,
+        "path_in_zip": "trumpet_E5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_phrase_crescendo_normal.mp3",
+        "size": 89455,
+        "path_in_zip": "trumpet_E5_phrase_crescendo_normal.mp3"
+      },
+      {
+        "file": "trumpet_E5_phrase_forte_tremolo.mp3",
+        "size": 61034,
+        "path_in_zip": "trumpet_E5_phrase_forte_tremolo.mp3"
+      },
+      {
+        "file": "trumpet_E5_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 72737,
+        "path_in_zip": "trumpet_E5_phrase_mezzo-forte_nonlegato.mp3"
+      }
+    ],
+    "E6": [
+      {
+        "file": "trumpet_E6_025_forte_normal.mp3",
+        "size": 7117,
+        "path_in_zip": "trumpet_E6_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E6_15_forte_normal.mp3",
+        "size": 19238,
+        "path_in_zip": "trumpet_E6_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_E6_1_forte_normal.mp3",
+        "size": 9834,
+        "path_in_zip": "trumpet_E6_1_forte_normal.mp3"
+      }
+    ],
+    "F#2": [
+      {
+        "file": "trumpet_Fs2_long_pianissimo_normal.mp3",
+        "size": 28014,
+        "path_in_zip": "trumpet_Fs2_long_pianissimo_normal.mp3"
+      }
+    ],
+    "F#4": [
+      {
+        "file": "trumpet_Fs4_025_pianissimo_normal.mp3",
+        "size": 7952,
+        "path_in_zip": "trumpet_Fs4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Fs4_05_pianissimo_normal.mp3",
+        "size": 11714,
+        "path_in_zip": "trumpet_Fs4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Fs4_15_pianissimo_normal.mp3",
+        "size": 22998,
+        "path_in_zip": "trumpet_Fs4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Fs4_1_pianissimo_normal.mp3",
+        "size": 14430,
+        "path_in_zip": "trumpet_Fs4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Fs4_long_piano_normal.mp3",
+        "size": 14431,
+        "path_in_zip": "trumpet_Fs4_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_Fs4_phrase_forte_tremolo.mp3",
+        "size": 53719,
+        "path_in_zip": "trumpet_Fs4_phrase_forte_tremolo.mp3"
+      },
+      {
+        "file": "trumpet_Fs4_phrase_mezzo-forte_staccato.mp3",
+        "size": 84648,
+        "path_in_zip": "trumpet_Fs4_phrase_mezzo-forte_staccato.mp3"
+      }
+    ],
+    "F#5": [
+      {
+        "file": "trumpet_Fs5_very-long_fortissimo_normal.mp3",
+        "size": 16312,
+        "path_in_zip": "trumpet_Fs5_very-long_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Fs5_very-long_piano_normal.mp3",
+        "size": 274402,
+        "path_in_zip": "trumpet_Fs5_very-long_piano_normal.mp3"
+      }
+    ],
+    "F2": [
+      {
+        "file": "trumpet_F2_long_pianissimo_normal.mp3",
+        "size": 25715,
+        "path_in_zip": "trumpet_F2_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F2_very-long_pianissimo_normal.mp3",
+        "size": 60406,
+        "path_in_zip": "trumpet_F2_very-long_pianissimo_normal.mp3"
+      }
+    ],
+    "F3": [
+      {
+        "file": "trumpet_F3_025_forte_normal.mp3",
+        "size": 7744,
+        "path_in_zip": "trumpet_F3_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_025_pianissimo_normal.mp3",
+        "size": 7952,
+        "path_in_zip": "trumpet_F3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_05_forte_normal.mp3",
+        "size": 11506,
+        "path_in_zip": "trumpet_F3_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_05_pianissimo_normal.mp3",
+        "size": 9833,
+        "path_in_zip": "trumpet_F3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_15_forte_normal.mp3",
+        "size": 22999,
+        "path_in_zip": "trumpet_F3_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_15_fortissimo_normal.mp3",
+        "size": 22999,
+        "path_in_zip": "trumpet_F3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_15_pianissimo_normal.mp3",
+        "size": 20491,
+        "path_in_zip": "trumpet_F3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_1_forte_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_F3_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_1_fortissimo_normal.mp3",
+        "size": 12759,
+        "path_in_zip": "trumpet_F3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_1_pianissimo_normal.mp3",
+        "size": 13803,
+        "path_in_zip": "trumpet_F3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F3_phrase_forte_glissando.mp3",
+        "size": 35747,
+        "path_in_zip": "trumpet_F3_phrase_forte_glissando.mp3"
+      },
+      {
+        "file": "trumpet_F3_phrase_forte_minor-trill.mp3",
+        "size": 11297,
+        "path_in_zip": "trumpet_F3_phrase_forte_minor-trill.mp3"
+      }
+    ],
+    "F4": [
+      {
+        "file": "trumpet_F4_025_fortissimo_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_F4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_025_pianissimo_normal.mp3",
+        "size": 7743,
+        "path_in_zip": "trumpet_F4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_05_forte_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_F4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_05_fortissimo_normal.mp3",
+        "size": 10252,
+        "path_in_zip": "trumpet_F4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_05_pianissimo_normal.mp3",
+        "size": 11296,
+        "path_in_zip": "trumpet_F4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_15_fortissimo_normal.mp3",
+        "size": 22999,
+        "path_in_zip": "trumpet_F4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_15_pianissimo_normal.mp3",
+        "size": 24252,
+        "path_in_zip": "trumpet_F4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_1_forte_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_F4_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_1_fortissimo_normal.mp3",
+        "size": 12759,
+        "path_in_zip": "trumpet_F4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_1_pianissimo_normal.mp3",
+        "size": 14639,
+        "path_in_zip": "trumpet_F4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_long_forte_normal.mp3",
+        "size": 16103,
+        "path_in_zip": "trumpet_F4_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_long_mezzo-piano_normal.mp3",
+        "size": 11715,
+        "path_in_zip": "trumpet_F4_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_long_piano_normal.mp3",
+        "size": 14850,
+        "path_in_zip": "trumpet_F4_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_phrase_cresc-decresc_normal.mp3",
+        "size": 93217,
+        "path_in_zip": "trumpet_F4_phrase_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "trumpet_F4_phrase_forte_glissando.mp3",
+        "size": 28224,
+        "path_in_zip": "trumpet_F4_phrase_forte_glissando.mp3"
+      },
+      {
+        "file": "trumpet_F4_phrase_forte_minor-trill.mp3",
+        "size": 12132,
+        "path_in_zip": "trumpet_F4_phrase_forte_minor-trill.mp3"
+      },
+      {
+        "file": "trumpet_F4_phrase_mezzo-forte_staccato.mp3",
+        "size": 81723,
+        "path_in_zip": "trumpet_F4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "trumpet_F4_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 93426,
+        "path_in_zip": "trumpet_F4_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "F5": [
+      {
+        "file": "trumpet_F5_025_forte_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_F5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_025_fortissimo_normal.mp3",
+        "size": 8371,
+        "path_in_zip": "trumpet_F5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_025_pianissimo_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_F5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_05_forte_normal.mp3",
+        "size": 9834,
+        "path_in_zip": "trumpet_F5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_05_fortissimo_normal.mp3",
+        "size": 10252,
+        "path_in_zip": "trumpet_F5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_05_pianissimo_normal.mp3",
+        "size": 10461,
+        "path_in_zip": "trumpet_F5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_15_forte_normal.mp3",
+        "size": 21119,
+        "path_in_zip": "trumpet_F5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_15_fortissimo_normal.mp3",
+        "size": 26552,
+        "path_in_zip": "trumpet_F5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_15_pianissimo_normal.mp3",
+        "size": 22999,
+        "path_in_zip": "trumpet_F5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_1_forte_normal.mp3",
+        "size": 10670,
+        "path_in_zip": "trumpet_F5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_1_fortissimo_normal.mp3",
+        "size": 11506,
+        "path_in_zip": "trumpet_F5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_1_pianissimo_normal.mp3",
+        "size": 13177,
+        "path_in_zip": "trumpet_F5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_long_mezzo-piano_normal.mp3",
+        "size": 6909,
+        "path_in_zip": "trumpet_F5_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_phrase_cresc-decresc_normal.mp3",
+        "size": 91127,
+        "path_in_zip": "trumpet_F5_phrase_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_phrase_crescendo_normal.mp3",
+        "size": 90709,
+        "path_in_zip": "trumpet_F5_phrase_crescendo_normal.mp3"
+      },
+      {
+        "file": "trumpet_F5_phrase_forte_minor-trill.mp3",
+        "size": 13595,
+        "path_in_zip": "trumpet_F5_phrase_forte_minor-trill.mp3"
+      },
+      {
+        "file": "trumpet_F5_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 91127,
+        "path_in_zip": "trumpet_F5_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "trumpet_F5_phrase_mezzo-forte_staccato.mp3",
+        "size": 41181,
+        "path_in_zip": "trumpet_F5_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "trumpet_F5_very-long_fortissimo_normal.mp3",
+        "size": 16312,
+        "path_in_zip": "trumpet_F5_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "G#2": [
+      {
+        "file": "trumpet_Gs2_long_pianissimo_normal.mp3",
+        "size": 28223,
+        "path_in_zip": "trumpet_Gs2_long_pianissimo_normal.mp3"
+      }
+    ],
+    "G#3": [
+      {
+        "file": "trumpet_Gs3_025_forte_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_Gs3_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_025_pianissimo_normal.mp3",
+        "size": 7952,
+        "path_in_zip": "trumpet_Gs3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_05_forte_normal.mp3",
+        "size": 10879,
+        "path_in_zip": "trumpet_Gs3_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_05_pianissimo_normal.mp3",
+        "size": 10251,
+        "path_in_zip": "trumpet_Gs3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_15_forte_normal.mp3",
+        "size": 22790,
+        "path_in_zip": "trumpet_Gs3_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_15_fortissimo_normal.mp3",
+        "size": 22999,
+        "path_in_zip": "trumpet_Gs3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_15_pianissimo_normal.mp3",
+        "size": 20282,
+        "path_in_zip": "trumpet_Gs3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_1_forte_normal.mp3",
+        "size": 7953,
+        "path_in_zip": "trumpet_Gs3_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_1_fortissimo_normal.mp3",
+        "size": 12968,
+        "path_in_zip": "trumpet_Gs3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_1_pianissimo_normal.mp3",
+        "size": 12549,
+        "path_in_zip": "trumpet_Gs3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_phrase_cresc-decresc_normal.mp3",
+        "size": 84021,
+        "path_in_zip": "trumpet_Gs3_phrase_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_phrase_forte_minor-trill.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_Gs3_phrase_forte_minor-trill.mp3"
+      },
+      {
+        "file": "trumpet_Gs3_phrase_mezzo-forte_tenuto.mp3",
+        "size": 93008,
+        "path_in_zip": "trumpet_Gs3_phrase_mezzo-forte_tenuto.mp3"
+      }
+    ],
+    "G#4": [
+      {
+        "file": "trumpet_Gs4_025_forte_normal.mp3",
+        "size": 7744,
+        "path_in_zip": "trumpet_Gs4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_025_fortissimo_normal.mp3",
+        "size": 7744,
+        "path_in_zip": "trumpet_Gs4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_025_pianissimo_normal.mp3",
+        "size": 7952,
+        "path_in_zip": "trumpet_Gs4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_05_forte_normal.mp3",
+        "size": 8371,
+        "path_in_zip": "trumpet_Gs4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_05_fortissimo_normal.mp3",
+        "size": 12132,
+        "path_in_zip": "trumpet_Gs4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_05_pianissimo_normal.mp3",
+        "size": 11087,
+        "path_in_zip": "trumpet_Gs4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_15_fortissimo_normal.mp3",
+        "size": 22999,
+        "path_in_zip": "trumpet_Gs4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_15_pianissimo_normal.mp3",
+        "size": 23416,
+        "path_in_zip": "trumpet_Gs4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_1_forte_normal.mp3",
+        "size": 21328,
+        "path_in_zip": "trumpet_Gs4_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_1_pianissimo_normal.mp3",
+        "size": 14430,
+        "path_in_zip": "trumpet_Gs4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_phrase_cresc-decresc_normal.mp3",
+        "size": 89664,
+        "path_in_zip": "trumpet_Gs4_phrase_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_phrase_forte_minor-trill.mp3",
+        "size": 14013,
+        "path_in_zip": "trumpet_Gs4_phrase_forte_minor-trill.mp3"
+      },
+      {
+        "file": "trumpet_Gs4_phrase_mezzo-forte_normal.mp3",
+        "size": 91963,
+        "path_in_zip": "trumpet_Gs4_phrase_mezzo-forte_normal.mp3"
+      }
+    ],
+    "G#5": [
+      {
+        "file": "trumpet_Gs5_025_forte_normal.mp3",
+        "size": 7326,
+        "path_in_zip": "trumpet_Gs5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_025_mezzo-forte_normal.mp3",
+        "size": 7326,
+        "path_in_zip": "trumpet_Gs5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_025_pianissimo_normal.mp3",
+        "size": 8371,
+        "path_in_zip": "trumpet_Gs5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_05_forte_normal.mp3",
+        "size": 9834,
+        "path_in_zip": "trumpet_Gs5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_05_mezzo-forte_normal.mp3",
+        "size": 10670,
+        "path_in_zip": "trumpet_Gs5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_05_pianissimo_normal.mp3",
+        "size": 10461,
+        "path_in_zip": "trumpet_Gs5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_15_forte_normal.mp3",
+        "size": 20701,
+        "path_in_zip": "trumpet_Gs5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_15_pianissimo_normal.mp3",
+        "size": 23835,
+        "path_in_zip": "trumpet_Gs5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_1_forte_normal.mp3",
+        "size": 20910,
+        "path_in_zip": "trumpet_Gs5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_1_pianissimo_normal.mp3",
+        "size": 11924,
+        "path_in_zip": "trumpet_Gs5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_phrase_crescendo_normal.mp3",
+        "size": 93008,
+        "path_in_zip": "trumpet_Gs5_phrase_crescendo_normal.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_phrase_forte_minor-trill.mp3",
+        "size": 13386,
+        "path_in_zip": "trumpet_Gs5_phrase_forte_minor-trill.mp3"
+      },
+      {
+        "file": "trumpet_Gs5_very-long_fortissimo_normal.mp3",
+        "size": 16103,
+        "path_in_zip": "trumpet_Gs5_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "G2": [
+      {
+        "file": "trumpet_G2_long_pianissimo_normal.mp3",
+        "size": 27805,
+        "path_in_zip": "trumpet_G2_long_pianissimo_normal.mp3"
+      }
+    ],
+    "G3": [
+      {
+        "file": "trumpet_G3_025_forte_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_G3_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_025_fortissimo_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_G3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_025_pianissimo_normal.mp3",
+        "size": 7743,
+        "path_in_zip": "trumpet_G3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_05_forte_normal.mp3",
+        "size": 10879,
+        "path_in_zip": "trumpet_G3_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_05_fortissimo_normal.mp3",
+        "size": 10461,
+        "path_in_zip": "trumpet_G3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_05_pianissimo_normal.mp3",
+        "size": 9415,
+        "path_in_zip": "trumpet_G3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_15_forte_normal.mp3",
+        "size": 21746,
+        "path_in_zip": "trumpet_G3_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_15_fortissimo_normal.mp3",
+        "size": 22164,
+        "path_in_zip": "trumpet_G3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_15_pianissimo_normal.mp3",
+        "size": 20282,
+        "path_in_zip": "trumpet_G3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_1_forte_normal.mp3",
+        "size": 12968,
+        "path_in_zip": "trumpet_G3_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_1_fortissimo_normal.mp3",
+        "size": 13177,
+        "path_in_zip": "trumpet_G3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_1_pianissimo_normal.mp3",
+        "size": 15266,
+        "path_in_zip": "trumpet_G3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_long_mezzo-forte_normal.mp3",
+        "size": 15267,
+        "path_in_zip": "trumpet_G3_long_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_long_pianissimo_normal.mp3",
+        "size": 11506,
+        "path_in_zip": "trumpet_G3_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_long_piano_normal.mp3",
+        "size": 14431,
+        "path_in_zip": "trumpet_G3_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_G3_very-long_fortissimo_normal.mp3",
+        "size": 18193,
+        "path_in_zip": "trumpet_G3_very-long_fortissimo_normal.mp3"
+      }
+    ],
+    "G4": [
+      {
+        "file": "trumpet_G4_025_forte_normal.mp3",
+        "size": 7535,
+        "path_in_zip": "trumpet_G4_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_025_fortissimo_normal.mp3",
+        "size": 8580,
+        "path_in_zip": "trumpet_G4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_025_pianissimo_normal.mp3",
+        "size": 7952,
+        "path_in_zip": "trumpet_G4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_05_forte_normal.mp3",
+        "size": 10252,
+        "path_in_zip": "trumpet_G4_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_05_fortissimo_normal.mp3",
+        "size": 9834,
+        "path_in_zip": "trumpet_G4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_05_pianissimo_normal.mp3",
+        "size": 12340,
+        "path_in_zip": "trumpet_G4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_15_forte_normal.mp3",
+        "size": 21955,
+        "path_in_zip": "trumpet_G4_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_15_fortissimo_normal.mp3",
+        "size": 21119,
+        "path_in_zip": "trumpet_G4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_15_pianissimo_normal.mp3",
+        "size": 22580,
+        "path_in_zip": "trumpet_G4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_1_forte_normal.mp3",
+        "size": 13177,
+        "path_in_zip": "trumpet_G4_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_1_fortissimo_normal.mp3",
+        "size": 11297,
+        "path_in_zip": "trumpet_G4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G4_1_pianissimo_normal.mp3",
+        "size": 16311,
+        "path_in_zip": "trumpet_G4_1_pianissimo_normal.mp3"
+      }
+    ],
+    "G5": [
+      {
+        "file": "trumpet_G5_025_forte_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_G5_025_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_025_mezzo-forte_normal.mp3",
+        "size": 7535,
+        "path_in_zip": "trumpet_G5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_025_pianissimo_normal.mp3",
+        "size": 8162,
+        "path_in_zip": "trumpet_G5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_05_forte_normal.mp3",
+        "size": 10043,
+        "path_in_zip": "trumpet_G5_05_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_05_mezzo-forte_normal.mp3",
+        "size": 10043,
+        "path_in_zip": "trumpet_G5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_05_pianissimo_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_G5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_15_forte_normal.mp3",
+        "size": 20910,
+        "path_in_zip": "trumpet_G5_15_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_15_mezzo-forte_normal.mp3",
+        "size": 22581,
+        "path_in_zip": "trumpet_G5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_15_pianissimo_normal.mp3",
+        "size": 21328,
+        "path_in_zip": "trumpet_G5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_1_forte_normal.mp3",
+        "size": 11715,
+        "path_in_zip": "trumpet_G5_1_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_1_mezzo-forte_normal.mp3",
+        "size": 11088,
+        "path_in_zip": "trumpet_G5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_1_pianissimo_normal.mp3",
+        "size": 14013,
+        "path_in_zip": "trumpet_G5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_long_forte_normal.mp3",
+        "size": 14013,
+        "path_in_zip": "trumpet_G5_long_forte_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_long_mezzo-piano_normal.mp3",
+        "size": 12969,
+        "path_in_zip": "trumpet_G5_long_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_long_pianissimo_normal.mp3",
+        "size": 16103,
+        "path_in_zip": "trumpet_G5_long_pianissimo_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_long_piano_normal.mp3",
+        "size": 14014,
+        "path_in_zip": "trumpet_G5_long_piano_normal.mp3"
+      },
+      {
+        "file": "trumpet_G5_very-long_fortissimo_normal.mp3",
+        "size": 13386,
+        "path_in_zip": "trumpet_G5_very-long_fortissimo_normal.mp3"
+      }
+    ]
+  }
+}

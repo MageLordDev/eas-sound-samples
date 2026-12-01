@@ -1,0 +1,26 @@
+{
+  "piano": "notes.json",
+  "instruments": {
+    "double_bass": "instruments/double_bass/notes.json",
+    "cello": "instruments/cello/notes.json",
+    "guitar": "instruments/guitar/notes.json",
+    "banjo": "instruments/banjo/notes.json",
+    "bassoon": "instruments/bassoon/notes.json",
+    "contrabassoon": "instruments/contrabassoon/notes.json",
+    "trombone": "instruments/trombone/notes.json",
+    "violin": "instruments/violin/notes.json",
+    "saxophone": "instruments/saxophone/notes.json",
+    "clarinet": "instruments/clarinet/notes.json",
+    "trumpet": "instruments/trumpet/notes.json",
+    "mandolin": "instruments/mandolin/notes.json",
+    "bass_clarinet": "instruments/bass_clarinet/notes.json",
+    "oboe": "instruments/oboe/notes.json",
+    "percussion": "instruments/percussion/notes.json",
+    "flute": "instruments/flute/notes.json",
+    "viola": "instruments/viola/notes.json"
+  },
+  "meta": {
+    "meta_steel_guitar": "external/meta-open-sound/meta_steel_guitar_notes.json",
+    "meta_nylon_guitar": "external/meta-open-sound/meta_nylon_guitar_notes.json"
+  }
+}

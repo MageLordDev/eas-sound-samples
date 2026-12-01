@@ -1,0 +1,460 @@
+{
+  "instrument": "banjo",
+  "name": "banjo",
+  "zip": "banjo.zip",
+  "total_samples": 74,
+  "notes": {
+    "A#3": [
+      {
+        "file": "banjo_As3_very-long_forte_normal.mp3",
+        "size": 46914,
+        "path_in_zip": "banjo_As3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_As3_very-long_piano_normal.mp3",
+        "size": 37197,
+        "path_in_zip": "banjo_As3_very-long_piano_normal.mp3"
+      }
+    ],
+    "A#4": [
+      {
+        "file": "banjo_As4_very-long_forte_normal.mp3",
+        "size": 46601,
+        "path_in_zip": "banjo_As4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_As4_very-long_piano_normal.mp3",
+        "size": 40331,
+        "path_in_zip": "banjo_As4_very-long_piano_normal.mp3"
+      }
+    ],
+    "A#5": [
+      {
+        "file": "banjo_As5_very-long_forte_normal.mp3",
+        "size": 42212,
+        "path_in_zip": "banjo_As5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_As5_very-long_piano_normal.mp3",
+        "size": 36256,
+        "path_in_zip": "banjo_As5_very-long_piano_normal.mp3"
+      }
+    ],
+    "A3": [
+      {
+        "file": "banjo_A3_very-long_forte_normal.mp3",
+        "size": 43779,
+        "path_in_zip": "banjo_A3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_A3_very-long_piano_normal.mp3",
+        "size": 44093,
+        "path_in_zip": "banjo_A3_very-long_piano_normal.mp3"
+      }
+    ],
+    "A4": [
+      {
+        "file": "banjo_A4_very-long_forte_normal.mp3",
+        "size": 47855,
+        "path_in_zip": "banjo_A4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_A4_very-long_piano_normal.mp3",
+        "size": 40018,
+        "path_in_zip": "banjo_A4_very-long_piano_normal.mp3"
+      }
+    ],
+    "A5": [
+      {
+        "file": "banjo_A5_very-long_forte_normal.mp3",
+        "size": 48481,
+        "path_in_zip": "banjo_A5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_A5_very-long_piano_normal.mp3",
+        "size": 39077,
+        "path_in_zip": "banjo_A5_very-long_piano_normal.mp3"
+      }
+    ],
+    "B3": [
+      {
+        "file": "banjo_B3_very-long_forte_normal.mp3",
+        "size": 48481,
+        "path_in_zip": "banjo_B3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_B3_very-long_piano_normal.mp3",
+        "size": 42839,
+        "path_in_zip": "banjo_B3_very-long_piano_normal.mp3"
+      }
+    ],
+    "B4": [
+      {
+        "file": "banjo_B4_very-long_forte_normal.mp3",
+        "size": 46601,
+        "path_in_zip": "banjo_B4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_B4_very-long_piano_normal.mp3",
+        "size": 45974,
+        "path_in_zip": "banjo_B4_very-long_piano_normal.mp3"
+      }
+    ],
+    "B5": [
+      {
+        "file": "banjo_B5_very-long_forte_normal.mp3",
+        "size": 46287,
+        "path_in_zip": "banjo_B5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_B5_very-long_piano_normal.mp3",
+        "size": 47228,
+        "path_in_zip": "banjo_B5_very-long_piano_normal.mp3"
+      }
+    ],
+    "C#3": [
+      {
+        "file": "banjo_Cs3_very-long_forte_normal.mp3",
+        "size": 44093,
+        "path_in_zip": "banjo_Cs3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Cs3_very-long_piano_normal.mp3",
+        "size": 46601,
+        "path_in_zip": "banjo_Cs3_very-long_piano_normal.mp3"
+      }
+    ],
+    "C#4": [
+      {
+        "file": "banjo_Cs4_very-long_forte_normal.mp3",
+        "size": 45347,
+        "path_in_zip": "banjo_Cs4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Cs4_very-long_piano_normal.mp3",
+        "size": 43779,
+        "path_in_zip": "banjo_Cs4_very-long_piano_normal.mp3"
+      }
+    ],
+    "C#5": [
+      {
+        "file": "banjo_Cs5_very-long_forte_normal.mp3",
+        "size": 45974,
+        "path_in_zip": "banjo_Cs5_very-long_forte_normal.mp3"
+      }
+    ],
+    "C#6": [
+      {
+        "file": "banjo_Cs6_very-long_forte_normal.mp3",
+        "size": 41272,
+        "path_in_zip": "banjo_Cs6_very-long_forte_normal.mp3"
+      }
+    ],
+    "C3": [
+      {
+        "file": "banjo_C3_very-long_forte_normal.mp3",
+        "size": 46601,
+        "path_in_zip": "banjo_C3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_C3_very-long_piano_normal.mp3",
+        "size": 41899,
+        "path_in_zip": "banjo_C3_very-long_piano_normal.mp3"
+      }
+    ],
+    "C4": [
+      {
+        "file": "banjo_C4_very-long_forte_normal.mp3",
+        "size": 44093,
+        "path_in_zip": "banjo_C4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_C4_very-long_piano_normal.mp3",
+        "size": 42212,
+        "path_in_zip": "banjo_C4_very-long_piano_normal.mp3"
+      }
+    ],
+    "C5": [
+      {
+        "file": "banjo_C5_very-long_forte_normal.mp3",
+        "size": 46287,
+        "path_in_zip": "banjo_C5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_C5_very-long_piano_normal.mp3",
+        "size": 44093,
+        "path_in_zip": "banjo_C5_very-long_piano_normal.mp3"
+      }
+    ],
+    "C6": [
+      {
+        "file": "banjo_C6_very-long_forte_normal.mp3",
+        "size": 44720,
+        "path_in_zip": "banjo_C6_very-long_forte_normal.mp3"
+      }
+    ],
+    "D#3": [
+      {
+        "file": "banjo_Ds3_very-long_forte_normal.mp3",
+        "size": 47228,
+        "path_in_zip": "banjo_Ds3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Ds3_very-long_piano_normal.mp3",
+        "size": 45974,
+        "path_in_zip": "banjo_Ds3_very-long_piano_normal.mp3"
+      }
+    ],
+    "D#4": [
+      {
+        "file": "banjo_Ds4_very-long_forte_normal.mp3",
+        "size": 47228,
+        "path_in_zip": "banjo_Ds4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Ds4_very-long_piano_normal.mp3",
+        "size": 46287,
+        "path_in_zip": "banjo_Ds4_very-long_piano_normal.mp3"
+      }
+    ],
+    "D#5": [
+      {
+        "file": "banjo_Ds5_very-long_forte_normal.mp3",
+        "size": 38450,
+        "path_in_zip": "banjo_Ds5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Ds5_very-long_piano_normal.mp3",
+        "size": 46287,
+        "path_in_zip": "banjo_Ds5_very-long_piano_normal.mp3"
+      }
+    ],
+    "D#6": [
+      {
+        "file": "banjo_Ds6_very-long_forte_normal.mp3",
+        "size": 43779,
+        "path_in_zip": "banjo_Ds6_very-long_forte_normal.mp3"
+      }
+    ],
+    "D3": [
+      {
+        "file": "banjo_D3_very-long_forte_normal.mp3",
+        "size": 48168,
+        "path_in_zip": "banjo_D3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_D3_very-long_piano_normal.mp3",
+        "size": 44406,
+        "path_in_zip": "banjo_D3_very-long_piano_normal.mp3"
+      }
+    ],
+    "D4": [
+      {
+        "file": "banjo_D4_very-long_forte_normal.mp3",
+        "size": 45974,
+        "path_in_zip": "banjo_D4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_D4_very-long_piano_normal.mp3",
+        "size": 45347,
+        "path_in_zip": "banjo_D4_very-long_piano_normal.mp3"
+      }
+    ],
+    "D5": [
+      {
+        "file": "banjo_D5_very-long_forte_normal.mp3",
+        "size": 45347,
+        "path_in_zip": "banjo_D5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_D5_very-long_piano_normal.mp3",
+        "size": 42212,
+        "path_in_zip": "banjo_D5_very-long_piano_normal.mp3"
+      }
+    ],
+    "D6": [
+      {
+        "file": "banjo_D6_very-long_forte_normal.mp3",
+        "size": 42839,
+        "path_in_zip": "banjo_D6_very-long_forte_normal.mp3"
+      }
+    ],
+    "E3": [
+      {
+        "file": "banjo_E3_very-long_forte_normal.mp3",
+        "size": 41899,
+        "path_in_zip": "banjo_E3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_E3_very-long_piano_normal.mp3",
+        "size": 45033,
+        "path_in_zip": "banjo_E3_very-long_piano_normal.mp3"
+      }
+    ],
+    "E4": [
+      {
+        "file": "banjo_E4_very-long_forte_normal.mp3",
+        "size": 47228,
+        "path_in_zip": "banjo_E4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_E4_very-long_piano_normal.mp3",
+        "size": 43466,
+        "path_in_zip": "banjo_E4_very-long_piano_normal.mp3"
+      }
+    ],
+    "E5": [
+      {
+        "file": "banjo_E5_very-long_forte_normal.mp3",
+        "size": 47855,
+        "path_in_zip": "banjo_E5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_E5_very-long_piano_normal.mp3",
+        "size": 45347,
+        "path_in_zip": "banjo_E5_very-long_piano_normal.mp3"
+      }
+    ],
+    "E6": [
+      {
+        "file": "banjo_E6_very-long_forte_normal.mp3",
+        "size": 43466,
+        "path_in_zip": "banjo_E6_very-long_forte_normal.mp3"
+      }
+    ],
+    "F#3": [
+      {
+        "file": "banjo_Fs3_very-long_forte_normal.mp3",
+        "size": 40018,
+        "path_in_zip": "banjo_Fs3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Fs3_very-long_piano_normal.mp3",
+        "size": 43466,
+        "path_in_zip": "banjo_Fs3_very-long_piano_normal.mp3"
+      }
+    ],
+    "F#4": [
+      {
+        "file": "banjo_Fs4_very-long_forte_normal.mp3",
+        "size": 45660,
+        "path_in_zip": "banjo_Fs4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Fs4_very-long_piano_normal.mp3",
+        "size": 46287,
+        "path_in_zip": "banjo_Fs4_very-long_piano_normal.mp3"
+      }
+    ],
+    "F#5": [
+      {
+        "file": "banjo_Fs5_very-long_forte_normal.mp3",
+        "size": 44406,
+        "path_in_zip": "banjo_Fs5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Fs5_very-long_piano_normal.mp3",
+        "size": 37823,
+        "path_in_zip": "banjo_Fs5_very-long_piano_normal.mp3"
+      }
+    ],
+    "F3": [
+      {
+        "file": "banjo_F3_very-long_forte_normal.mp3",
+        "size": 43152,
+        "path_in_zip": "banjo_F3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_F3_very-long_piano_normal.mp3",
+        "size": 45974,
+        "path_in_zip": "banjo_F3_very-long_piano_normal.mp3"
+      }
+    ],
+    "F4": [
+      {
+        "file": "banjo_F4_very-long_forte_normal.mp3",
+        "size": 36883,
+        "path_in_zip": "banjo_F4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_F4_very-long_piano_normal.mp3",
+        "size": 40958,
+        "path_in_zip": "banjo_F4_very-long_piano_normal.mp3"
+      }
+    ],
+    "F5": [
+      {
+        "file": "banjo_F5_very-long_forte_normal.mp3",
+        "size": 38450,
+        "path_in_zip": "banjo_F5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_F5_very-long_piano_normal.mp3",
+        "size": 40331,
+        "path_in_zip": "banjo_F5_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#3": [
+      {
+        "file": "banjo_Gs3_very-long_forte_normal.mp3",
+        "size": 45974,
+        "path_in_zip": "banjo_Gs3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Gs3_very-long_piano_normal.mp3",
+        "size": 44093,
+        "path_in_zip": "banjo_Gs3_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#4": [
+      {
+        "file": "banjo_Gs4_very-long_forte_normal.mp3",
+        "size": 47855,
+        "path_in_zip": "banjo_Gs4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_Gs4_very-long_piano_normal.mp3",
+        "size": 35943,
+        "path_in_zip": "banjo_Gs4_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#5": [
+      {
+        "file": "banjo_Gs5_very-long_piano_normal.mp3",
+        "size": 45347,
+        "path_in_zip": "banjo_Gs5_very-long_piano_normal.mp3"
+      }
+    ],
+    "G3": [
+      {
+        "file": "banjo_G3_very-long_forte_normal.mp3",
+        "size": 41272,
+        "path_in_zip": "banjo_G3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_G3_very-long_piano_normal.mp3",
+        "size": 45347,
+        "path_in_zip": "banjo_G3_very-long_piano_normal.mp3"
+      }
+    ],
+    "G4": [
+      {
+        "file": "banjo_G4_very-long_piano_normal.mp3",
+        "size": 46601,
+        "path_in_zip": "banjo_G4_very-long_piano_normal.mp3"
+      }
+    ],
+    "G5": [
+      {
+        "file": "banjo_G5_very-long_forte_normal.mp3",
+        "size": 46914,
+        "path_in_zip": "banjo_G5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "banjo_G5_very-long_piano_normal.mp3",
+        "size": 44406,
+        "path_in_zip": "banjo_G5_very-long_piano_normal.mp3"
+      }
+    ]
+  }
+}

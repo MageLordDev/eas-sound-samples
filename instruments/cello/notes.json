@@ -1,0 +1,4561 @@
+{
+  "instrument": "cello",
+  "name": "cello",
+  "zip": "cello.zip",
+  "total_samples": 889,
+  "notes": {
+    "A#2": [
+      {
+        "file": "cello_As2_025_forte_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_As2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_025_fortissimo_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_As2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 7731,
+        "path_in_zip": "cello_As2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_As2_025_mezzo-piano_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_As2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_025_pianissimo_arco-normal.mp3",
+        "size": 8670,
+        "path_in_zip": "cello_As2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_05_forte_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_As2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_05_fortissimo_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_As2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_05_mezzo-piano_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_As2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_05_pianissimo_arco-normal.mp3",
+        "size": 10551,
+        "path_in_zip": "cello_As2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_15_forte_arco-normal.mp3",
+        "size": 30927,
+        "path_in_zip": "cello_As2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_15_fortissimo_arco-normal.mp3",
+        "size": 27166,
+        "path_in_zip": "cello_As2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_15_pianissimo_arco-normal.mp3",
+        "size": 29359,
+        "path_in_zip": "cello_As2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_15_piano_arco-normal.mp3",
+        "size": 29673,
+        "path_in_zip": "cello_As2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_1_forte_arco-normal.mp3",
+        "size": 17135,
+        "path_in_zip": "cello_As2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_1_fortissimo_arco-normal.mp3",
+        "size": 16194,
+        "path_in_zip": "cello_As2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_As2_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_As2_1_mezzo-piano_arco-normal.mp3",
+        "size": 18075,
+        "path_in_zip": "cello_As2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As2_1_mezzo-piano_molto-vibrato.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_As2_1_mezzo-piano_molto-vibrato.mp3"
+      },
+      {
+        "file": "cello_As2_1_mezzo-piano_non-vibrato.mp3",
+        "size": 10866,
+        "path_in_zip": "cello_As2_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_As2_1_pianissimo_arco-normal.mp3",
+        "size": 17134,
+        "path_in_zip": "cello_As2_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "A#3": [
+      {
+        "file": "cello_As3_025_forte_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_As3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_025_fortissimo_arco-normal.mp3",
+        "size": 7731,
+        "path_in_zip": "cello_As3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_025_mezzo-piano_arco-normal.mp3",
+        "size": 8357,
+        "path_in_zip": "cello_As3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_025_pianissimo_arco-normal.mp3",
+        "size": 7732,
+        "path_in_zip": "cello_As3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_05_forte_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_As3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_05_fortissimo_arco-normal.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_As3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_05_mezzo-piano_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_As3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_05_pianissimo_arco-normal.mp3",
+        "size": 9613,
+        "path_in_zip": "cello_As3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_15_forte_arco-normal.mp3",
+        "size": 29673,
+        "path_in_zip": "cello_As3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_15_fortissimo_arco-normal.mp3",
+        "size": 20897,
+        "path_in_zip": "cello_As3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_15_mezzo-piano_arco-normal.mp3",
+        "size": 27166,
+        "path_in_zip": "cello_As3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_15_pianissimo_arco-normal.mp3",
+        "size": 25600,
+        "path_in_zip": "cello_As3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_1_forte_arco-normal.mp3",
+        "size": 15567,
+        "path_in_zip": "cello_As3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_1_fortissimo_arco-normal.mp3",
+        "size": 14628,
+        "path_in_zip": "cello_As3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_1_mezzo-piano_arco-normal.mp3",
+        "size": 17448,
+        "path_in_zip": "cello_As3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As3_1_pianissimo_arco-normal.mp3",
+        "size": 13688,
+        "path_in_zip": "cello_As3_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "A#4": [
+      {
+        "file": "cello_As4_025_forte_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_As4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_025_fortissimo_arco-normal.mp3",
+        "size": 8985,
+        "path_in_zip": "cello_As4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_025_mezzo-piano_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_As4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_025_pianissimo_arco-normal.mp3",
+        "size": 8673,
+        "path_in_zip": "cello_As4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_05_forte_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_As4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_05_fortissimo_arco-normal.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_As4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_05_mezzo-piano_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_As4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_05_pianissimo_arco-normal.mp3",
+        "size": 8673,
+        "path_in_zip": "cello_As4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_15_forte_arco-normal.mp3",
+        "size": 29360,
+        "path_in_zip": "cello_As4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_15_fortissimo_arco-normal.mp3",
+        "size": 25913,
+        "path_in_zip": "cello_As4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_15_mezzo-piano_arco-normal.mp3",
+        "size": 32495,
+        "path_in_zip": "cello_As4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_15_pianissimo_arco-normal.mp3",
+        "size": 29048,
+        "path_in_zip": "cello_As4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_1_forte_arco-normal.mp3",
+        "size": 15254,
+        "path_in_zip": "cello_As4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_1_fortissimo_arco-normal.mp3",
+        "size": 13374,
+        "path_in_zip": "cello_As4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_1_mezzo-piano_arco-normal.mp3",
+        "size": 16194,
+        "path_in_zip": "cello_As4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_1_pianissimo_arco-normal.mp3",
+        "size": 13061,
+        "path_in_zip": "cello_As4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As4_long_mezzo-forte_arco-harmonic.mp3",
+        "size": 16509,
+        "path_in_zip": "cello_As4_long_mezzo-forte_arco-harmonic.mp3"
+      }
+    ],
+    "A#5": [
+      {
+        "file": "cello_As5_025_forte_arco-normal.mp3",
+        "size": 8671,
+        "path_in_zip": "cello_As5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_025_fortissimo_arco-normal.mp3",
+        "size": 8358,
+        "path_in_zip": "cello_As5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_025_mezzo-piano_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_As5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_025_pianissimo_arco-normal.mp3",
+        "size": 8044,
+        "path_in_zip": "cello_As5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_05_forte_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_As5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_05_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_As5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_05_mezzo-piano_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_As5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_05_pianissimo_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_As5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_15_forte_arco-normal.mp3",
+        "size": 27479,
+        "path_in_zip": "cello_As5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_15_fortissimo_arco-normal.mp3",
+        "size": 24659,
+        "path_in_zip": "cello_As5_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_15_mezzo-piano_arco-normal.mp3",
+        "size": 28733,
+        "path_in_zip": "cello_As5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_15_pianissimo_arco-normal.mp3",
+        "size": 21837,
+        "path_in_zip": "cello_As5_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_1_forte_arco-normal.mp3",
+        "size": 14940,
+        "path_in_zip": "cello_As5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_1_fortissimo_arco-normal.mp3",
+        "size": 14001,
+        "path_in_zip": "cello_As5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_1_mezzo-piano_arco-normal.mp3",
+        "size": 14940,
+        "path_in_zip": "cello_As5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_As5_1_pianissimo_arco-normal.mp3",
+        "size": 14627,
+        "path_in_zip": "cello_As5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "A#6": [
+      {
+        "file": "cello_As6_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 11493,
+        "path_in_zip": "cello_As6_1_mezzo-forte_arco-harmonic.mp3"
+      }
+    ],
+    "A2": [
+      {
+        "file": "cello_A2_025_forte_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_A2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_025_fortissimo_arco-normal.mp3",
+        "size": 9612,
+        "path_in_zip": "cello_A2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_A2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_A2_025_mezzo-piano_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_A2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_025_pianissimo_arco-normal.mp3",
+        "size": 9297,
+        "path_in_zip": "cello_A2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_05_forte_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_A2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_05_fortissimo_arco-normal.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_A2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_05_mezzo-piano_arco-normal.mp3",
+        "size": 13373,
+        "path_in_zip": "cello_A2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_05_pianissimo_arco-normal.mp3",
+        "size": 12431,
+        "path_in_zip": "cello_A2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_15_forte_arco-normal.mp3",
+        "size": 29046,
+        "path_in_zip": "cello_A2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_15_pianissimo_arco-normal.mp3",
+        "size": 30299,
+        "path_in_zip": "cello_A2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_15_piano_arco-normal.mp3",
+        "size": 29360,
+        "path_in_zip": "cello_A2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_1_forte_arco-normal.mp3",
+        "size": 18075,
+        "path_in_zip": "cello_A2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_1_fortissimo_arco-normal.mp3",
+        "size": 15568,
+        "path_in_zip": "cello_A2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_1_mezzo-piano_arco-normal.mp3",
+        "size": 19015,
+        "path_in_zip": "cello_A2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A2_1_mezzo-piano_non-vibrato.mp3",
+        "size": 11180,
+        "path_in_zip": "cello_A2_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_A2_1_pianissimo_arco-normal.mp3",
+        "size": 17134,
+        "path_in_zip": "cello_A2_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "A3": [
+      {
+        "file": "cello_A3_025_forte_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_A3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_025_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_A3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 8045,
+        "path_in_zip": "cello_A3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_A3_025_mezzo-piano_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_A3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_025_pianissimo_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_A3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_05_forte_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_A3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_05_fortissimo_arco-normal.mp3",
+        "size": 10866,
+        "path_in_zip": "cello_A3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_05_mezzo-piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_A3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_15_forte_arco-normal.mp3",
+        "size": 32181,
+        "path_in_zip": "cello_A3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_15_mezzo-piano_arco-normal.mp3",
+        "size": 32181,
+        "path_in_zip": "cello_A3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_1_forte_arco-normal.mp3",
+        "size": 18702,
+        "path_in_zip": "cello_A3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_1_fortissimo_arco-normal.mp3",
+        "size": 14628,
+        "path_in_zip": "cello_A3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 12120,
+        "path_in_zip": "cello_A3_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_A3_1_mezzo-piano_arco-normal.mp3",
+        "size": 20896,
+        "path_in_zip": "cello_A3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_1_mezzo-piano_non-vibrato.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_A3_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_A3_1_pianissimo_arco-normal.mp3",
+        "size": 20269,
+        "path_in_zip": "cello_A3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 103653,
+        "path_in_zip": "cello_A3_phrase_cresc-decresc_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A3_phrase_fortissimo_arco-tremolo.mp3",
+        "size": 154749,
+        "path_in_zip": "cello_A3_phrase_fortissimo_arco-tremolo.mp3"
+      },
+      {
+        "file": "cello_A3_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 157570,
+        "path_in_zip": "cello_A3_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "cello_A3_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 142523,
+        "path_in_zip": "cello_A3_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_A3_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 128104,
+        "path_in_zip": "cello_A3_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_A3_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 135627,
+        "path_in_zip": "cello_A3_phrase_mezzo-forte_arco-staccato.mp3"
+      }
+    ],
+    "A4": [
+      {
+        "file": "cello_A4_025_forte_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_A4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_025_fortissimo_arco-normal.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_A4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 7731,
+        "path_in_zip": "cello_A4_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_A4_025_mezzo-piano_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_A4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_025_pianissimo_arco-normal.mp3",
+        "size": 7419,
+        "path_in_zip": "cello_A4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_05_forte_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_A4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_05_mezzo-piano_arco-normal.mp3",
+        "size": 13373,
+        "path_in_zip": "cello_A4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_05_pianissimo_arco-normal.mp3",
+        "size": 10240,
+        "path_in_zip": "cello_A4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_15_forte_arco-normal.mp3",
+        "size": 27479,
+        "path_in_zip": "cello_A4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_15_mezzo-piano_arco-normal.mp3",
+        "size": 33121,
+        "path_in_zip": "cello_A4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_1_forte_arco-normal.mp3",
+        "size": 17448,
+        "path_in_zip": "cello_A4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_1_fortissimo_arco-normal.mp3",
+        "size": 14001,
+        "path_in_zip": "cello_A4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 12747,
+        "path_in_zip": "cello_A4_1_mezzo-forte_arco-harmonic.mp3"
+      },
+      {
+        "file": "cello_A4_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 11180,
+        "path_in_zip": "cello_A4_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_A4_1_mezzo-piano_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_A4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_1_mezzo-piano_molto-vibrato.mp3",
+        "size": 12747,
+        "path_in_zip": "cello_A4_1_mezzo-piano_molto-vibrato.mp3"
+      },
+      {
+        "file": "cello_A4_1_pianissimo_arco-normal.mp3",
+        "size": 17450,
+        "path_in_zip": "cello_A4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A4_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 144718,
+        "path_in_zip": "cello_A4_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "cello_A4_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 135627,
+        "path_in_zip": "cello_A4_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_A4_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 117132,
+        "path_in_zip": "cello_A4_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_A4_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 125282,
+        "path_in_zip": "cello_A4_phrase_mezzo-forte_arco-staccato.mp3"
+      }
+    ],
+    "A5": [
+      {
+        "file": "cello_A5_025_forte_arco-normal.mp3",
+        "size": 8671,
+        "path_in_zip": "cello_A5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_025_fortissimo_arco-normal.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_A5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_025_mezzo-piano_arco-normal.mp3",
+        "size": 8357,
+        "path_in_zip": "cello_A5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_025_pianissimo_arco-normal.mp3",
+        "size": 7730,
+        "path_in_zip": "cello_A5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_05_forte_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_A5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_05_fortissimo_arco-normal.mp3",
+        "size": 14001,
+        "path_in_zip": "cello_A5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_05_mezzo-piano_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_A5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_05_pianissimo_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_A5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_15_forte_arco-normal.mp3",
+        "size": 26852,
+        "path_in_zip": "cello_A5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_15_mezzo-piano_arco-normal.mp3",
+        "size": 29360,
+        "path_in_zip": "cello_A5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_15_pianissimo_arco-normal.mp3",
+        "size": 23717,
+        "path_in_zip": "cello_A5_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_1_forte_arco-normal.mp3",
+        "size": 15254,
+        "path_in_zip": "cello_A5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_1_fortissimo_arco-normal.mp3",
+        "size": 23091,
+        "path_in_zip": "cello_A5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 11493,
+        "path_in_zip": "cello_A5_1_mezzo-forte_arco-harmonic.mp3"
+      },
+      {
+        "file": "cello_A5_1_mezzo-piano_arco-normal.mp3",
+        "size": 16194,
+        "path_in_zip": "cello_A5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_A5_1_pianissimo_arco-normal.mp3",
+        "size": 15567,
+        "path_in_zip": "cello_A5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "B2": [
+      {
+        "file": "cello_B2_025_forte_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_B2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_025_fortissimo_arco-normal.mp3",
+        "size": 8671,
+        "path_in_zip": "cello_B2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 8985,
+        "path_in_zip": "cello_B2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_B2_025_mezzo-piano_arco-normal.mp3",
+        "size": 13373,
+        "path_in_zip": "cello_B2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_025_pianissimo_arco-normal.mp3",
+        "size": 8983,
+        "path_in_zip": "cello_B2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_025_piano_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_B2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_05_forte_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_B2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_05_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_B2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_05_mezzo-piano_arco-normal.mp3",
+        "size": 14000,
+        "path_in_zip": "cello_B2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_05_pianissimo_arco-normal.mp3",
+        "size": 11491,
+        "path_in_zip": "cello_B2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_15_forte_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_B2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_15_fortissimo_arco-normal.mp3",
+        "size": 26853,
+        "path_in_zip": "cello_B2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_15_pianissimo_arco-normal.mp3",
+        "size": 29986,
+        "path_in_zip": "cello_B2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_15_piano_arco-normal.mp3",
+        "size": 31241,
+        "path_in_zip": "cello_B2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_1_forte_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_B2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_1_fortissimo_arco-normal.mp3",
+        "size": 14314,
+        "path_in_zip": "cello_B2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B2_1_mezzo-piano_arco-major-trill.mp3",
+        "size": 11493,
+        "path_in_zip": "cello_B2_1_mezzo-piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_B2_1_pianissimo_arco-normal.mp3",
+        "size": 14939,
+        "path_in_zip": "cello_B2_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "B3": [
+      {
+        "file": "cello_B3_025_forte_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_B3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_025_fortissimo_arco-normal.mp3",
+        "size": 8045,
+        "path_in_zip": "cello_B3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_025_pianissimo_arco-normal.mp3",
+        "size": 7419,
+        "path_in_zip": "cello_B3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_05_forte_arco-normal.mp3",
+        "size": 14940,
+        "path_in_zip": "cello_B3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_05_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_B3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_05_mezzo-piano_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_B3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_05_pianissimo_arco-normal.mp3",
+        "size": 9613,
+        "path_in_zip": "cello_B3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_15_forte_arco-normal.mp3",
+        "size": 29360,
+        "path_in_zip": "cello_B3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_15_fortissimo_arco-normal.mp3",
+        "size": 26226,
+        "path_in_zip": "cello_B3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_15_mezzo-piano_arco-normal.mp3",
+        "size": 32808,
+        "path_in_zip": "cello_B3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_15_pianissimo_arco-normal.mp3",
+        "size": 29362,
+        "path_in_zip": "cello_B3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_1_fortissimo_arco-normal.mp3",
+        "size": 14001,
+        "path_in_zip": "cello_B3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_1_mezzo-piano_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_B3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B3_1_pianissimo_arco-normal.mp3",
+        "size": 13688,
+        "path_in_zip": "cello_B3_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "B4": [
+      {
+        "file": "cello_B4_025_forte_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_B4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_025_fortissimo_arco-normal.mp3",
+        "size": 8672,
+        "path_in_zip": "cello_B4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_025_mezzo-piano_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_B4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_025_pianissimo_arco-normal.mp3",
+        "size": 7419,
+        "path_in_zip": "cello_B4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_05_forte_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_B4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_05_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_B4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_05_mezzo-piano_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_B4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_05_pianissimo_arco-normal.mp3",
+        "size": 10240,
+        "path_in_zip": "cello_B4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_15_forte_arco-normal.mp3",
+        "size": 29360,
+        "path_in_zip": "cello_B4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_15_fortissimo_arco-normal.mp3",
+        "size": 24659,
+        "path_in_zip": "cello_B4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_15_mezzo-piano_arco-normal.mp3",
+        "size": 32495,
+        "path_in_zip": "cello_B4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_15_pianissimo_arco-normal.mp3",
+        "size": 28108,
+        "path_in_zip": "cello_B4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_1_forte_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_B4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_1_fortissimo_arco-normal.mp3",
+        "size": 14628,
+        "path_in_zip": "cello_B4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_B4_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_B4_1_mezzo-piano_arco-normal.mp3",
+        "size": 18075,
+        "path_in_zip": "cello_B4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B4_1_pianissimo_arco-normal.mp3",
+        "size": 17450,
+        "path_in_zip": "cello_B4_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "B5": [
+      {
+        "file": "cello_B5_025_forte_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_B5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_025_fortissimo_arco-normal.mp3",
+        "size": 8985,
+        "path_in_zip": "cello_B5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_025_mezzo-piano_arco-normal.mp3",
+        "size": 8357,
+        "path_in_zip": "cello_B5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_025_pianissimo_arco-normal.mp3",
+        "size": 6790,
+        "path_in_zip": "cello_B5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_05_forte_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_B5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_05_fortissimo_arco-normal.mp3",
+        "size": 8358,
+        "path_in_zip": "cello_B5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_05_mezzo-piano_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_B5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_05_pianissimo_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_B5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_15_forte_arco-normal.mp3",
+        "size": 26852,
+        "path_in_zip": "cello_B5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_15_fortissimo_arco-normal.mp3",
+        "size": 23091,
+        "path_in_zip": "cello_B5_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_15_mezzo-piano_arco-normal.mp3",
+        "size": 29046,
+        "path_in_zip": "cello_B5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_15_pianissimo_arco-normal.mp3",
+        "size": 23090,
+        "path_in_zip": "cello_B5_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_1_forte_arco-normal.mp3",
+        "size": 13686,
+        "path_in_zip": "cello_B5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_1_fortissimo_arco-normal.mp3",
+        "size": 13687,
+        "path_in_zip": "cello_B5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_1_mezzo-piano_arco-normal.mp3",
+        "size": 14313,
+        "path_in_zip": "cello_B5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_B5_1_pianissimo_arco-normal.mp3",
+        "size": 14940,
+        "path_in_zip": "cello_B5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "C#2": [
+      {
+        "file": "cello_Cs2_025_forte_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_Cs2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_025_fortissimo_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_Cs2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 8045,
+        "path_in_zip": "cello_Cs2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_Cs2_025_mezzo-piano_arco-normal.mp3",
+        "size": 13686,
+        "path_in_zip": "cello_Cs2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_025_pianissimo_arco-normal.mp3",
+        "size": 9610,
+        "path_in_zip": "cello_Cs2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_025_piano_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_Cs2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_05_forte_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_Cs2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_05_fortissimo_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_Cs2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_05_pianissimo_arco-normal.mp3",
+        "size": 10551,
+        "path_in_zip": "cello_Cs2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_15_forte_arco-normal.mp3",
+        "size": 31554,
+        "path_in_zip": "cello_Cs2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_15_fortissimo_arco-normal.mp3",
+        "size": 28419,
+        "path_in_zip": "cello_Cs2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_15_pianissimo_arco-normal.mp3",
+        "size": 26851,
+        "path_in_zip": "cello_Cs2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_15_piano_arco-normal.mp3",
+        "size": 31241,
+        "path_in_zip": "cello_Cs2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_1_forte_arco-normal.mp3",
+        "size": 19015,
+        "path_in_zip": "cello_Cs2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_1_fortissimo_arco-normal.mp3",
+        "size": 16194,
+        "path_in_zip": "cello_Cs2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_1_mezzo-piano_arco-normal.mp3",
+        "size": 17135,
+        "path_in_zip": "cello_Cs2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_1_mezzo-piano_non-vibrato.mp3",
+        "size": 11180,
+        "path_in_zip": "cello_Cs2_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_Cs2_1_pianissimo_arco-normal.mp3",
+        "size": 17134,
+        "path_in_zip": "cello_Cs2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs2_1_piano_arco-major-trill.mp3",
+        "size": 11493,
+        "path_in_zip": "cello_Cs2_1_piano_arco-major-trill.mp3"
+      }
+    ],
+    "C#3": [
+      {
+        "file": "cello_Cs3_025_forte_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_Cs3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_025_fortissimo_arco-normal.mp3",
+        "size": 9612,
+        "path_in_zip": "cello_Cs3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_025_pianissimo_arco-normal.mp3",
+        "size": 8670,
+        "path_in_zip": "cello_Cs3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_025_piano_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Cs3_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_05_forte_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_Cs3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_05_fortissimo_arco-normal.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_Cs3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_05_pianissimo_arco-normal.mp3",
+        "size": 10864,
+        "path_in_zip": "cello_Cs3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_05_piano_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_Cs3_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_15_forte_arco-normal.mp3",
+        "size": 28419,
+        "path_in_zip": "cello_Cs3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_15_fortissimo_arco-normal.mp3",
+        "size": 26226,
+        "path_in_zip": "cello_Cs3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_15_pianissimo_arco-normal.mp3",
+        "size": 30299,
+        "path_in_zip": "cello_Cs3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_15_piano_arco-normal.mp3",
+        "size": 29987,
+        "path_in_zip": "cello_Cs3_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_1_forte_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_Cs3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_1_fortissimo_arco-normal.mp3",
+        "size": 15568,
+        "path_in_zip": "cello_Cs3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_1_mezzo-piano_non-vibrato.mp3",
+        "size": 8985,
+        "path_in_zip": "cello_Cs3_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_Cs3_1_pianissimo_arco-normal.mp3",
+        "size": 15880,
+        "path_in_zip": "cello_Cs3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs3_1_piano_arco-normal.mp3",
+        "size": 17448,
+        "path_in_zip": "cello_Cs3_1_piano_arco-normal.mp3"
+      }
+    ],
+    "C#4": [
+      {
+        "file": "cello_Cs4_025_forte_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_Cs4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_025_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_Cs4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_025_mezzo-piano_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_Cs4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_025_pianissimo_arco-normal.mp3",
+        "size": 9300,
+        "path_in_zip": "cello_Cs4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_05_forte_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_Cs4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_05_pianissimo_arco-normal.mp3",
+        "size": 10554,
+        "path_in_zip": "cello_Cs4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_15_forte_arco-normal.mp3",
+        "size": 27792,
+        "path_in_zip": "cello_Cs4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_15_fortissimo_arco-normal.mp3",
+        "size": 25599,
+        "path_in_zip": "cello_Cs4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_15_mezzo-piano_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_Cs4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_15_pianissimo_arco-normal.mp3",
+        "size": 28735,
+        "path_in_zip": "cello_Cs4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_1_forte_arco-normal.mp3",
+        "size": 15254,
+        "path_in_zip": "cello_Cs4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_1_fortissimo_arco-normal.mp3",
+        "size": 14314,
+        "path_in_zip": "cello_Cs4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_1_mezzo-piano_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_Cs4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs4_1_mezzo-piano_non-vibrato.mp3",
+        "size": 8672,
+        "path_in_zip": "cello_Cs4_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_Cs4_1_pianissimo_arco-normal.mp3",
+        "size": 15883,
+        "path_in_zip": "cello_Cs4_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "C#5": [
+      {
+        "file": "cello_Cs5_025_forte_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Cs5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_025_fortissimo_arco-normal.mp3",
+        "size": 8672,
+        "path_in_zip": "cello_Cs5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_025_mezzo-piano_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_Cs5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_025_pianissimo_arco-normal.mp3",
+        "size": 8046,
+        "path_in_zip": "cello_Cs5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_05_forte_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Cs5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_05_fortissimo_arco-normal.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_Cs5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_05_mezzo-piano_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_Cs5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_05_pianissimo_arco-normal.mp3",
+        "size": 9300,
+        "path_in_zip": "cello_Cs5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_15_forte_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_Cs5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_15_fortissimo_arco-normal.mp3",
+        "size": 23405,
+        "path_in_zip": "cello_Cs5_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_15_mezzo-piano_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_Cs5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_1_forte_arco-normal.mp3",
+        "size": 15881,
+        "path_in_zip": "cello_Cs5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_1_fortissimo_arco-normal.mp3",
+        "size": 15255,
+        "path_in_zip": "cello_Cs5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_1_mezzo-piano_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_Cs5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Cs5_1_pianissimo_arco-normal.mp3",
+        "size": 22150,
+        "path_in_zip": "cello_Cs5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "C#6": [
+      {
+        "file": "cello_Cs6_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 12120,
+        "path_in_zip": "cello_Cs6_1_mezzo-forte_arco-harmonic.mp3"
+      }
+    ],
+    "C2": [
+      {
+        "file": "cello_C2_025_forte_arco-normal.mp3",
+        "size": 13373,
+        "path_in_zip": "cello_C2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_025_fortissimo_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_C2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 12433,
+        "path_in_zip": "cello_C2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_C2_025_mezzo-piano_arco-normal.mp3",
+        "size": 13373,
+        "path_in_zip": "cello_C2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_05_forte_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_C2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_05_mezzo-piano_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_C2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_05_pianissimo_arco-normal.mp3",
+        "size": 11177,
+        "path_in_zip": "cello_C2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_15_forte_arco-normal.mp3",
+        "size": 29673,
+        "path_in_zip": "cello_C2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_15_fortissimo_arco-normal.mp3",
+        "size": 28106,
+        "path_in_zip": "cello_C2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_15_pianissimo_arco-normal.mp3",
+        "size": 27791,
+        "path_in_zip": "cello_C2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_15_piano_arco-normal.mp3",
+        "size": 32808,
+        "path_in_zip": "cello_C2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_1_forte_arco-normal.mp3",
+        "size": 19015,
+        "path_in_zip": "cello_C2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_1_fortissimo_arco-normal.mp3",
+        "size": 18388,
+        "path_in_zip": "cello_C2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 13060,
+        "path_in_zip": "cello_C2_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_C2_1_mezzo-piano_arco-normal.mp3",
+        "size": 18388,
+        "path_in_zip": "cello_C2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_1_mezzo-piano_molto-vibrato.mp3",
+        "size": 12747,
+        "path_in_zip": "cello_C2_1_mezzo-piano_molto-vibrato.mp3"
+      },
+      {
+        "file": "cello_C2_1_mezzo-piano_non-vibrato.mp3",
+        "size": 13374,
+        "path_in_zip": "cello_C2_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_C2_1_pianissimo_arco-normal.mp3",
+        "size": 15880,
+        "path_in_zip": "cello_C2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C2_1_piano_arco-major-trill.mp3",
+        "size": 13060,
+        "path_in_zip": "cello_C2_1_piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_forte_con-sord.mp3",
+        "size": 248162,
+        "path_in_zip": "cello_C2_phrase_forte_con-sord.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_forte_molto-vibrato.mp3",
+        "size": 151614,
+        "path_in_zip": "cello_C2_phrase_forte_molto-vibrato.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_forte_non-vibrato.mp3",
+        "size": 173557,
+        "path_in_zip": "cello_C2_phrase_forte_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_forte_snap-pizz.mp3",
+        "size": 221204,
+        "path_in_zip": "cello_C2_phrase_forte_snap-pizz.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_fortissimo_arco-au-talon.mp3",
+        "size": 173557,
+        "path_in_zip": "cello_C2_phrase_fortissimo_arco-au-talon.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_fortissimo_arco-sul-ponticello.mp3",
+        "size": 161331,
+        "path_in_zip": "cello_C2_phrase_fortissimo_arco-sul-ponticello.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_fortissimo_pizz-normal.mp3",
+        "size": 231235,
+        "path_in_zip": "cello_C2_phrase_fortissimo_pizz-normal.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_mezzo-forte_arco-col-legno-tratto.mp3",
+        "size": 282017,
+        "path_in_zip": "cello_C2_phrase_mezzo-forte_arco-col-legno-tratto.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 177318,
+        "path_in_zip": "cello_C2_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_mezzo-forte_arco-glissando.mp3",
+        "size": 270419,
+        "path_in_zip": "cello_C2_phrase_mezzo-forte_arco-glissando.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 156002,
+        "path_in_zip": "cello_C2_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 132179,
+        "path_in_zip": "cello_C2_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 140329,
+        "path_in_zip": "cello_C2_phrase_mezzo-forte_arco-staccato.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_mezzo-piano_arco-tremolo.mp3",
+        "size": 274494,
+        "path_in_zip": "cello_C2_phrase_mezzo-piano_arco-tremolo.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_piano_arco-sul-tasto.mp3",
+        "size": 156629,
+        "path_in_zip": "cello_C2_phrase_piano_arco-sul-tasto.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_piano_con-sord.mp3",
+        "size": 247536,
+        "path_in_zip": "cello_C2_phrase_piano_con-sord.mp3"
+      },
+      {
+        "file": "cello_C2_phrase_piano_pizz-normal.mp3",
+        "size": 241266,
+        "path_in_zip": "cello_C2_phrase_piano_pizz-normal.mp3"
+      }
+    ],
+    "C3": [
+      {
+        "file": "cello_C3_025_forte_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_C3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_025_fortissimo_arco-normal.mp3",
+        "size": 8358,
+        "path_in_zip": "cello_C3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 8045,
+        "path_in_zip": "cello_C3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_C3_025_mezzo-piano_arco-normal.mp3",
+        "size": 13059,
+        "path_in_zip": "cello_C3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_025_piano_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_C3_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_05_forte_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_C3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_05_fortissimo_arco-normal.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_C3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_05_pianissimo_arco-normal.mp3",
+        "size": 8043,
+        "path_in_zip": "cello_C3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_15_forte_arco-normal.mp3",
+        "size": 27166,
+        "path_in_zip": "cello_C3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_15_fortissimo_arco-normal.mp3",
+        "size": 26226,
+        "path_in_zip": "cello_C3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_15_pianissimo_arco-normal.mp3",
+        "size": 30299,
+        "path_in_zip": "cello_C3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_15_piano_arco-normal.mp3",
+        "size": 30614,
+        "path_in_zip": "cello_C3_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_1_forte_arco-normal.mp3",
+        "size": 19956,
+        "path_in_zip": "cello_C3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_1_fortissimo_arco-normal.mp3",
+        "size": 17762,
+        "path_in_zip": "cello_C3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_1_mezzo-piano_arco-major-trill.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_C3_1_mezzo-piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_C3_1_mezzo-piano_arco-normal.mp3",
+        "size": 18702,
+        "path_in_zip": "cello_C3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_1_mezzo-piano_non-vibrato.mp3",
+        "size": 11807,
+        "path_in_zip": "cello_C3_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_C3_1_pianissimo_arco-normal.mp3",
+        "size": 14626,
+        "path_in_zip": "cello_C3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 139389,
+        "path_in_zip": "cello_C3_phrase_cresc-decresc_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C3_phrase_fortissimo_arco-tremolo.mp3",
+        "size": 159137,
+        "path_in_zip": "cello_C3_phrase_fortissimo_arco-tremolo.mp3"
+      },
+      {
+        "file": "cello_C3_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 169795,
+        "path_in_zip": "cello_C3_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "cello_C3_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 159137,
+        "path_in_zip": "cello_C3_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_C3_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 133433,
+        "path_in_zip": "cello_C3_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_C3_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 142210,
+        "path_in_zip": "cello_C3_phrase_mezzo-forte_arco-staccato.mp3"
+      }
+    ],
+    "C4": [
+      {
+        "file": "cello_C4_025_forte_arco-normal.mp3",
+        "size": 13059,
+        "path_in_zip": "cello_C4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_025_fortissimo_arco-normal.mp3",
+        "size": 7418,
+        "path_in_zip": "cello_C4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_025_mezzo-piano_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_C4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_025_pianissimo_arco-normal.mp3",
+        "size": 7732,
+        "path_in_zip": "cello_C4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_05_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_C4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_05_mezzo-piano_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_C4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_05_pianissimo_arco-normal.mp3",
+        "size": 12748,
+        "path_in_zip": "cello_C4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_15_forte_arco-normal.mp3",
+        "size": 28419,
+        "path_in_zip": "cello_C4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_15_fortissimo_arco-normal.mp3",
+        "size": 16195,
+        "path_in_zip": "cello_C4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_15_mezzo-piano_arco-normal.mp3",
+        "size": 33435,
+        "path_in_zip": "cello_C4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_15_pianissimo_arco-normal.mp3",
+        "size": 29048,
+        "path_in_zip": "cello_C4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_1_forte_arco-normal.mp3",
+        "size": 18388,
+        "path_in_zip": "cello_C4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_1_fortissimo_arco-normal.mp3",
+        "size": 24972,
+        "path_in_zip": "cello_C4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 9612,
+        "path_in_zip": "cello_C4_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_C4_1_mezzo-piano_arco-normal.mp3",
+        "size": 17761,
+        "path_in_zip": "cello_C4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_1_pianissimo_arco-normal.mp3",
+        "size": 19017,
+        "path_in_zip": "cello_C4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C4_long_mezzo-forte_arco-harmonic.mp3",
+        "size": 15255,
+        "path_in_zip": "cello_C4_long_mezzo-forte_arco-harmonic.mp3"
+      },
+      {
+        "file": "cello_C4_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 108355,
+        "path_in_zip": "cello_C4_phrase_cresc-decresc_arco-normal.mp3"
+      }
+    ],
+    "C5": [
+      {
+        "file": "cello_C5_025_forte_arco-normal.mp3",
+        "size": 8671,
+        "path_in_zip": "cello_C5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_025_fortissimo_arco-normal.mp3",
+        "size": 8045,
+        "path_in_zip": "cello_C5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_025_mezzo-piano_arco-normal.mp3",
+        "size": 8044,
+        "path_in_zip": "cello_C5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_025_pianissimo_arco-normal.mp3",
+        "size": 7419,
+        "path_in_zip": "cello_C5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_05_forte_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_C5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_05_fortissimo_arco-normal.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_C5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_05_mezzo-piano_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_C5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_05_pianissimo_arco-normal.mp3",
+        "size": 9300,
+        "path_in_zip": "cello_C5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_15_forte_arco-normal.mp3",
+        "size": 29046,
+        "path_in_zip": "cello_C5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_15_mezzo-piano_arco-normal.mp3",
+        "size": 28733,
+        "path_in_zip": "cello_C5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_15_pianissimo_arco-normal.mp3",
+        "size": 23719,
+        "path_in_zip": "cello_C5_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_1_forte_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_C5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_1_fortissimo_arco-normal.mp3",
+        "size": 25286,
+        "path_in_zip": "cello_C5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 12120,
+        "path_in_zip": "cello_C5_1_mezzo-forte_arco-harmonic.mp3"
+      },
+      {
+        "file": "cello_C5_1_mezzo-piano_arco-normal.mp3",
+        "size": 17448,
+        "path_in_zip": "cello_C5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_1_mezzo-piano_non-vibrato.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_C5_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_C5_1_pianissimo_arco-normal.mp3",
+        "size": 15569,
+        "path_in_zip": "cello_C5_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C5_phrase_piano_arco-sul-tasto.mp3",
+        "size": 193932,
+        "path_in_zip": "cello_C5_phrase_piano_arco-sul-tasto.mp3"
+      }
+    ],
+    "C6": [
+      {
+        "file": "cello_C6_025_forte_arco-normal.mp3",
+        "size": 8671,
+        "path_in_zip": "cello_C6_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_025_fortissimo_arco-normal.mp3",
+        "size": 6478,
+        "path_in_zip": "cello_C6_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_025_mezzo-piano_arco-normal.mp3",
+        "size": 8044,
+        "path_in_zip": "cello_C6_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_025_pianissimo_arco-normal.mp3",
+        "size": 6790,
+        "path_in_zip": "cello_C6_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_05_forte_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_C6_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_05_fortissimo_arco-normal.mp3",
+        "size": 8045,
+        "path_in_zip": "cello_C6_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_05_mezzo-piano_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_C6_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_05_pianissimo_arco-normal.mp3",
+        "size": 7730,
+        "path_in_zip": "cello_C6_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_15_forte_arco-normal.mp3",
+        "size": 26539,
+        "path_in_zip": "cello_C6_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_15_fortissimo_arco-normal.mp3",
+        "size": 25286,
+        "path_in_zip": "cello_C6_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_15_mezzo-piano_arco-normal.mp3",
+        "size": 27479,
+        "path_in_zip": "cello_C6_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_15_pianissimo_arco-normal.mp3",
+        "size": 17448,
+        "path_in_zip": "cello_C6_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_1_forte_arco-normal.mp3",
+        "size": 14940,
+        "path_in_zip": "cello_C6_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_1_fortissimo_arco-normal.mp3",
+        "size": 24032,
+        "path_in_zip": "cello_C6_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_1_mezzo-piano_arco-normal.mp3",
+        "size": 14313,
+        "path_in_zip": "cello_C6_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_C6_1_pianissimo_arco-normal.mp3",
+        "size": 13373,
+        "path_in_zip": "cello_C6_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "C7": [
+      {
+        "file": "cello_C7_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 7104,
+        "path_in_zip": "cello_C7_1_mezzo-forte_arco-harmonic.mp3"
+      }
+    ],
+    "D#2": [
+      {
+        "file": "cello_Ds2_025_forte_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_Ds2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_025_fortissimo_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_Ds2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_Ds2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_Ds2_025_mezzo-piano_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_Ds2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_025_pianissimo_arco-normal.mp3",
+        "size": 9610,
+        "path_in_zip": "cello_Ds2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_05_forte_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_Ds2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_05_fortissimo_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Ds2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_05_pianissimo_arco-normal.mp3",
+        "size": 10551,
+        "path_in_zip": "cello_Ds2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_05_piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_Ds2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_15_forte_arco-normal.mp3",
+        "size": 31868,
+        "path_in_zip": "cello_Ds2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_15_fortissimo_arco-normal.mp3",
+        "size": 27166,
+        "path_in_zip": "cello_Ds2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_15_pianissimo_arco-normal.mp3",
+        "size": 26538,
+        "path_in_zip": "cello_Ds2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_15_piano_arco-normal.mp3",
+        "size": 31554,
+        "path_in_zip": "cello_Ds2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_1_forte_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_Ds2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_1_fortissimo_arco-normal.mp3",
+        "size": 15881,
+        "path_in_zip": "cello_Ds2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_1_mezzo-piano_molto-vibrato.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_Ds2_1_mezzo-piano_molto-vibrato.mp3"
+      },
+      {
+        "file": "cello_Ds2_1_mezzo-piano_non-vibrato.mp3",
+        "size": 11807,
+        "path_in_zip": "cello_Ds2_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_Ds2_1_pianissimo_arco-normal.mp3",
+        "size": 17447,
+        "path_in_zip": "cello_Ds2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds2_1_piano_arco-normal.mp3",
+        "size": 17448,
+        "path_in_zip": "cello_Ds2_1_piano_arco-normal.mp3"
+      }
+    ],
+    "D#3": [
+      {
+        "file": "cello_Ds3_025_fortissimo_arco-normal.mp3",
+        "size": 8985,
+        "path_in_zip": "cello_Ds3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 8358,
+        "path_in_zip": "cello_Ds3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_Ds3_025_pianissimo_arco-normal.mp3",
+        "size": 8983,
+        "path_in_zip": "cello_Ds3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_025_piano_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_Ds3_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_05_fortissimo_arco-normal.mp3",
+        "size": 9612,
+        "path_in_zip": "cello_Ds3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_05_pianissimo_arco-normal.mp3",
+        "size": 11178,
+        "path_in_zip": "cello_Ds3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_05_piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_Ds3_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_15_forte_arco-normal.mp3",
+        "size": 29673,
+        "path_in_zip": "cello_Ds3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_15_fortissimo_arco-normal.mp3",
+        "size": 26540,
+        "path_in_zip": "cello_Ds3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_15_pianissimo_arco-normal.mp3",
+        "size": 28418,
+        "path_in_zip": "cello_Ds3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_15_piano_arco-normal.mp3",
+        "size": 29673,
+        "path_in_zip": "cello_Ds3_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_1_forte_arco-normal.mp3",
+        "size": 16194,
+        "path_in_zip": "cello_Ds3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_1_fortissimo_arco-normal.mp3",
+        "size": 14941,
+        "path_in_zip": "cello_Ds3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_1_mezzo-piano_arco-major-trill.mp3",
+        "size": 11807,
+        "path_in_zip": "cello_Ds3_1_mezzo-piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_Ds3_1_mezzo-piano_non-vibrato.mp3",
+        "size": 11493,
+        "path_in_zip": "cello_Ds3_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_Ds3_1_pianissimo_arco-normal.mp3",
+        "size": 16507,
+        "path_in_zip": "cello_Ds3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds3_1_piano_arco-normal.mp3",
+        "size": 17135,
+        "path_in_zip": "cello_Ds3_1_piano_arco-normal.mp3"
+      }
+    ],
+    "D#4": [
+      {
+        "file": "cello_Ds4_025_forte_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_Ds4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_025_fortissimo_arco-normal.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_Ds4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_025_mezzo-piano_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_Ds4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_025_pianissimo_arco-normal.mp3",
+        "size": 8046,
+        "path_in_zip": "cello_Ds4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_05_forte_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Ds4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_05_mezzo-piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_Ds4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_05_pianissimo_arco-normal.mp3",
+        "size": 10554,
+        "path_in_zip": "cello_Ds4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_15_forte_arco-normal.mp3",
+        "size": 29987,
+        "path_in_zip": "cello_Ds4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_15_fortissimo_arco-normal.mp3",
+        "size": 15568,
+        "path_in_zip": "cello_Ds4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_15_mezzo-piano_arco-normal.mp3",
+        "size": 30614,
+        "path_in_zip": "cello_Ds4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_15_pianissimo_arco-normal.mp3",
+        "size": 29048,
+        "path_in_zip": "cello_Ds4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_1_forte_arco-normal.mp3",
+        "size": 14627,
+        "path_in_zip": "cello_Ds4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_1_fortissimo_arco-normal.mp3",
+        "size": 11180,
+        "path_in_zip": "cello_Ds4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_1_mezzo-piano_arco-major-trill.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_Ds4_1_mezzo-piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_Ds4_1_mezzo-piano_arco-normal.mp3",
+        "size": 17135,
+        "path_in_zip": "cello_Ds4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds4_1_mezzo-piano_non-vibrato.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_Ds4_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_Ds4_1_pianissimo_arco-normal.mp3",
+        "size": 16196,
+        "path_in_zip": "cello_Ds4_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "D#5": [
+      {
+        "file": "cello_Ds5_025_forte_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_Ds5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_025_fortissimo_arco-normal.mp3",
+        "size": 7104,
+        "path_in_zip": "cello_Ds5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_025_mezzo-piano_arco-normal.mp3",
+        "size": 6790,
+        "path_in_zip": "cello_Ds5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_025_pianissimo_arco-normal.mp3",
+        "size": 6792,
+        "path_in_zip": "cello_Ds5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_05_forte_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_Ds5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_05_fortissimo_arco-normal.mp3",
+        "size": 8985,
+        "path_in_zip": "cello_Ds5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_05_mezzo-piano_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_Ds5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_05_pianissimo_arco-normal.mp3",
+        "size": 9300,
+        "path_in_zip": "cello_Ds5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_15_forte_arco-normal.mp3",
+        "size": 29046,
+        "path_in_zip": "cello_Ds5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_15_fortissimo_arco-normal.mp3",
+        "size": 23091,
+        "path_in_zip": "cello_Ds5_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_15_mezzo-piano_arco-normal.mp3",
+        "size": 30927,
+        "path_in_zip": "cello_Ds5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_15_pianissimo_arco-normal.mp3",
+        "size": 29048,
+        "path_in_zip": "cello_Ds5_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_1_forte_arco-normal.mp3",
+        "size": 16194,
+        "path_in_zip": "cello_Ds5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_1_fortissimo_arco-normal.mp3",
+        "size": 14001,
+        "path_in_zip": "cello_Ds5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_1_mezzo-piano_arco-normal.mp3",
+        "size": 14313,
+        "path_in_zip": "cello_Ds5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Ds5_1_pianissimo_arco-normal.mp3",
+        "size": 13061,
+        "path_in_zip": "cello_Ds5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "D#6": [
+      {
+        "file": "cello_Ds6_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 13374,
+        "path_in_zip": "cello_Ds6_1_mezzo-forte_arco-harmonic.mp3"
+      }
+    ],
+    "D2": [
+      {
+        "file": "cello_D2_025_forte_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_D2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_025_fortissimo_arco-normal.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_D2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_025_mezzo-piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_D2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_025_pianissimo_arco-normal.mp3",
+        "size": 12118,
+        "path_in_zip": "cello_D2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_05_forte_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_D2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_05_fortissimo_arco-normal.mp3",
+        "size": 11180,
+        "path_in_zip": "cello_D2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_05_mezzo-piano_arco-normal.mp3",
+        "size": 14313,
+        "path_in_zip": "cello_D2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_05_pianissimo_arco-normal.mp3",
+        "size": 13372,
+        "path_in_zip": "cello_D2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_15_forte_arco-normal.mp3",
+        "size": 33748,
+        "path_in_zip": "cello_D2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_15_fortissimo_arco-normal.mp3",
+        "size": 29988,
+        "path_in_zip": "cello_D2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_15_mezzo-piano_arco-normal.mp3",
+        "size": 35629,
+        "path_in_zip": "cello_D2_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_15_pianissimo_arco-normal.mp3",
+        "size": 32180,
+        "path_in_zip": "cello_D2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_1_forte_arco-normal.mp3",
+        "size": 19956,
+        "path_in_zip": "cello_D2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_1_fortissimo_arco-normal.mp3",
+        "size": 18389,
+        "path_in_zip": "cello_D2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_1_mezzo-piano_arco-normal.mp3",
+        "size": 19329,
+        "path_in_zip": "cello_D2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D2_1_pianissimo_arco-normal.mp3",
+        "size": 21209,
+        "path_in_zip": "cello_D2_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "D3": [
+      {
+        "file": "cello_D3_025_forte_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_D3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_025_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_D3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_025_mezzo-piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_D3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_025_pianissimo_arco-normal.mp3",
+        "size": 12745,
+        "path_in_zip": "cello_D3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_05_forte_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_D3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_05_fortissimo_arco-normal.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_D3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_05_mezzo-piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_D3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_05_pianissimo_arco-normal.mp3",
+        "size": 13372,
+        "path_in_zip": "cello_D3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_15_forte_arco-normal.mp3",
+        "size": 31554,
+        "path_in_zip": "cello_D3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_15_fortissimo_arco-normal.mp3",
+        "size": 26226,
+        "path_in_zip": "cello_D3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_15_mezzo-piano_arco-normal.mp3",
+        "size": 33121,
+        "path_in_zip": "cello_D3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_15_pianissimo_arco-normal.mp3",
+        "size": 27165,
+        "path_in_zip": "cello_D3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_1_forte_arco-normal.mp3",
+        "size": 18075,
+        "path_in_zip": "cello_D3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_1_fortissimo_arco-normal.mp3",
+        "size": 15882,
+        "path_in_zip": "cello_D3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_1_mezzo-piano_arco-normal.mp3",
+        "size": 19015,
+        "path_in_zip": "cello_D3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_1_pianissimo_arco-normal.mp3",
+        "size": 17447,
+        "path_in_zip": "cello_D3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D3_phrase_fortissimo_arco-au-talon.mp3",
+        "size": 167287,
+        "path_in_zip": "cello_D3_phrase_fortissimo_arco-au-talon.mp3"
+      },
+      {
+        "file": "cello_D3_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 161331,
+        "path_in_zip": "cello_D3_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "cello_D3_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 142837,
+        "path_in_zip": "cello_D3_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_D3_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 129358,
+        "path_in_zip": "cello_D3_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_D3_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 137821,
+        "path_in_zip": "cello_D3_phrase_mezzo-forte_arco-staccato.mp3"
+      }
+    ],
+    "D4": [
+      {
+        "file": "cello_D4_025_forte_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_D4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_025_fortissimo_arco-normal.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_D4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_025_mezzo-piano_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_D4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_025_pianissimo_arco-normal.mp3",
+        "size": 9927,
+        "path_in_zip": "cello_D4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_05_fortissimo_arco-normal.mp3",
+        "size": 10866,
+        "path_in_zip": "cello_D4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_05_mezzo-piano_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_D4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_05_pianissimo_arco-normal.mp3",
+        "size": 10867,
+        "path_in_zip": "cello_D4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_15_forte_arco-normal.mp3",
+        "size": 26225,
+        "path_in_zip": "cello_D4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_15_fortissimo_arco-normal.mp3",
+        "size": 24659,
+        "path_in_zip": "cello_D4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_15_mezzo-piano_arco-normal.mp3",
+        "size": 32181,
+        "path_in_zip": "cello_D4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_15_pianissimo_arco-normal.mp3",
+        "size": 29989,
+        "path_in_zip": "cello_D4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_1_forte_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_D4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_1_fortissimo_arco-normal.mp3",
+        "size": 15568,
+        "path_in_zip": "cello_D4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_1_mezzo-piano_arco-normal.mp3",
+        "size": 18388,
+        "path_in_zip": "cello_D4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_1_pianissimo_arco-normal.mp3",
+        "size": 17137,
+        "path_in_zip": "cello_D4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D4_phrase_fortissimo_arco-tremolo.mp3",
+        "size": 152554,
+        "path_in_zip": "cello_D4_phrase_fortissimo_arco-tremolo.mp3"
+      },
+      {
+        "file": "cello_D4_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 155376,
+        "path_in_zip": "cello_D4_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "cello_D4_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 135940,
+        "path_in_zip": "cello_D4_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_D4_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 130925,
+        "path_in_zip": "cello_D4_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_D4_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 135000,
+        "path_in_zip": "cello_D4_phrase_mezzo-forte_arco-staccato.mp3"
+      }
+    ],
+    "D5": [
+      {
+        "file": "cello_D5_025_forte_arco-normal.mp3",
+        "size": 7730,
+        "path_in_zip": "cello_D5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_025_fortissimo_arco-normal.mp3",
+        "size": 7731,
+        "path_in_zip": "cello_D5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 7731,
+        "path_in_zip": "cello_D5_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_D5_025_mezzo-piano_arco-normal.mp3",
+        "size": 8357,
+        "path_in_zip": "cello_D5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_025_pianissimo_arco-normal.mp3",
+        "size": 7732,
+        "path_in_zip": "cello_D5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_05_forte_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_D5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_05_fortissimo_arco-normal.mp3",
+        "size": 9612,
+        "path_in_zip": "cello_D5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_05_pianissimo_arco-normal.mp3",
+        "size": 9613,
+        "path_in_zip": "cello_D5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_15_forte_arco-normal.mp3",
+        "size": 27479,
+        "path_in_zip": "cello_D5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_15_mezzo-piano_arco-normal.mp3",
+        "size": 17761,
+        "path_in_zip": "cello_D5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_1_forte_arco-normal.mp3",
+        "size": 15881,
+        "path_in_zip": "cello_D5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_1_fortissimo_arco-normal.mp3",
+        "size": 24032,
+        "path_in_zip": "cello_D5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 11493,
+        "path_in_zip": "cello_D5_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_D5_1_mezzo-piano_arco-normal.mp3",
+        "size": 18702,
+        "path_in_zip": "cello_D5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_D5_1_pianissimo_arco-normal.mp3",
+        "size": 12434,
+        "path_in_zip": "cello_D5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "E2": [
+      {
+        "file": "cello_E2_025_forte_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_E2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_025_fortissimo_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_E2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_025_pianissimo_arco-normal.mp3",
+        "size": 9610,
+        "path_in_zip": "cello_E2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_025_piano_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_E2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_05_forte_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_E2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_05_fortissimo_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_E2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_05_pianissimo_arco-normal.mp3",
+        "size": 10864,
+        "path_in_zip": "cello_E2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_05_piano_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_E2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_15_forte_arco-normal.mp3",
+        "size": 29673,
+        "path_in_zip": "cello_E2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_15_fortissimo_arco-normal.mp3",
+        "size": 28106,
+        "path_in_zip": "cello_E2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_15_pianissimo_arco-normal.mp3",
+        "size": 29045,
+        "path_in_zip": "cello_E2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_15_piano_arco-normal.mp3",
+        "size": 30927,
+        "path_in_zip": "cello_E2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_1_forte_arco-normal.mp3",
+        "size": 17448,
+        "path_in_zip": "cello_E2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_1_fortissimo_arco-normal.mp3",
+        "size": 15881,
+        "path_in_zip": "cello_E2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_1_mezzo-piano_non-vibrato.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_E2_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_E2_1_pianissimo_arco-normal.mp3",
+        "size": 17447,
+        "path_in_zip": "cello_E2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E2_1_piano_arco-normal.mp3",
+        "size": 16194,
+        "path_in_zip": "cello_E2_1_piano_arco-normal.mp3"
+      }
+    ],
+    "E3": [
+      {
+        "file": "cello_E3_025_forte_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_E3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_025_fortissimo_arco-normal.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_E3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_E3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_E3_025_pianissimo_arco-normal.mp3",
+        "size": 7729,
+        "path_in_zip": "cello_E3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_025_piano_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_E3_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_05_pianissimo_arco-normal.mp3",
+        "size": 9297,
+        "path_in_zip": "cello_E3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_15_forte_arco-normal.mp3",
+        "size": 31241,
+        "path_in_zip": "cello_E3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_15_fortissimo_arco-normal.mp3",
+        "size": 28420,
+        "path_in_zip": "cello_E3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_15_pianissimo_arco-normal.mp3",
+        "size": 27792,
+        "path_in_zip": "cello_E3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_15_piano_arco-normal.mp3",
+        "size": 29673,
+        "path_in_zip": "cello_E3_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_1_forte_arco-normal.mp3",
+        "size": 17448,
+        "path_in_zip": "cello_E3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_1_fortissimo_arco-normal.mp3",
+        "size": 15882,
+        "path_in_zip": "cello_E3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_E3_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_E3_1_pianissimo_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_E3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E3_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 120580,
+        "path_in_zip": "cello_E3_phrase_cresc-decresc_arco-normal.mp3"
+      }
+    ],
+    "E4": [
+      {
+        "file": "cello_E4_025_forte_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_E4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_025_fortissimo_arco-normal.mp3",
+        "size": 10866,
+        "path_in_zip": "cello_E4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 7731,
+        "path_in_zip": "cello_E4_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_E4_025_mezzo-piano_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_E4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_025_pianissimo_arco-normal.mp3",
+        "size": 9300,
+        "path_in_zip": "cello_E4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_05_forte_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_E4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_05_mezzo-piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_E4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_05_pianissimo_arco-normal.mp3",
+        "size": 10554,
+        "path_in_zip": "cello_E4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_15_forte_arco-normal.mp3",
+        "size": 29987,
+        "path_in_zip": "cello_E4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_15_mezzo-piano_arco-normal.mp3",
+        "size": 30614,
+        "path_in_zip": "cello_E4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_15_pianissimo_arco-normal.mp3",
+        "size": 28108,
+        "path_in_zip": "cello_E4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_1_forte_arco-normal.mp3",
+        "size": 14940,
+        "path_in_zip": "cello_E4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_1_fortissimo_arco-normal.mp3",
+        "size": 26226,
+        "path_in_zip": "cello_E4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 14941,
+        "path_in_zip": "cello_E4_1_mezzo-forte_arco-harmonic.mp3"
+      },
+      {
+        "file": "cello_E4_1_mezzo-piano_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_E4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_1_mezzo-piano_molto-vibrato.mp3",
+        "size": 11180,
+        "path_in_zip": "cello_E4_1_mezzo-piano_molto-vibrato.mp3"
+      },
+      {
+        "file": "cello_E4_1_pianissimo_arco-normal.mp3",
+        "size": 16196,
+        "path_in_zip": "cello_E4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E4_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 119327,
+        "path_in_zip": "cello_E4_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "cello_E4_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 140956,
+        "path_in_zip": "cello_E4_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_E4_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 108042,
+        "path_in_zip": "cello_E4_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_E4_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 129044,
+        "path_in_zip": "cello_E4_phrase_mezzo-forte_arco-staccato.mp3"
+      }
+    ],
+    "E5": [
+      {
+        "file": "cello_E5_025_forte_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_E5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_025_fortissimo_arco-normal.mp3",
+        "size": 8045,
+        "path_in_zip": "cello_E5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_025_mezzo-piano_arco-normal.mp3",
+        "size": 7730,
+        "path_in_zip": "cello_E5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_025_pianissimo_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_E5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_05_forte_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_E5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_05_fortissimo_arco-normal.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_E5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_05_mezzo-piano_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_E5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_05_pianissimo_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_E5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_15_forte_arco-normal.mp3",
+        "size": 27479,
+        "path_in_zip": "cello_E5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_15_fortissimo_arco-normal.mp3",
+        "size": 24032,
+        "path_in_zip": "cello_E5_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_15_mezzo-piano_arco-normal.mp3",
+        "size": 25285,
+        "path_in_zip": "cello_E5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_1_forte_arco-normal.mp3",
+        "size": 15567,
+        "path_in_zip": "cello_E5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_1_fortissimo_arco-normal.mp3",
+        "size": 14001,
+        "path_in_zip": "cello_E5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 12120,
+        "path_in_zip": "cello_E5_1_mezzo-forte_arco-harmonic.mp3"
+      },
+      {
+        "file": "cello_E5_1_mezzo-piano_arco-major-trill.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_E5_1_mezzo-piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_E5_1_mezzo-piano_arco-normal.mp3",
+        "size": 16194,
+        "path_in_zip": "cello_E5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_E5_1_pianissimo_arco-normal.mp3",
+        "size": 15567,
+        "path_in_zip": "cello_E5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "E6": [
+      {
+        "file": "cello_E6_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 9612,
+        "path_in_zip": "cello_E6_1_mezzo-forte_arco-harmonic.mp3"
+      }
+    ],
+    "F#2": [
+      {
+        "file": "cello_Fs2_025_forte_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_Fs2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_025_fortissimo_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_Fs2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 8358,
+        "path_in_zip": "cello_Fs2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_Fs2_025_pianissimo_arco-normal.mp3",
+        "size": 10237,
+        "path_in_zip": "cello_Fs2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_025_piano_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_Fs2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_05_fortissimo_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Fs2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_05_pianissimo_arco-normal.mp3",
+        "size": 11491,
+        "path_in_zip": "cello_Fs2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_05_piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_Fs2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_15_forte_arco-normal.mp3",
+        "size": 30614,
+        "path_in_zip": "cello_Fs2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_15_fortissimo_arco-normal.mp3",
+        "size": 26225,
+        "path_in_zip": "cello_Fs2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_15_pianissimo_arco-normal.mp3",
+        "size": 29045,
+        "path_in_zip": "cello_Fs2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_15_piano_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_Fs2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_1_forte_arco-normal.mp3",
+        "size": 17135,
+        "path_in_zip": "cello_Fs2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_1_fortissimo_arco-normal.mp3",
+        "size": 15881,
+        "path_in_zip": "cello_Fs2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_1_mezzo-piano_arco-major-trill.mp3",
+        "size": 12120,
+        "path_in_zip": "cello_Fs2_1_mezzo-piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_Fs2_1_mezzo-piano_molto-vibrato.mp3",
+        "size": 10866,
+        "path_in_zip": "cello_Fs2_1_mezzo-piano_molto-vibrato.mp3"
+      },
+      {
+        "file": "cello_Fs2_1_mezzo-piano_non-vibrato.mp3",
+        "size": 11493,
+        "path_in_zip": "cello_Fs2_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_Fs2_1_pianissimo_arco-normal.mp3",
+        "size": 17134,
+        "path_in_zip": "cello_Fs2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_1_piano_arco-normal.mp3",
+        "size": 17448,
+        "path_in_zip": "cello_Fs2_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs2_long_mezzo-piano_non-vibrato.mp3",
+        "size": 23091,
+        "path_in_zip": "cello_Fs2_long_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_Fs2_long_piano_arco-major-trill.mp3",
+        "size": 23091,
+        "path_in_zip": "cello_Fs2_long_piano_arco-major-trill.mp3"
+      }
+    ],
+    "F#3": [
+      {
+        "file": "cello_Fs3_025_forte_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_Fs3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_025_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_Fs3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 8045,
+        "path_in_zip": "cello_Fs3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_Fs3_025_pianissimo_arco-normal.mp3",
+        "size": 8357,
+        "path_in_zip": "cello_Fs3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_025_piano_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_Fs3_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_05_forte_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_Fs3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_05_fortissimo_arco-normal.mp3",
+        "size": 11180,
+        "path_in_zip": "cello_Fs3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_05_mezzo-piano_arco-normal.mp3",
+        "size": 13059,
+        "path_in_zip": "cello_Fs3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_05_pianissimo_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Fs3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_05_piano_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_Fs3_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_15_forte_arco-normal.mp3",
+        "size": 29987,
+        "path_in_zip": "cello_Fs3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_15_fortissimo_arco-normal.mp3",
+        "size": 27167,
+        "path_in_zip": "cello_Fs3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_15_pianissimo_arco-normal.mp3",
+        "size": 31241,
+        "path_in_zip": "cello_Fs3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_15_piano_arco-normal.mp3",
+        "size": 29987,
+        "path_in_zip": "cello_Fs3_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_1_forte_arco-normal.mp3",
+        "size": 17135,
+        "path_in_zip": "cello_Fs3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_1_fortissimo_arco-normal.mp3",
+        "size": 15882,
+        "path_in_zip": "cello_Fs3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_1_mezzo-piano_arco-normal.mp3",
+        "size": 18702,
+        "path_in_zip": "cello_Fs3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_1_mezzo-piano_non-vibrato.mp3",
+        "size": 12120,
+        "path_in_zip": "cello_Fs3_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_Fs3_1_pianissimo_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_Fs3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs3_1_piano_arco-normal.mp3",
+        "size": 18702,
+        "path_in_zip": "cello_Fs3_1_piano_arco-normal.mp3"
+      }
+    ],
+    "F#4": [
+      {
+        "file": "cello_Fs4_025_forte_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_Fs4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_025_fortissimo_arco-normal.mp3",
+        "size": 10866,
+        "path_in_zip": "cello_Fs4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_025_mezzo-piano_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_Fs4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_025_pianissimo_arco-normal.mp3",
+        "size": 8673,
+        "path_in_zip": "cello_Fs4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_05_forte_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_Fs4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_05_mezzo-piano_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_Fs4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_05_pianissimo_arco-normal.mp3",
+        "size": 9927,
+        "path_in_zip": "cello_Fs4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_15_forte_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_Fs4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_15_fortissimo_arco-normal.mp3",
+        "size": 25913,
+        "path_in_zip": "cello_Fs4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_15_mezzo-piano_arco-normal.mp3",
+        "size": 32181,
+        "path_in_zip": "cello_Fs4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_15_pianissimo_arco-normal.mp3",
+        "size": 30929,
+        "path_in_zip": "cello_Fs4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_1_forte_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_Fs4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_1_fortissimo_arco-normal.mp3",
+        "size": 13687,
+        "path_in_zip": "cello_Fs4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 14314,
+        "path_in_zip": "cello_Fs4_1_mezzo-forte_arco-harmonic.mp3"
+      },
+      {
+        "file": "cello_Fs4_1_mezzo-piano_arco-major-trill.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_Fs4_1_mezzo-piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_Fs4_1_mezzo-piano_arco-normal.mp3",
+        "size": 17761,
+        "path_in_zip": "cello_Fs4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs4_1_pianissimo_arco-normal.mp3",
+        "size": 15569,
+        "path_in_zip": "cello_Fs4_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "F#5": [
+      {
+        "file": "cello_Fs5_025_forte_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Fs5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_025_fortissimo_arco-normal.mp3",
+        "size": 8358,
+        "path_in_zip": "cello_Fs5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_025_mezzo-piano_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_Fs5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_025_pianissimo_arco-normal.mp3",
+        "size": 6163,
+        "path_in_zip": "cello_Fs5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_05_forte_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_Fs5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_05_fortissimo_arco-normal.mp3",
+        "size": 8985,
+        "path_in_zip": "cello_Fs5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_05_mezzo-piano_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_Fs5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_05_pianissimo_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_Fs5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_15_forte_arco-normal.mp3",
+        "size": 29046,
+        "path_in_zip": "cello_Fs5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_15_mezzo-piano_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_Fs5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_15_pianissimo_arco-normal.mp3",
+        "size": 28106,
+        "path_in_zip": "cello_Fs5_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_1_forte_arco-normal.mp3",
+        "size": 15254,
+        "path_in_zip": "cello_Fs5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_1_fortissimo_arco-normal.mp3",
+        "size": 25599,
+        "path_in_zip": "cello_Fs5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_1_mezzo-piano_arco-normal.mp3",
+        "size": 16194,
+        "path_in_zip": "cello_Fs5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Fs5_1_pianissimo_arco-normal.mp3",
+        "size": 14000,
+        "path_in_zip": "cello_Fs5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "F2": [
+      {
+        "file": "cello_F2_025_forte_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_F2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_025_fortissimo_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_F2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_025_pianissimo_arco-normal.mp3",
+        "size": 8043,
+        "path_in_zip": "cello_F2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_025_piano_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_F2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_05_fortissimo_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_F2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_05_pianissimo_arco-normal.mp3",
+        "size": 10864,
+        "path_in_zip": "cello_F2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_05_piano_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_F2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_15_forte_arco-normal.mp3",
+        "size": 31554,
+        "path_in_zip": "cello_F2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_15_fortissimo_arco-normal.mp3",
+        "size": 27792,
+        "path_in_zip": "cello_F2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_15_pianissimo_arco-normal.mp3",
+        "size": 31240,
+        "path_in_zip": "cello_F2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_15_piano_arco-normal.mp3",
+        "size": 29987,
+        "path_in_zip": "cello_F2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_1_forte_arco-normal.mp3",
+        "size": 15567,
+        "path_in_zip": "cello_F2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_1_fortissimo_arco-normal.mp3",
+        "size": 15881,
+        "path_in_zip": "cello_F2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_1_pianissimo_arco-normal.mp3",
+        "size": 16507,
+        "path_in_zip": "cello_F2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_1_piano_arco-normal.mp3",
+        "size": 17761,
+        "path_in_zip": "cello_F2_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F2_phrase_fortissimo_arco-au-talon.mp3",
+        "size": 169168,
+        "path_in_zip": "cello_F2_phrase_fortissimo_arco-au-talon.mp3"
+      },
+      {
+        "file": "cello_F2_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 186722,
+        "path_in_zip": "cello_F2_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "cello_F2_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 157883,
+        "path_in_zip": "cello_F2_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_F2_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 145344,
+        "path_in_zip": "cello_F2_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_F2_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 141583,
+        "path_in_zip": "cello_F2_phrase_mezzo-forte_arco-staccato.mp3"
+      }
+    ],
+    "F3": [
+      {
+        "file": "cello_F3_025_forte_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_F3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_025_fortissimo_arco-normal.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_F3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 8358,
+        "path_in_zip": "cello_F3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_F3_025_pianissimo_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_F3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_025_piano_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_F3_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_05_forte_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_F3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_05_fortissimo_arco-normal.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_F3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_05_mezzo-piano_arco-normal.mp3",
+        "size": 14313,
+        "path_in_zip": "cello_F3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_05_pianissimo_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_F3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_15_forte_arco-normal.mp3",
+        "size": 31554,
+        "path_in_zip": "cello_F3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_15_fortissimo_arco-normal.mp3",
+        "size": 28420,
+        "path_in_zip": "cello_F3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_15_pianissimo_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_F3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_15_piano_arco-normal.mp3",
+        "size": 30927,
+        "path_in_zip": "cello_F3_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_1_forte_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_F3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_1_fortissimo_arco-normal.mp3",
+        "size": 14941,
+        "path_in_zip": "cello_F3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_1_mezzo-piano_arco-major-trill.mp3",
+        "size": 10866,
+        "path_in_zip": "cello_F3_1_mezzo-piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_F3_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 10239,
+        "path_in_zip": "cello_F3_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_F3_1_mezzo-piano_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_F3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F3_1_pianissimo_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_F3_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "F4": [
+      {
+        "file": "cello_F4_025_forte_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_F4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_025_fortissimo_arco-normal.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_F4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_025_mezzo-piano_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_F4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_025_pianissimo_arco-normal.mp3",
+        "size": 7105,
+        "path_in_zip": "cello_F4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_05_forte_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_F4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_05_mezzo-piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_F4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_05_pianissimo_arco-normal.mp3",
+        "size": 9613,
+        "path_in_zip": "cello_F4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_15_forte_arco-normal.mp3",
+        "size": 28733,
+        "path_in_zip": "cello_F4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_15_fortissimo_arco-normal.mp3",
+        "size": 25913,
+        "path_in_zip": "cello_F4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_15_mezzo-piano_arco-normal.mp3",
+        "size": 27479,
+        "path_in_zip": "cello_F4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_15_pianissimo_arco-normal.mp3",
+        "size": 28421,
+        "path_in_zip": "cello_F4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_1_forte_arco-normal.mp3",
+        "size": 17135,
+        "path_in_zip": "cello_F4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_1_fortissimo_arco-normal.mp3",
+        "size": 14941,
+        "path_in_zip": "cello_F4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_1_mezzo-piano_arco-normal.mp3",
+        "size": 19329,
+        "path_in_zip": "cello_F4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_1_mezzo-piano_non-vibrato.mp3",
+        "size": 11180,
+        "path_in_zip": "cello_F4_1_mezzo-piano_non-vibrato.mp3"
+      },
+      {
+        "file": "cello_F4_1_pianissimo_arco-normal.mp3",
+        "size": 14629,
+        "path_in_zip": "cello_F4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F4_long_mezzo-forte_arco-harmonic.mp3",
+        "size": 26226,
+        "path_in_zip": "cello_F4_long_mezzo-forte_arco-harmonic.mp3"
+      }
+    ],
+    "F5": [
+      {
+        "file": "cello_F5_025_forte_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_F5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_025_fortissimo_arco-normal.mp3",
+        "size": 7418,
+        "path_in_zip": "cello_F5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_025_mezzo-piano_arco-normal.mp3",
+        "size": 7730,
+        "path_in_zip": "cello_F5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_025_pianissimo_arco-normal.mp3",
+        "size": 6163,
+        "path_in_zip": "cello_F5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_05_forte_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_F5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_05_fortissimo_arco-normal.mp3",
+        "size": 8672,
+        "path_in_zip": "cello_F5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_05_mezzo-piano_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_F5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_05_pianissimo_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_F5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_15_forte_arco-normal.mp3",
+        "size": 27479,
+        "path_in_zip": "cello_F5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_15_fortissimo_arco-normal.mp3",
+        "size": 23091,
+        "path_in_zip": "cello_F5_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_15_mezzo-piano_arco-normal.mp3",
+        "size": 29360,
+        "path_in_zip": "cello_F5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_1_forte_arco-normal.mp3",
+        "size": 14627,
+        "path_in_zip": "cello_F5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_1_fortissimo_arco-normal.mp3",
+        "size": 13374,
+        "path_in_zip": "cello_F5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 8358,
+        "path_in_zip": "cello_F5_1_mezzo-forte_arco-harmonic.mp3"
+      },
+      {
+        "file": "cello_F5_1_mezzo-piano_arco-normal.mp3",
+        "size": 15567,
+        "path_in_zip": "cello_F5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_F5_1_pianissimo_arco-normal.mp3",
+        "size": 15254,
+        "path_in_zip": "cello_F5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "G#2": [
+      {
+        "file": "cello_Gs2_025_forte_arco-normal.mp3",
+        "size": 10238,
+        "path_in_zip": "cello_Gs2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_025_fortissimo_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_Gs2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_025_mezzo-piano_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_Gs2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_025_pianissimo_arco-normal.mp3",
+        "size": 10551,
+        "path_in_zip": "cello_Gs2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_05_forte_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_Gs2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_05_fortissimo_arco-normal.mp3",
+        "size": 10552,
+        "path_in_zip": "cello_Gs2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_05_mezzo-piano_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_Gs2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_05_pianissimo_arco-normal.mp3",
+        "size": 12745,
+        "path_in_zip": "cello_Gs2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_15_forte_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_Gs2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_15_fortissimo_arco-normal.mp3",
+        "size": 27166,
+        "path_in_zip": "cello_Gs2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_15_pianissimo_arco-normal.mp3",
+        "size": 29359,
+        "path_in_zip": "cello_Gs2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_15_piano_arco-normal.mp3",
+        "size": 30300,
+        "path_in_zip": "cello_Gs2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_1_forte_arco-normal.mp3",
+        "size": 18075,
+        "path_in_zip": "cello_Gs2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_1_fortissimo_arco-normal.mp3",
+        "size": 15881,
+        "path_in_zip": "cello_Gs2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_1_mezzo-piano_arco-minor-trill.mp3",
+        "size": 9299,
+        "path_in_zip": "cello_Gs2_1_mezzo-piano_arco-minor-trill.mp3"
+      },
+      {
+        "file": "cello_Gs2_1_mezzo-piano_arco-normal.mp3",
+        "size": 17761,
+        "path_in_zip": "cello_Gs2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs2_1_mezzo-piano_molto-vibrato.mp3",
+        "size": 12120,
+        "path_in_zip": "cello_Gs2_1_mezzo-piano_molto-vibrato.mp3"
+      },
+      {
+        "file": "cello_Gs2_1_pianissimo_arco-normal.mp3",
+        "size": 17134,
+        "path_in_zip": "cello_Gs2_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "G#3": [
+      {
+        "file": "cello_Gs3_025_forte_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Gs3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_025_fortissimo_arco-normal.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_Gs3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_025_mezzo-piano_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_Gs3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_025_pianissimo_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_Gs3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_05_forte_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_Gs3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_05_fortissimo_arco-normal.mp3",
+        "size": 14941,
+        "path_in_zip": "cello_Gs3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_05_mezzo-piano_arco-normal.mp3",
+        "size": 12119,
+        "path_in_zip": "cello_Gs3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_05_pianissimo_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_Gs3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_15_forte_arco-normal.mp3",
+        "size": 30927,
+        "path_in_zip": "cello_Gs3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_15_fortissimo_arco-normal.mp3",
+        "size": 26853,
+        "path_in_zip": "cello_Gs3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_15_pianissimo_arco-normal.mp3",
+        "size": 29987,
+        "path_in_zip": "cello_Gs3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_15_piano_arco-normal.mp3",
+        "size": 29673,
+        "path_in_zip": "cello_Gs3_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_1_forte_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_Gs3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_1_mezzo-piano_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_Gs3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs3_1_pianissimo_arco-normal.mp3",
+        "size": 15567,
+        "path_in_zip": "cello_Gs3_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "G#4": [
+      {
+        "file": "cello_Gs4_025_forte_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_Gs4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_025_fortissimo_arco-normal.mp3",
+        "size": 8672,
+        "path_in_zip": "cello_Gs4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 7731,
+        "path_in_zip": "cello_Gs4_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_Gs4_025_mezzo-piano_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_Gs4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_025_pianissimo_arco-normal.mp3",
+        "size": 6792,
+        "path_in_zip": "cello_Gs4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_05_forte_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_Gs4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_05_fortissimo_arco-normal.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_Gs4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_05_mezzo-piano_arco-normal.mp3",
+        "size": 9925,
+        "path_in_zip": "cello_Gs4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_05_pianissimo_arco-normal.mp3",
+        "size": 9300,
+        "path_in_zip": "cello_Gs4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_15_forte_arco-normal.mp3",
+        "size": 28733,
+        "path_in_zip": "cello_Gs4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_15_fortissimo_arco-normal.mp3",
+        "size": 23405,
+        "path_in_zip": "cello_Gs4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_15_mezzo-piano_arco-normal.mp3",
+        "size": 30927,
+        "path_in_zip": "cello_Gs4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_15_pianissimo_arco-normal.mp3",
+        "size": 26541,
+        "path_in_zip": "cello_Gs4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_1_forte_arco-normal.mp3",
+        "size": 15881,
+        "path_in_zip": "cello_Gs4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_1_fortissimo_arco-normal.mp3",
+        "size": 14001,
+        "path_in_zip": "cello_Gs4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_1_mezzo-piano_arco-normal.mp3",
+        "size": 17761,
+        "path_in_zip": "cello_Gs4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs4_1_pianissimo_arco-normal.mp3",
+        "size": 14629,
+        "path_in_zip": "cello_Gs4_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "G#5": [
+      {
+        "file": "cello_Gs5_025_forte_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_Gs5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_025_fortissimo_arco-normal.mp3",
+        "size": 7104,
+        "path_in_zip": "cello_Gs5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_025_mezzo-piano_arco-normal.mp3",
+        "size": 7730,
+        "path_in_zip": "cello_Gs5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_025_pianissimo_arco-normal.mp3",
+        "size": 8044,
+        "path_in_zip": "cello_Gs5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_05_forte_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_Gs5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_05_fortissimo_arco-normal.mp3",
+        "size": 9926,
+        "path_in_zip": "cello_Gs5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_05_mezzo-piano_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_Gs5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_05_pianissimo_arco-normal.mp3",
+        "size": 7417,
+        "path_in_zip": "cello_Gs5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_15_forte_arco-normal.mp3",
+        "size": 27479,
+        "path_in_zip": "cello_Gs5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_15_fortissimo_arco-normal.mp3",
+        "size": 24345,
+        "path_in_zip": "cello_Gs5_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_15_mezzo-piano_arco-normal.mp3",
+        "size": 29987,
+        "path_in_zip": "cello_Gs5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_15_pianissimo_arco-normal.mp3",
+        "size": 20896,
+        "path_in_zip": "cello_Gs5_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_1_forte_arco-normal.mp3",
+        "size": 15254,
+        "path_in_zip": "cello_Gs5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_1_fortissimo_arco-normal.mp3",
+        "size": 13374,
+        "path_in_zip": "cello_Gs5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_1_mezzo-forte_arco-harmonic.mp3",
+        "size": 12433,
+        "path_in_zip": "cello_Gs5_1_mezzo-forte_arco-harmonic.mp3"
+      },
+      {
+        "file": "cello_Gs5_1_mezzo-piano_arco-normal.mp3",
+        "size": 16508,
+        "path_in_zip": "cello_Gs5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_Gs5_1_pianissimo_arco-normal.mp3",
+        "size": 14313,
+        "path_in_zip": "cello_Gs5_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "G2": [
+      {
+        "file": "cello_G2_025_forte_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_G2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_025_fortissimo_arco-normal.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_G2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 13060,
+        "path_in_zip": "cello_G2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "cello_G2_025_mezzo-piano_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_G2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_025_pianissimo_arco-normal.mp3",
+        "size": 9924,
+        "path_in_zip": "cello_G2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_05_forte_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_G2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_05_fortissimo_arco-normal.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_G2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_05_mezzo-piano_arco-normal.mp3",
+        "size": 14313,
+        "path_in_zip": "cello_G2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_05_pianissimo_arco-normal.mp3",
+        "size": 13685,
+        "path_in_zip": "cello_G2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_15_forte_arco-normal.mp3",
+        "size": 34062,
+        "path_in_zip": "cello_G2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_15_fortissimo_arco-normal.mp3",
+        "size": 28733,
+        "path_in_zip": "cello_G2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_15_mezzo-piano_arco-normal.mp3",
+        "size": 34375,
+        "path_in_zip": "cello_G2_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_15_pianissimo_arco-normal.mp3",
+        "size": 37196,
+        "path_in_zip": "cello_G2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_1_forte_arco-normal.mp3",
+        "size": 19015,
+        "path_in_zip": "cello_G2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_1_fortissimo_arco-normal.mp3",
+        "size": 15255,
+        "path_in_zip": "cello_G2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_1_mezzo-piano_arco-normal.mp3",
+        "size": 20269,
+        "path_in_zip": "cello_G2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_1_mezzo-piano_molto-vibrato.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_G2_1_mezzo-piano_molto-vibrato.mp3"
+      },
+      {
+        "file": "cello_G2_1_pianissimo_arco-normal.mp3",
+        "size": 20582,
+        "path_in_zip": "cello_G2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G2_1_piano_arco-major-trill.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_G2_1_piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_G2_phrase_fortissimo_arco-tremolo.mp3",
+        "size": 155689,
+        "path_in_zip": "cello_G2_phrase_fortissimo_arco-tremolo.mp3"
+      },
+      {
+        "file": "cello_G2_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 150673,
+        "path_in_zip": "cello_G2_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_G2_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 126223,
+        "path_in_zip": "cello_G2_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_G2_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 135627,
+        "path_in_zip": "cello_G2_phrase_mezzo-forte_arco-staccato.mp3"
+      }
+    ],
+    "G3": [
+      {
+        "file": "cello_G3_025_forte_arco-normal.mp3",
+        "size": 12432,
+        "path_in_zip": "cello_G3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_025_fortissimo_arco-normal.mp3",
+        "size": 9612,
+        "path_in_zip": "cello_G3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_025_pianissimo_arco-normal.mp3",
+        "size": 9298,
+        "path_in_zip": "cello_G3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_025_piano_arco-normal.mp3",
+        "size": 11179,
+        "path_in_zip": "cello_G3_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_05_forte_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_G3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_05_fortissimo_arco-normal.mp3",
+        "size": 14628,
+        "path_in_zip": "cello_G3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_05_mezzo-piano_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_G3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_05_pianissimo_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_G3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_15_forte_arco-normal.mp3",
+        "size": 30927,
+        "path_in_zip": "cello_G3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_15_fortissimo_arco-normal.mp3",
+        "size": 27793,
+        "path_in_zip": "cello_G3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_15_mezzo-piano_arco-normal.mp3",
+        "size": 33121,
+        "path_in_zip": "cello_G3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_15_pianissimo_arco-normal.mp3",
+        "size": 26225,
+        "path_in_zip": "cello_G3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_1_forte_arco-normal.mp3",
+        "size": 18075,
+        "path_in_zip": "cello_G3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_1_mezzo-piano_arco-normal.mp3",
+        "size": 16821,
+        "path_in_zip": "cello_G3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_1_pianissimo_arco-normal.mp3",
+        "size": 17761,
+        "path_in_zip": "cello_G3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G3_phrase_fortissimo_arco-tremolo.mp3",
+        "size": 162272,
+        "path_in_zip": "cello_G3_phrase_fortissimo_arco-tremolo.mp3"
+      },
+      {
+        "file": "cello_G3_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 165720,
+        "path_in_zip": "cello_G3_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "cello_G3_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 142523,
+        "path_in_zip": "cello_G3_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "cello_G3_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 129671,
+        "path_in_zip": "cello_G3_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "cello_G3_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 141896,
+        "path_in_zip": "cello_G3_phrase_mezzo-forte_arco-staccato.mp3"
+      }
+    ],
+    "G4": [
+      {
+        "file": "cello_G4_025_forte_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_G4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_025_fortissimo_arco-normal.mp3",
+        "size": 8358,
+        "path_in_zip": "cello_G4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_025_mezzo-piano_arco-normal.mp3",
+        "size": 11806,
+        "path_in_zip": "cello_G4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_025_pianissimo_arco-normal.mp3",
+        "size": 6792,
+        "path_in_zip": "cello_G4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_05_forte_arco-normal.mp3",
+        "size": 10865,
+        "path_in_zip": "cello_G4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_05_pianissimo_arco-normal.mp3",
+        "size": 11494,
+        "path_in_zip": "cello_G4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_15_forte_arco-normal.mp3",
+        "size": 29046,
+        "path_in_zip": "cello_G4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_15_mezzo-piano_arco-normal.mp3",
+        "size": 30927,
+        "path_in_zip": "cello_G4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_15_pianissimo_arco-normal.mp3",
+        "size": 28419,
+        "path_in_zip": "cello_G4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_1_forte_arco-normal.mp3",
+        "size": 18702,
+        "path_in_zip": "cello_G4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_1_fortissimo_arco-normal.mp3",
+        "size": 14628,
+        "path_in_zip": "cello_G4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_1_mezzo-piano_arco-major-trill.mp3",
+        "size": 10553,
+        "path_in_zip": "cello_G4_1_mezzo-piano_arco-major-trill.mp3"
+      },
+      {
+        "file": "cello_G4_1_mezzo-piano_arco-normal.mp3",
+        "size": 14940,
+        "path_in_zip": "cello_G4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G4_1_pianissimo_arco-normal.mp3",
+        "size": 13688,
+        "path_in_zip": "cello_G4_1_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "G5": [
+      {
+        "file": "cello_G5_025_forte_arco-normal.mp3",
+        "size": 8671,
+        "path_in_zip": "cello_G5_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_025_fortissimo_arco-normal.mp3",
+        "size": 7418,
+        "path_in_zip": "cello_G5_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_025_mezzo-piano_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_G5_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_025_pianissimo_arco-normal.mp3",
+        "size": 5850,
+        "path_in_zip": "cello_G5_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_05_forte_arco-normal.mp3",
+        "size": 9611,
+        "path_in_zip": "cello_G5_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_05_fortissimo_arco-normal.mp3",
+        "size": 10866,
+        "path_in_zip": "cello_G5_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_05_mezzo-piano_arco-normal.mp3",
+        "size": 11492,
+        "path_in_zip": "cello_G5_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_05_pianissimo_arco-normal.mp3",
+        "size": 8984,
+        "path_in_zip": "cello_G5_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_15_forte_arco-normal.mp3",
+        "size": 27479,
+        "path_in_zip": "cello_G5_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_15_fortissimo_arco-normal.mp3",
+        "size": 24345,
+        "path_in_zip": "cello_G5_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_15_mezzo-piano_arco-normal.mp3",
+        "size": 29360,
+        "path_in_zip": "cello_G5_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_15_pianissimo_arco-normal.mp3",
+        "size": 17761,
+        "path_in_zip": "cello_G5_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_1_forte_arco-normal.mp3",
+        "size": 15254,
+        "path_in_zip": "cello_G5_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_1_fortissimo_arco-normal.mp3",
+        "size": 13687,
+        "path_in_zip": "cello_G5_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_1_mezzo-piano_arco-normal.mp3",
+        "size": 14940,
+        "path_in_zip": "cello_G5_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "cello_G5_1_pianissimo_arco-normal.mp3",
+        "size": 12746,
+        "path_in_zip": "cello_G5_1_pianissimo_arco-normal.mp3"
+      }
+    ]
+  }
+}

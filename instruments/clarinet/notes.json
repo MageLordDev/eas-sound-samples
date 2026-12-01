@@ -1,0 +1,4332 @@
+{
+  "instrument": "clarinet",
+  "name": "clarinet",
+  "zip": "clarinet.zip",
+  "total_samples": 846,
+  "notes": {
+    "A#3": [
+      {
+        "file": "clarinet_As3_025_forte_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_As3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_025_fortissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_As3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_025_pianissimo_normal.mp3",
+        "size": 6702,
+        "path_in_zip": "clarinet_As3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_025_piano_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_As3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_05_forte_normal.mp3",
+        "size": 11509,
+        "path_in_zip": "clarinet_As3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_05_fortissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_As3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_05_pianissimo_normal.mp3",
+        "size": 12344,
+        "path_in_zip": "clarinet_As3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_05_piano_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_As3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_15_forte_normal.mp3",
+        "size": 20704,
+        "path_in_zip": "clarinet_As3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_15_fortissimo_normal.mp3",
+        "size": 19868,
+        "path_in_zip": "clarinet_As3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_15_pianissimo_normal.mp3",
+        "size": 20495,
+        "path_in_zip": "clarinet_As3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_15_piano_normal.mp3",
+        "size": 20077,
+        "path_in_zip": "clarinet_As3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_1_forte_normal.mp3",
+        "size": 16315,
+        "path_in_zip": "clarinet_As3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_1_fortissimo_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_As3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_1_pianissimo_normal.mp3",
+        "size": 15479,
+        "path_in_zip": "clarinet_As3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As3_1_piano_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_As3_1_piano_normal.mp3"
+      }
+    ],
+    "A#4": [
+      {
+        "file": "clarinet_As4_025_forte_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_As4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_025_fortissimo_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_As4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_025_pianissimo_normal.mp3",
+        "size": 6702,
+        "path_in_zip": "clarinet_As4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_As4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_05_forte_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_As4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_05_fortissimo_normal.mp3",
+        "size": 9419,
+        "path_in_zip": "clarinet_As4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_05_pianissimo_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_As4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_05_piano_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_As4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_15_forte_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_As4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_15_fortissimo_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_As4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_15_pianissimo_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_As4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_15_piano_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_As4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_1_forte_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_As4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_1_fortissimo_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_As4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_1_pianissimo_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_As4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_1_piano_normal.mp3",
+        "size": 15061,
+        "path_in_zip": "clarinet_As4_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As4_phrase_mezzo-forte_normal.mp3",
+        "size": 23416,
+        "path_in_zip": "clarinet_As4_phrase_mezzo-forte_normal.mp3"
+      }
+    ],
+    "A#5": [
+      {
+        "file": "clarinet_As5_025_forte_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_As5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_As5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_025_pianissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_As5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_As5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_05_forte_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_As5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_05_fortissimo_normal.mp3",
+        "size": 10047,
+        "path_in_zip": "clarinet_As5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_05_pianissimo_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_As5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_05_piano_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_As5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_15_forte_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_As5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_15_fortissimo_normal.mp3",
+        "size": 19451,
+        "path_in_zip": "clarinet_As5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_15_pianissimo_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_As5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_15_piano_normal.mp3",
+        "size": 18405,
+        "path_in_zip": "clarinet_As5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_1_forte_normal.mp3",
+        "size": 15061,
+        "path_in_zip": "clarinet_As5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_1_fortissimo_normal.mp3",
+        "size": 15898,
+        "path_in_zip": "clarinet_As5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_1_pianissimo_normal.mp3",
+        "size": 13180,
+        "path_in_zip": "clarinet_As5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_1_piano_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_As5_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As5_very-long_cresc-decresc_normal.mp3",
+        "size": 104088,
+        "path_in_zip": "clarinet_As5_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "A#6": [
+      {
+        "file": "clarinet_As6_025_forte_normal.mp3",
+        "size": 6075,
+        "path_in_zip": "clarinet_As6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_As6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_025_pianissimo_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_As6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_As6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_05_forte_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_As6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_05_fortissimo_normal.mp3",
+        "size": 10047,
+        "path_in_zip": "clarinet_As6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_05_pianissimo_normal.mp3",
+        "size": 9210,
+        "path_in_zip": "clarinet_As6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_05_piano_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_As6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_15_forte_normal.mp3",
+        "size": 17569,
+        "path_in_zip": "clarinet_As6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_15_fortissimo_normal.mp3",
+        "size": 17570,
+        "path_in_zip": "clarinet_As6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_15_pianissimo_normal.mp3",
+        "size": 16733,
+        "path_in_zip": "clarinet_As6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_15_piano_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_As6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_1_forte_normal.mp3",
+        "size": 13389,
+        "path_in_zip": "clarinet_As6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_1_fortissimo_normal.mp3",
+        "size": 13599,
+        "path_in_zip": "clarinet_As6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_1_pianissimo_normal.mp3",
+        "size": 12553,
+        "path_in_zip": "clarinet_As6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_As6_1_piano_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_As6_1_piano_normal.mp3"
+      }
+    ],
+    "A3": [
+      {
+        "file": "clarinet_A3_025_forte_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_A3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_025_fortissimo_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_A3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_025_pianissimo_normal.mp3",
+        "size": 6075,
+        "path_in_zip": "clarinet_A3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_025_piano_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_A3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_05_forte_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_A3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_05_fortissimo_normal.mp3",
+        "size": 9210,
+        "path_in_zip": "clarinet_A3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_05_pianissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_A3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_05_piano_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_A3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_15_forte_normal.mp3",
+        "size": 20704,
+        "path_in_zip": "clarinet_A3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_15_fortissimo_normal.mp3",
+        "size": 18405,
+        "path_in_zip": "clarinet_A3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_15_pianissimo_normal.mp3",
+        "size": 16942,
+        "path_in_zip": "clarinet_A3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_15_piano_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_A3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_1_forte_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_A3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_1_fortissimo_normal.mp3",
+        "size": 15479,
+        "path_in_zip": "clarinet_A3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_1_pianissimo_normal.mp3",
+        "size": 12971,
+        "path_in_zip": "clarinet_A3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_1_piano_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_A3_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A3_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 67516,
+        "path_in_zip": "clarinet_A3_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "clarinet_A3_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 71905,
+        "path_in_zip": "clarinet_A3_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_A3_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 66471,
+        "path_in_zip": "clarinet_A3_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_A3_phrase_mezzo-forte_staccato.mp3",
+        "size": 71696,
+        "path_in_zip": "clarinet_A3_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_A3_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 74830,
+        "path_in_zip": "clarinet_A3_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "A4": [
+      {
+        "file": "clarinet_A4_025_forte_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_A4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_025_fortissimo_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_A4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_025_pianissimo_normal.mp3",
+        "size": 6702,
+        "path_in_zip": "clarinet_A4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_025_piano_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_A4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_05_forte_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_A4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_05_fortissimo_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_A4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_05_pianissimo_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_A4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_05_piano_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_A4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_15_forte_normal.mp3",
+        "size": 20495,
+        "path_in_zip": "clarinet_A4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_15_fortissimo_normal.mp3",
+        "size": 18405,
+        "path_in_zip": "clarinet_A4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_15_pianissimo_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_A4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_15_piano_normal.mp3",
+        "size": 19868,
+        "path_in_zip": "clarinet_A4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_1_forte_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_A4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_1_fortissimo_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_A4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_1_pianissimo_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_A4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_1_piano_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_A4_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A4_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 71069,
+        "path_in_zip": "clarinet_A4_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "clarinet_A4_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 72950,
+        "path_in_zip": "clarinet_A4_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_A4_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 65426,
+        "path_in_zip": "clarinet_A4_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_A4_phrase_mezzo-forte_staccato.mp3",
+        "size": 69188,
+        "path_in_zip": "clarinet_A4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_A4_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 74412,
+        "path_in_zip": "clarinet_A4_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "A5": [
+      {
+        "file": "clarinet_A5_025_forte_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_A5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_A5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_025_pianissimo_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_A5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_A5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_05_forte_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_A5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_05_fortissimo_normal.mp3",
+        "size": 9838,
+        "path_in_zip": "clarinet_A5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_05_pianissimo_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_A5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_A5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_15_forte_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_A5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_15_fortissimo_normal.mp3",
+        "size": 19242,
+        "path_in_zip": "clarinet_A5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_15_pianissimo_normal.mp3",
+        "size": 16942,
+        "path_in_zip": "clarinet_A5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_15_piano_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_A5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_1_forte_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_A5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_1_fortissimo_normal.mp3",
+        "size": 15271,
+        "path_in_zip": "clarinet_A5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_1_pianissimo_normal.mp3",
+        "size": 12553,
+        "path_in_zip": "clarinet_A5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A5_1_piano_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_A5_1_piano_normal.mp3"
+      }
+    ],
+    "A6": [
+      {
+        "file": "clarinet_A6_025_forte_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_A6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_A6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_025_pianissimo_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_A6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_A6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_05_forte_normal.mp3",
+        "size": 9210,
+        "path_in_zip": "clarinet_A6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_05_fortissimo_normal.mp3",
+        "size": 9629,
+        "path_in_zip": "clarinet_A6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_05_pianissimo_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_A6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_05_piano_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_A6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_15_forte_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_A6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_15_fortissimo_normal.mp3",
+        "size": 17988,
+        "path_in_zip": "clarinet_A6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_15_pianissimo_normal.mp3",
+        "size": 17151,
+        "path_in_zip": "clarinet_A6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_15_piano_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_A6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_1_forte_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_A6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_1_fortissimo_normal.mp3",
+        "size": 13808,
+        "path_in_zip": "clarinet_A6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_1_pianissimo_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_A6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_A6_1_piano_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_A6_1_piano_normal.mp3"
+      }
+    ],
+    "B3": [
+      {
+        "file": "clarinet_B3_025_forte_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_B3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_025_fortissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_B3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_025_pianissimo_normal.mp3",
+        "size": 7329,
+        "path_in_zip": "clarinet_B3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_025_piano_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_B3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_05_forte_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_B3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_05_fortissimo_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_B3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_05_pianissimo_normal.mp3",
+        "size": 11509,
+        "path_in_zip": "clarinet_B3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_05_piano_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_B3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_15_forte_normal.mp3",
+        "size": 20077,
+        "path_in_zip": "clarinet_B3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_15_fortissimo_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_B3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_15_pianissimo_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_B3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_15_piano_normal.mp3",
+        "size": 20495,
+        "path_in_zip": "clarinet_B3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_1_forte_normal.mp3",
+        "size": 16524,
+        "path_in_zip": "clarinet_B3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_1_fortissimo_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_B3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_1_pianissimo_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_B3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_1_piano_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_B3_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B3_long_mezzo-forte_major-trill.mp3",
+        "size": 46200,
+        "path_in_zip": "clarinet_B3_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_B3_long_mezzo-forte_minor-trill.mp3",
+        "size": 38677,
+        "path_in_zip": "clarinet_B3_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_B3_very-long_cresc-decresc_normal.mp3",
+        "size": 107222,
+        "path_in_zip": "clarinet_B3_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "B4": [
+      {
+        "file": "clarinet_B4_025_forte_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_B4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_025_fortissimo_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_B4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_025_pianissimo_normal.mp3",
+        "size": 6493,
+        "path_in_zip": "clarinet_B4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_B4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_05_forte_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_B4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_05_fortissimo_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_B4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_05_pianissimo_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_B4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_B4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_15_forte_normal.mp3",
+        "size": 19032,
+        "path_in_zip": "clarinet_B4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_15_pianissimo_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_B4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_15_piano_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_B4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_1_forte_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_B4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_1_fortissimo_normal.mp3",
+        "size": 19660,
+        "path_in_zip": "clarinet_B4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_1_pianissimo_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_B4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_1_piano_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_B4_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_long_mezzo-forte_major-trill.mp3",
+        "size": 36378,
+        "path_in_zip": "clarinet_B4_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_B4_long_mezzo-forte_minor-trill.mp3",
+        "size": 35542,
+        "path_in_zip": "clarinet_B4_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_B4_phrase_forte_normal.mp3",
+        "size": 66254,
+        "path_in_zip": "clarinet_B4_phrase_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 62710,
+        "path_in_zip": "clarinet_B4_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "clarinet_B4_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 70651,
+        "path_in_zip": "clarinet_B4_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_B4_phrase_mezzo-forte_normal.mp3",
+        "size": 23831,
+        "path_in_zip": "clarinet_B4_phrase_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B4_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 67934,
+        "path_in_zip": "clarinet_B4_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_B4_phrase_mezzo-forte_staccato.mp3",
+        "size": 68352,
+        "path_in_zip": "clarinet_B4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_B4_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 69606,
+        "path_in_zip": "clarinet_B4_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "clarinet_B4_very-long_cresc-decresc_normal.mp3",
+        "size": 91549,
+        "path_in_zip": "clarinet_B4_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "B5": [
+      {
+        "file": "clarinet_B5_025_forte_normal.mp3",
+        "size": 4612,
+        "path_in_zip": "clarinet_B5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_B5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_025_pianissimo_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_B5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_B5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_05_forte_normal.mp3",
+        "size": 9419,
+        "path_in_zip": "clarinet_B5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_05_fortissimo_normal.mp3",
+        "size": 9211,
+        "path_in_zip": "clarinet_B5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_05_pianissimo_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_B5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_B5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_15_forte_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_B5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_15_fortissimo_normal.mp3",
+        "size": 18197,
+        "path_in_zip": "clarinet_B5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_15_pianissimo_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_B5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_15_piano_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_B5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_1_forte_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_B5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_1_fortissimo_normal.mp3",
+        "size": 14435,
+        "path_in_zip": "clarinet_B5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_1_pianissimo_normal.mp3",
+        "size": 12344,
+        "path_in_zip": "clarinet_B5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_1_piano_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_B5_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B5_long_mezzo-forte_major-trill.mp3",
+        "size": 35333,
+        "path_in_zip": "clarinet_B5_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_B5_long_mezzo-forte_minor-trill.mp3",
+        "size": 35124,
+        "path_in_zip": "clarinet_B5_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_B5_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 80891,
+        "path_in_zip": "clarinet_B5_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_B5_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 66889,
+        "path_in_zip": "clarinet_B5_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_B5_phrase_mezzo-forte_staccato.mp3",
+        "size": 68770,
+        "path_in_zip": "clarinet_B5_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_B5_very-long_cresc-decresc_normal.mp3",
+        "size": 69397,
+        "path_in_zip": "clarinet_B5_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "B6": [
+      {
+        "file": "clarinet_B6_025_forte_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_B6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_B6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_025_pianissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_B6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_025_piano_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_B6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_05_forte_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_B6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_05_fortissimo_normal.mp3",
+        "size": 10256,
+        "path_in_zip": "clarinet_B6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_05_pianissimo_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_B6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_05_piano_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_B6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_15_forte_normal.mp3",
+        "size": 17151,
+        "path_in_zip": "clarinet_B6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_15_fortissimo_normal.mp3",
+        "size": 17988,
+        "path_in_zip": "clarinet_B6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_15_pianissimo_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_B6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_15_piano_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_B6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_1_forte_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_B6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_1_fortissimo_normal.mp3",
+        "size": 13808,
+        "path_in_zip": "clarinet_B6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_1_pianissimo_normal.mp3",
+        "size": 11927,
+        "path_in_zip": "clarinet_B6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_B6_1_piano_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_B6_1_piano_normal.mp3"
+      }
+    ],
+    "C#4": [
+      {
+        "file": "clarinet_Cs4_025_forte_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_Cs4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_025_fortissimo_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_Cs4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_025_pianissimo_normal.mp3",
+        "size": 6911,
+        "path_in_zip": "clarinet_Cs4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_025_piano_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_Cs4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_05_forte_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_Cs4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_05_fortissimo_normal.mp3",
+        "size": 9419,
+        "path_in_zip": "clarinet_Cs4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_05_pianissimo_normal.mp3",
+        "size": 11509,
+        "path_in_zip": "clarinet_Cs4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_05_piano_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_Cs4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_15_forte_normal.mp3",
+        "size": 20077,
+        "path_in_zip": "clarinet_Cs4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_15_fortissimo_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_Cs4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_15_pianissimo_normal.mp3",
+        "size": 20913,
+        "path_in_zip": "clarinet_Cs4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_15_piano_normal.mp3",
+        "size": 23629,
+        "path_in_zip": "clarinet_Cs4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_1_forte_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_Cs4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_1_fortissimo_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_Cs4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_1_pianissimo_normal.mp3",
+        "size": 15688,
+        "path_in_zip": "clarinet_Cs4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs4_1_piano_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_Cs4_1_piano_normal.mp3"
+      }
+    ],
+    "C#5": [
+      {
+        "file": "clarinet_Cs5_025_forte_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_Cs5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_025_pianissimo_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_Cs5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_025_piano_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_Cs5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_05_forte_normal.mp3",
+        "size": 9210,
+        "path_in_zip": "clarinet_Cs5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_05_pianissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_Cs5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_05_piano_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_Cs5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_15_forte_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_Cs5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_15_fortissimo_normal.mp3",
+        "size": 20287,
+        "path_in_zip": "clarinet_Cs5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_15_pianissimo_normal.mp3",
+        "size": 17987,
+        "path_in_zip": "clarinet_Cs5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_15_piano_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_Cs5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_1_forte_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_Cs5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_1_fortissimo_normal.mp3",
+        "size": 15062,
+        "path_in_zip": "clarinet_Cs5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_1_pianissimo_normal.mp3",
+        "size": 13598,
+        "path_in_zip": "clarinet_Cs5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs5_1_piano_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_Cs5_1_piano_normal.mp3"
+      }
+    ],
+    "C#6": [
+      {
+        "file": "clarinet_Cs6_025_forte_normal.mp3",
+        "size": 4612,
+        "path_in_zip": "clarinet_Cs6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_Cs6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_025_pianissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_Cs6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_Cs6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_05_forte_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_Cs6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_05_fortissimo_normal.mp3",
+        "size": 10047,
+        "path_in_zip": "clarinet_Cs6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_05_pianissimo_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_Cs6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_Cs6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_15_forte_normal.mp3",
+        "size": 18405,
+        "path_in_zip": "clarinet_Cs6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_15_fortissimo_normal.mp3",
+        "size": 19869,
+        "path_in_zip": "clarinet_Cs6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_15_pianissimo_normal.mp3",
+        "size": 16315,
+        "path_in_zip": "clarinet_Cs6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_15_piano_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_Cs6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_1_forte_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_Cs6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_1_fortissimo_normal.mp3",
+        "size": 14435,
+        "path_in_zip": "clarinet_Cs6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_1_pianissimo_normal.mp3",
+        "size": 12344,
+        "path_in_zip": "clarinet_Cs6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Cs6_1_piano_normal.mp3",
+        "size": 13807,
+        "path_in_zip": "clarinet_Cs6_1_piano_normal.mp3"
+      }
+    ],
+    "C4": [
+      {
+        "file": "clarinet_C4_025_forte_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_C4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_025_fortissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_C4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_025_pianissimo_normal.mp3",
+        "size": 6911,
+        "path_in_zip": "clarinet_C4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_025_piano_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_C4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_05_forte_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_C4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_05_fortissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_C4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_05_pianissimo_normal.mp3",
+        "size": 11718,
+        "path_in_zip": "clarinet_C4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_05_piano_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_C4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_15_forte_normal.mp3",
+        "size": 20704,
+        "path_in_zip": "clarinet_C4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_15_fortissimo_normal.mp3",
+        "size": 19032,
+        "path_in_zip": "clarinet_C4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_15_pianissimo_normal.mp3",
+        "size": 21749,
+        "path_in_zip": "clarinet_C4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_15_piano_normal.mp3",
+        "size": 19032,
+        "path_in_zip": "clarinet_C4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_1_forte_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_C4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_1_fortissimo_normal.mp3",
+        "size": 15479,
+        "path_in_zip": "clarinet_C4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_1_pianissimo_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_C4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C4_1_piano_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_C4_1_piano_normal.mp3"
+      }
+    ],
+    "C5": [
+      {
+        "file": "clarinet_C5_025_forte_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_C5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_C5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_025_pianissimo_normal.mp3",
+        "size": 6075,
+        "path_in_zip": "clarinet_C5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_C5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_05_forte_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_C5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_05_fortissimo_normal.mp3",
+        "size": 10674,
+        "path_in_zip": "clarinet_C5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_05_pianissimo_normal.mp3",
+        "size": 11300,
+        "path_in_zip": "clarinet_C5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_C5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_15_forte_normal.mp3",
+        "size": 20077,
+        "path_in_zip": "clarinet_C5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_15_pianissimo_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_C5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_15_piano_normal.mp3",
+        "size": 20077,
+        "path_in_zip": "clarinet_C5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_1_forte_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_C5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_1_pianissimo_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_C5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_1_piano_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_C5_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C5_phrase_mezzo-forte_normal.mp3",
+        "size": 25294,
+        "path_in_zip": "clarinet_C5_phrase_mezzo-forte_normal.mp3"
+      }
+    ],
+    "C6": [
+      {
+        "file": "clarinet_C6_025_forte_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_C6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_C6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_025_pianissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_C6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_025_piano_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_C6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_05_forte_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_C6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_05_fortissimo_normal.mp3",
+        "size": 9629,
+        "path_in_zip": "clarinet_C6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_05_pianissimo_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_C6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_05_piano_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_C6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_15_forte_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_C6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_15_fortissimo_normal.mp3",
+        "size": 18406,
+        "path_in_zip": "clarinet_C6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_15_pianissimo_normal.mp3",
+        "size": 16524,
+        "path_in_zip": "clarinet_C6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_15_piano_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_C6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_1_forte_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_C6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_1_fortissimo_normal.mp3",
+        "size": 12972,
+        "path_in_zip": "clarinet_C6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_1_pianissimo_normal.mp3",
+        "size": 11927,
+        "path_in_zip": "clarinet_C6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_1_piano_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_C6_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C6_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 81100,
+        "path_in_zip": "clarinet_C6_phrase_mezzo-forte_staccatissimo.mp3"
+      }
+    ],
+    "C7": [
+      {
+        "file": "clarinet_C7_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_C7_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_C7_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_025_pianissimo_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_C7_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_025_piano_normal.mp3",
+        "size": 4612,
+        "path_in_zip": "clarinet_C7_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_05_forte_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_C7_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_05_fortissimo_normal.mp3",
+        "size": 10465,
+        "path_in_zip": "clarinet_C7_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_05_pianissimo_normal.mp3",
+        "size": 9419,
+        "path_in_zip": "clarinet_C7_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_05_piano_normal.mp3",
+        "size": 9210,
+        "path_in_zip": "clarinet_C7_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_15_forte_normal.mp3",
+        "size": 20913,
+        "path_in_zip": "clarinet_C7_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_15_fortissimo_normal.mp3",
+        "size": 19242,
+        "path_in_zip": "clarinet_C7_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_15_pianissimo_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_C7_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_15_piano_normal.mp3",
+        "size": 20495,
+        "path_in_zip": "clarinet_C7_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_1_forte_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_C7_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_1_fortissimo_normal.mp3",
+        "size": 15062,
+        "path_in_zip": "clarinet_C7_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_1_pianissimo_normal.mp3",
+        "size": 11927,
+        "path_in_zip": "clarinet_C7_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_C7_1_piano_normal.mp3",
+        "size": 13807,
+        "path_in_zip": "clarinet_C7_1_piano_normal.mp3"
+      }
+    ],
+    "D#3": [
+      {
+        "file": "clarinet_Ds3_025_forte_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_Ds3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_025_fortissimo_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_Ds3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_025_pianissimo_normal.mp3",
+        "size": 7746,
+        "path_in_zip": "clarinet_Ds3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_025_piano_normal.mp3",
+        "size": 6493,
+        "path_in_zip": "clarinet_Ds3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_05_forte_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_Ds3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_05_fortissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_Ds3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_05_pianissimo_normal.mp3",
+        "size": 11299,
+        "path_in_zip": "clarinet_Ds3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_05_piano_normal.mp3",
+        "size": 11300,
+        "path_in_zip": "clarinet_Ds3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_15_forte_normal.mp3",
+        "size": 20077,
+        "path_in_zip": "clarinet_Ds3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_15_fortissimo_normal.mp3",
+        "size": 20495,
+        "path_in_zip": "clarinet_Ds3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_15_pianissimo_normal.mp3",
+        "size": 18613,
+        "path_in_zip": "clarinet_Ds3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_15_piano_normal.mp3",
+        "size": 21122,
+        "path_in_zip": "clarinet_Ds3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_1_forte_normal.mp3",
+        "size": 15479,
+        "path_in_zip": "clarinet_Ds3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_1_fortissimo_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_Ds3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_1_pianissimo_normal.mp3",
+        "size": 14015,
+        "path_in_zip": "clarinet_Ds3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds3_1_piano_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_Ds3_1_piano_normal.mp3"
+      }
+    ],
+    "D#4": [
+      {
+        "file": "clarinet_Ds4_025_forte_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_Ds4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_025_fortissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Ds4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_025_pianissimo_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_Ds4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_Ds4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_05_forte_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_Ds4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_05_fortissimo_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_Ds4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_05_pianissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_Ds4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_05_piano_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_Ds4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_15_forte_normal.mp3",
+        "size": 21958,
+        "path_in_zip": "clarinet_Ds4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_15_fortissimo_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_Ds4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_15_pianissimo_normal.mp3",
+        "size": 17151,
+        "path_in_zip": "clarinet_Ds4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_15_piano_normal.mp3",
+        "size": 20495,
+        "path_in_zip": "clarinet_Ds4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_1_forte_normal.mp3",
+        "size": 12135,
+        "path_in_zip": "clarinet_Ds4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_1_fortissimo_normal.mp3",
+        "size": 13807,
+        "path_in_zip": "clarinet_Ds4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_1_pianissimo_normal.mp3",
+        "size": 13807,
+        "path_in_zip": "clarinet_Ds4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds4_1_piano_normal.mp3",
+        "size": 15688,
+        "path_in_zip": "clarinet_Ds4_1_piano_normal.mp3"
+      }
+    ],
+    "D#5": [
+      {
+        "file": "clarinet_Ds5_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Ds5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_Ds5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_025_pianissimo_normal.mp3",
+        "size": 6284,
+        "path_in_zip": "clarinet_Ds5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_Ds5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_05_forte_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_Ds5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_05_fortissimo_normal.mp3",
+        "size": 10674,
+        "path_in_zip": "clarinet_Ds5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_05_pianissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_Ds5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_05_piano_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_Ds5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_15_forte_normal.mp3",
+        "size": 18405,
+        "path_in_zip": "clarinet_Ds5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_15_fortissimo_normal.mp3",
+        "size": 22376,
+        "path_in_zip": "clarinet_Ds5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_15_pianissimo_normal.mp3",
+        "size": 17569,
+        "path_in_zip": "clarinet_Ds5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_15_piano_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_Ds5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_1_forte_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_Ds5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_1_fortissimo_normal.mp3",
+        "size": 14017,
+        "path_in_zip": "clarinet_Ds5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_1_pianissimo_normal.mp3",
+        "size": 13807,
+        "path_in_zip": "clarinet_Ds5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds5_1_piano_normal.mp3",
+        "size": 16106,
+        "path_in_zip": "clarinet_Ds5_1_piano_normal.mp3"
+      }
+    ],
+    "D#6": [
+      {
+        "file": "clarinet_Ds6_025_forte_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_Ds6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_Ds6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_025_pianissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Ds6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_025_piano_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_Ds6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_05_forte_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_Ds6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_05_fortissimo_normal.mp3",
+        "size": 10883,
+        "path_in_zip": "clarinet_Ds6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_05_pianissimo_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_Ds6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_05_piano_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_Ds6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_15_forte_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_Ds6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_15_fortissimo_normal.mp3",
+        "size": 19242,
+        "path_in_zip": "clarinet_Ds6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_15_pianissimo_normal.mp3",
+        "size": 17360,
+        "path_in_zip": "clarinet_Ds6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_15_piano_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_Ds6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_1_forte_normal.mp3",
+        "size": 12762,
+        "path_in_zip": "clarinet_Ds6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_1_fortissimo_normal.mp3",
+        "size": 14435,
+        "path_in_zip": "clarinet_Ds6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_1_pianissimo_normal.mp3",
+        "size": 12135,
+        "path_in_zip": "clarinet_Ds6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Ds6_1_piano_normal.mp3",
+        "size": 15479,
+        "path_in_zip": "clarinet_Ds6_1_piano_normal.mp3"
+      }
+    ],
+    "D3": [
+      {
+        "file": "clarinet_D3_025_forte_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_D3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_025_fortissimo_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_D3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_025_pianissimo_normal.mp3",
+        "size": 7328,
+        "path_in_zip": "clarinet_D3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_025_piano_normal.mp3",
+        "size": 6911,
+        "path_in_zip": "clarinet_D3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_05_forte_normal.mp3",
+        "size": 11300,
+        "path_in_zip": "clarinet_D3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_05_fortissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_D3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_05_pianissimo_normal.mp3",
+        "size": 11508,
+        "path_in_zip": "clarinet_D3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_05_piano_normal.mp3",
+        "size": 11300,
+        "path_in_zip": "clarinet_D3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_15_forte_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_D3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_15_fortissimo_normal.mp3",
+        "size": 20704,
+        "path_in_zip": "clarinet_D3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_15_pianissimo_normal.mp3",
+        "size": 19240,
+        "path_in_zip": "clarinet_D3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_15_piano_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_D3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_1_forte_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_D3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_1_fortissimo_normal.mp3",
+        "size": 15479,
+        "path_in_zip": "clarinet_D3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_1_pianissimo_normal.mp3",
+        "size": 19240,
+        "path_in_zip": "clarinet_D3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_1_piano_normal.mp3",
+        "size": 15479,
+        "path_in_zip": "clarinet_D3_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_long_mezzo-forte_major-trill.mp3",
+        "size": 35124,
+        "path_in_zip": "clarinet_D3_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_D3_long_mezzo-forte_minor-trill.mp3",
+        "size": 32616,
+        "path_in_zip": "clarinet_D3_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_D3_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 70651,
+        "path_in_zip": "clarinet_D3_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_D3_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 68770,
+        "path_in_zip": "clarinet_D3_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_D3_phrase_mezzo-forte_staccato.mp3",
+        "size": 72114,
+        "path_in_zip": "clarinet_D3_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_D3_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 73368,
+        "path_in_zip": "clarinet_D3_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "clarinet_D3_very-long_cresc-decresc_normal.mp3",
+        "size": 132718,
+        "path_in_zip": "clarinet_D3_very-long_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "clarinet_D3_very-long_piano_normal.mp3",
+        "size": 492163,
+        "path_in_zip": "clarinet_D3_very-long_piano_normal.mp3"
+      }
+    ],
+    "D4": [
+      {
+        "file": "clarinet_D4_025_forte_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_D4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_025_fortissimo_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_D4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_025_pianissimo_normal.mp3",
+        "size": 6493,
+        "path_in_zip": "clarinet_D4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_025_piano_normal.mp3",
+        "size": 6075,
+        "path_in_zip": "clarinet_D4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_05_forte_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_D4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_05_fortissimo_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_D4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_05_pianissimo_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_D4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_05_piano_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_D4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_15_forte_normal.mp3",
+        "size": 23002,
+        "path_in_zip": "clarinet_D4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_15_fortissimo_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_D4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_15_pianissimo_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_D4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_15_piano_normal.mp3",
+        "size": 20495,
+        "path_in_zip": "clarinet_D4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_1_forte_normal.mp3",
+        "size": 15061,
+        "path_in_zip": "clarinet_D4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_1_fortissimo_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_D4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_1_pianissimo_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_D4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_1_piano_normal.mp3",
+        "size": 15061,
+        "path_in_zip": "clarinet_D4_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D4_long_mezzo-forte_major-trill.mp3",
+        "size": 41185,
+        "path_in_zip": "clarinet_D4_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_D4_long_mezzo-forte_minor-trill.mp3",
+        "size": 43692,
+        "path_in_zip": "clarinet_D4_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_D4_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 67934,
+        "path_in_zip": "clarinet_D4_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "clarinet_D4_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 75248,
+        "path_in_zip": "clarinet_D4_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_D4_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 69397,
+        "path_in_zip": "clarinet_D4_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_D4_phrase_mezzo-forte_staccato.mp3",
+        "size": 70233,
+        "path_in_zip": "clarinet_D4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_D4_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 72114,
+        "path_in_zip": "clarinet_D4_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "clarinet_D4_very-long_cresc-decresc_normal.mp3",
+        "size": 96146,
+        "path_in_zip": "clarinet_D4_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "D5": [
+      {
+        "file": "clarinet_D5_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_D5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_D5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_025_pianissimo_normal.mp3",
+        "size": 6075,
+        "path_in_zip": "clarinet_D5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_D5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_05_forte_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_D5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_05_fortissimo_normal.mp3",
+        "size": 10674,
+        "path_in_zip": "clarinet_D5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_05_pianissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_D5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_D5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_15_forte_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_D5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_15_fortissimo_normal.mp3",
+        "size": 20287,
+        "path_in_zip": "clarinet_D5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_15_pianissimo_normal.mp3",
+        "size": 21122,
+        "path_in_zip": "clarinet_D5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_15_piano_normal.mp3",
+        "size": 22375,
+        "path_in_zip": "clarinet_D5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_1_forte_normal.mp3",
+        "size": 13807,
+        "path_in_zip": "clarinet_D5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_1_fortissimo_normal.mp3",
+        "size": 15689,
+        "path_in_zip": "clarinet_D5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_1_pianissimo_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_D5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_1_piano_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_D5_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_long_mezzo-forte_major-trill.mp3",
+        "size": 35960,
+        "path_in_zip": "clarinet_D5_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_D5_long_mezzo-forte_minor-trill.mp3",
+        "size": 36587,
+        "path_in_zip": "clarinet_D5_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_D5_very-long_cresc-decresc_normal.mp3",
+        "size": 91131,
+        "path_in_zip": "clarinet_D5_very-long_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "clarinet_D5_very-long_piano_normal.mp3",
+        "size": 263330,
+        "path_in_zip": "clarinet_D5_very-long_piano_normal.mp3"
+      }
+    ],
+    "D6": [
+      {
+        "file": "clarinet_D6_025_forte_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_D6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_D6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_025_pianissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_D6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_D6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_05_forte_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_D6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_05_fortissimo_normal.mp3",
+        "size": 10465,
+        "path_in_zip": "clarinet_D6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_05_pianissimo_normal.mp3",
+        "size": 9419,
+        "path_in_zip": "clarinet_D6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_05_piano_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_D6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_15_forte_normal.mp3",
+        "size": 18405,
+        "path_in_zip": "clarinet_D6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_15_fortissimo_normal.mp3",
+        "size": 20705,
+        "path_in_zip": "clarinet_D6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_15_pianissimo_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_D6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_15_piano_normal.mp3",
+        "size": 22793,
+        "path_in_zip": "clarinet_D6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_1_forte_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_D6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_1_fortissimo_normal.mp3",
+        "size": 14017,
+        "path_in_zip": "clarinet_D6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_1_pianissimo_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_D6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_1_piano_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_D6_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_D6_long_mezzo-forte_major-trill.mp3",
+        "size": 35751,
+        "path_in_zip": "clarinet_D6_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_D6_long_mezzo-forte_minor-trill.mp3",
+        "size": 34497,
+        "path_in_zip": "clarinet_D6_long_mezzo-forte_minor-trill.mp3"
+      }
+    ],
+    "E3": [
+      {
+        "file": "clarinet_E3_025_forte_normal.mp3",
+        "size": 6284,
+        "path_in_zip": "clarinet_E3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_025_fortissimo_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_E3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_025_pianissimo_normal.mp3",
+        "size": 7746,
+        "path_in_zip": "clarinet_E3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_025_piano_normal.mp3",
+        "size": 6702,
+        "path_in_zip": "clarinet_E3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_05_forte_normal.mp3",
+        "size": 11300,
+        "path_in_zip": "clarinet_E3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_05_fortissimo_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_E3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_05_pianissimo_normal.mp3",
+        "size": 11090,
+        "path_in_zip": "clarinet_E3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_05_piano_normal.mp3",
+        "size": 11927,
+        "path_in_zip": "clarinet_E3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_15_forte_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_E3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_15_fortissimo_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_E3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_15_pianissimo_normal.mp3",
+        "size": 19449,
+        "path_in_zip": "clarinet_E3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_15_piano_normal.mp3",
+        "size": 21122,
+        "path_in_zip": "clarinet_E3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_1_forte_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_E3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_1_fortissimo_normal.mp3",
+        "size": 16106,
+        "path_in_zip": "clarinet_E3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_1_pianissimo_normal.mp3",
+        "size": 14433,
+        "path_in_zip": "clarinet_E3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_1_piano_normal.mp3",
+        "size": 16942,
+        "path_in_zip": "clarinet_E3_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E3_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 52052,
+        "path_in_zip": "clarinet_E3_phrase_mezzo-forte_fluttertonguing.mp3"
+      }
+    ],
+    "E4": [
+      {
+        "file": "clarinet_E4_025_forte_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_E4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_025_fortissimo_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_E4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_025_pianissimo_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_E4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_025_piano_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_E4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_05_forte_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_E4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_05_fortissimo_normal.mp3",
+        "size": 9210,
+        "path_in_zip": "clarinet_E4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_05_pianissimo_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_E4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_E4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_15_forte_normal.mp3",
+        "size": 20286,
+        "path_in_zip": "clarinet_E4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_15_fortissimo_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_E4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_15_pianissimo_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_E4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_15_piano_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_E4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_1_forte_normal.mp3",
+        "size": 12971,
+        "path_in_zip": "clarinet_E4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_1_fortissimo_normal.mp3",
+        "size": 13180,
+        "path_in_zip": "clarinet_E4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_1_pianissimo_normal.mp3",
+        "size": 13598,
+        "path_in_zip": "clarinet_E4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_1_piano_normal.mp3",
+        "size": 15688,
+        "path_in_zip": "clarinet_E4_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E4_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 64799,
+        "path_in_zip": "clarinet_E4_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "clarinet_E4_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 73994,
+        "path_in_zip": "clarinet_E4_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_E4_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 66471,
+        "path_in_zip": "clarinet_E4_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_E4_phrase_mezzo-forte_staccato.mp3",
+        "size": 69815,
+        "path_in_zip": "clarinet_E4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_E4_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 68979,
+        "path_in_zip": "clarinet_E4_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "clarinet_E4_very-long_piano_normal.mp3",
+        "size": 622984,
+        "path_in_zip": "clarinet_E4_very-long_piano_normal.mp3"
+      }
+    ],
+    "E5": [
+      {
+        "file": "clarinet_E5_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_E5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_E5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_025_pianissimo_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_E5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_E5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_05_forte_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_E5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_05_fortissimo_normal.mp3",
+        "size": 10674,
+        "path_in_zip": "clarinet_E5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_05_pianissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_E5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_E5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_15_forte_normal.mp3",
+        "size": 19868,
+        "path_in_zip": "clarinet_E5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_15_fortissimo_normal.mp3",
+        "size": 19033,
+        "path_in_zip": "clarinet_E5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_15_pianissimo_normal.mp3",
+        "size": 18405,
+        "path_in_zip": "clarinet_E5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_15_piano_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_E5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_1_forte_normal.mp3",
+        "size": 13180,
+        "path_in_zip": "clarinet_E5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_1_fortissimo_normal.mp3",
+        "size": 15271,
+        "path_in_zip": "clarinet_E5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_1_pianissimo_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_E5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_1_piano_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_E5_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E5_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 70233,
+        "path_in_zip": "clarinet_E5_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "clarinet_E5_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 72741,
+        "path_in_zip": "clarinet_E5_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_E5_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 67307,
+        "path_in_zip": "clarinet_E5_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_E5_phrase_mezzo-forte_staccato.mp3",
+        "size": 68352,
+        "path_in_zip": "clarinet_E5_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_E5_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 74830,
+        "path_in_zip": "clarinet_E5_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "E6": [
+      {
+        "file": "clarinet_E6_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_E6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_E6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_025_pianissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_E6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_E6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_05_forte_normal.mp3",
+        "size": 9419,
+        "path_in_zip": "clarinet_E6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_05_fortissimo_normal.mp3",
+        "size": 10465,
+        "path_in_zip": "clarinet_E6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_05_pianissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_E6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_05_piano_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_E6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_15_forte_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_E6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_15_fortissimo_normal.mp3",
+        "size": 18824,
+        "path_in_zip": "clarinet_E6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_15_pianissimo_normal.mp3",
+        "size": 16106,
+        "path_in_zip": "clarinet_E6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_15_piano_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_E6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_1_forte_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_E6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_1_fortissimo_normal.mp3",
+        "size": 14017,
+        "path_in_zip": "clarinet_E6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_1_pianissimo_normal.mp3",
+        "size": 13807,
+        "path_in_zip": "clarinet_E6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_E6_1_piano_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_E6_1_piano_normal.mp3"
+      }
+    ],
+    "F#3": [
+      {
+        "file": "clarinet_Fs3_025_forte_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_Fs3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_025_fortissimo_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_Fs3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_025_pianissimo_normal.mp3",
+        "size": 6701,
+        "path_in_zip": "clarinet_Fs3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_025_piano_normal.mp3",
+        "size": 6075,
+        "path_in_zip": "clarinet_Fs3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_05_forte_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_Fs3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_05_fortissimo_normal.mp3",
+        "size": 11300,
+        "path_in_zip": "clarinet_Fs3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_05_pianissimo_normal.mp3",
+        "size": 10881,
+        "path_in_zip": "clarinet_Fs3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_05_piano_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_Fs3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_15_forte_normal.mp3",
+        "size": 20286,
+        "path_in_zip": "clarinet_Fs3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_15_fortissimo_normal.mp3",
+        "size": 19868,
+        "path_in_zip": "clarinet_Fs3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_15_pianissimo_normal.mp3",
+        "size": 19658,
+        "path_in_zip": "clarinet_Fs3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_15_piano_normal.mp3",
+        "size": 19868,
+        "path_in_zip": "clarinet_Fs3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_1_forte_normal.mp3",
+        "size": 16106,
+        "path_in_zip": "clarinet_Fs3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_1_fortissimo_normal.mp3",
+        "size": 15688,
+        "path_in_zip": "clarinet_Fs3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_1_pianissimo_normal.mp3",
+        "size": 14015,
+        "path_in_zip": "clarinet_Fs3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs3_1_piano_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_Fs3_1_piano_normal.mp3"
+      }
+    ],
+    "F#4": [
+      {
+        "file": "clarinet_Fs4_025_forte_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_Fs4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_025_fortissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Fs4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_025_pianissimo_normal.mp3",
+        "size": 6702,
+        "path_in_zip": "clarinet_Fs4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_025_piano_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_Fs4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_05_forte_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_Fs4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_05_fortissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_Fs4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_05_pianissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_Fs4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_05_piano_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_Fs4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_15_forte_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_Fs4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_15_fortissimo_normal.mp3",
+        "size": 21540,
+        "path_in_zip": "clarinet_Fs4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_15_pianissimo_normal.mp3",
+        "size": 19868,
+        "path_in_zip": "clarinet_Fs4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_15_piano_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_Fs4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_1_forte_normal.mp3",
+        "size": 16106,
+        "path_in_zip": "clarinet_Fs4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_1_fortissimo_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_Fs4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_1_pianissimo_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_Fs4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs4_1_piano_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_Fs4_1_piano_normal.mp3"
+      }
+    ],
+    "F#5": [
+      {
+        "file": "clarinet_Fs5_025_forte_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_Fs5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_Fs5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_025_pianissimo_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_Fs5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Fs5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_05_forte_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_Fs5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_05_fortissimo_normal.mp3",
+        "size": 10047,
+        "path_in_zip": "clarinet_Fs5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_05_pianissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_Fs5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_05_piano_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_Fs5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_15_forte_normal.mp3",
+        "size": 19032,
+        "path_in_zip": "clarinet_Fs5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_15_fortissimo_normal.mp3",
+        "size": 21123,
+        "path_in_zip": "clarinet_Fs5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_15_pianissimo_normal.mp3",
+        "size": 17569,
+        "path_in_zip": "clarinet_Fs5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_15_piano_normal.mp3",
+        "size": 17987,
+        "path_in_zip": "clarinet_Fs5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_1_forte_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_Fs5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_1_fortissimo_normal.mp3",
+        "size": 14435,
+        "path_in_zip": "clarinet_Fs5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_1_pianissimo_normal.mp3",
+        "size": 13389,
+        "path_in_zip": "clarinet_Fs5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs5_1_piano_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_Fs5_1_piano_normal.mp3"
+      }
+    ],
+    "F#6": [
+      {
+        "file": "clarinet_Fs6_025_forte_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_Fs6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_Fs6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_025_pianissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Fs6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Fs6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_05_forte_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_Fs6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_05_fortissimo_normal.mp3",
+        "size": 10465,
+        "path_in_zip": "clarinet_Fs6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_05_pianissimo_normal.mp3",
+        "size": 9419,
+        "path_in_zip": "clarinet_Fs6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_05_piano_normal.mp3",
+        "size": 9210,
+        "path_in_zip": "clarinet_Fs6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_15_forte_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_Fs6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_15_fortissimo_normal.mp3",
+        "size": 18615,
+        "path_in_zip": "clarinet_Fs6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_15_pianissimo_normal.mp3",
+        "size": 16315,
+        "path_in_zip": "clarinet_Fs6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_15_piano_normal.mp3",
+        "size": 17360,
+        "path_in_zip": "clarinet_Fs6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_1_forte_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_Fs6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_1_fortissimo_normal.mp3",
+        "size": 14017,
+        "path_in_zip": "clarinet_Fs6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_1_pianissimo_normal.mp3",
+        "size": 11718,
+        "path_in_zip": "clarinet_Fs6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Fs6_1_piano_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_Fs6_1_piano_normal.mp3"
+      }
+    ],
+    "F3": [
+      {
+        "file": "clarinet_F3_025_forte_normal.mp3",
+        "size": 6075,
+        "path_in_zip": "clarinet_F3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_025_fortissimo_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_F3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_025_pianissimo_normal.mp3",
+        "size": 7746,
+        "path_in_zip": "clarinet_F3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_025_piano_normal.mp3",
+        "size": 6493,
+        "path_in_zip": "clarinet_F3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_05_forte_normal.mp3",
+        "size": 11718,
+        "path_in_zip": "clarinet_F3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_05_fortissimo_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_F3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_05_pianissimo_normal.mp3",
+        "size": 11717,
+        "path_in_zip": "clarinet_F3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_05_piano_normal.mp3",
+        "size": 11509,
+        "path_in_zip": "clarinet_F3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_15_forte_normal.mp3",
+        "size": 20913,
+        "path_in_zip": "clarinet_F3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_15_fortissimo_normal.mp3",
+        "size": 20495,
+        "path_in_zip": "clarinet_F3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_15_pianissimo_normal.mp3",
+        "size": 20285,
+        "path_in_zip": "clarinet_F3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_15_piano_normal.mp3",
+        "size": 19868,
+        "path_in_zip": "clarinet_F3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_1_forte_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_F3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_1_fortissimo_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_F3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_1_pianissimo_normal.mp3",
+        "size": 14851,
+        "path_in_zip": "clarinet_F3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_1_piano_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_F3_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F3_long_mezzo-forte_major-trill.mp3",
+        "size": 39722,
+        "path_in_zip": "clarinet_F3_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_F3_long_mezzo-forte_minor-trill.mp3",
+        "size": 40976,
+        "path_in_zip": "clarinet_F3_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_F3_very-long_cresc-decresc_normal.mp3",
+        "size": 151108,
+        "path_in_zip": "clarinet_F3_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "F4": [
+      {
+        "file": "clarinet_F4_025_forte_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_F4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_025_fortissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_F4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_025_pianissimo_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_F4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_025_piano_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_F4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_05_forte_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_F4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_05_fortissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_F4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_05_pianissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_F4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_05_piano_normal.mp3",
+        "size": 11300,
+        "path_in_zip": "clarinet_F4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_15_forte_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_F4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_15_fortissimo_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_F4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_15_pianissimo_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_F4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_15_piano_normal.mp3",
+        "size": 20495,
+        "path_in_zip": "clarinet_F4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_1_forte_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_F4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_1_fortissimo_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_F4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_1_pianissimo_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_F4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_1_piano_normal.mp3",
+        "size": 16733,
+        "path_in_zip": "clarinet_F4_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F4_long_mezzo-forte_major-trill.mp3",
+        "size": 35542,
+        "path_in_zip": "clarinet_F4_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_F4_long_mezzo-forte_minor-trill.mp3",
+        "size": 38468,
+        "path_in_zip": "clarinet_F4_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_F4_very-long_cresc-decresc_normal.mp3",
+        "size": 83816,
+        "path_in_zip": "clarinet_F4_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "F5": [
+      {
+        "file": "clarinet_F5_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_F5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_F5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_025_pianissimo_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_F5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_F5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_05_forte_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_F5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_05_fortissimo_normal.mp3",
+        "size": 9629,
+        "path_in_zip": "clarinet_F5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_05_pianissimo_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_F5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_F5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_15_forte_normal.mp3",
+        "size": 18823,
+        "path_in_zip": "clarinet_F5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_15_fortissimo_normal.mp3",
+        "size": 19033,
+        "path_in_zip": "clarinet_F5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_15_pianissimo_normal.mp3",
+        "size": 17987,
+        "path_in_zip": "clarinet_F5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_15_piano_normal.mp3",
+        "size": 17987,
+        "path_in_zip": "clarinet_F5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_1_forte_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_F5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_1_fortissimo_normal.mp3",
+        "size": 13390,
+        "path_in_zip": "clarinet_F5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_1_pianissimo_normal.mp3",
+        "size": 12971,
+        "path_in_zip": "clarinet_F5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_1_piano_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_F5_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F5_long_mezzo-forte_major-trill.mp3",
+        "size": 35960,
+        "path_in_zip": "clarinet_F5_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_F5_long_mezzo-forte_minor-trill.mp3",
+        "size": 36587,
+        "path_in_zip": "clarinet_F5_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_F5_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 60829,
+        "path_in_zip": "clarinet_F5_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "clarinet_F5_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 72950,
+        "path_in_zip": "clarinet_F5_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_F5_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 68352,
+        "path_in_zip": "clarinet_F5_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_F5_phrase_mezzo-forte_staccato.mp3",
+        "size": 67725,
+        "path_in_zip": "clarinet_F5_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_F5_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 70233,
+        "path_in_zip": "clarinet_F5_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "clarinet_F5_very-long_cresc-decresc_normal.mp3",
+        "size": 66889,
+        "path_in_zip": "clarinet_F5_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "F6": [
+      {
+        "file": "clarinet_F6_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_F6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_F6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_025_pianissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_F6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_F6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_05_forte_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_F6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_05_fortissimo_normal.mp3",
+        "size": 10256,
+        "path_in_zip": "clarinet_F6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_05_pianissimo_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_F6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_05_piano_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_F6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_15_forte_normal.mp3",
+        "size": 19032,
+        "path_in_zip": "clarinet_F6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_15_fortissimo_normal.mp3",
+        "size": 17779,
+        "path_in_zip": "clarinet_F6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_15_pianissimo_normal.mp3",
+        "size": 16733,
+        "path_in_zip": "clarinet_F6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_15_piano_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_F6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_1_forte_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_F6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_1_fortissimo_normal.mp3",
+        "size": 14017,
+        "path_in_zip": "clarinet_F6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_1_pianissimo_normal.mp3",
+        "size": 12762,
+        "path_in_zip": "clarinet_F6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_1_piano_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_F6_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_long_mezzo-forte_major-trill.mp3",
+        "size": 33452,
+        "path_in_zip": "clarinet_F6_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_F6_long_mezzo-forte_minor-trill.mp3",
+        "size": 34079,
+        "path_in_zip": "clarinet_F6_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_F6_very-long_cresc-decresc_normal.mp3",
+        "size": 88205,
+        "path_in_zip": "clarinet_F6_very-long_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "clarinet_F6_very-long_piano_normal.mp3",
+        "size": 260822,
+        "path_in_zip": "clarinet_F6_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#3": [
+      {
+        "file": "clarinet_Gs3_025_forte_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_Gs3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_025_fortissimo_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_Gs3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_025_pianissimo_normal.mp3",
+        "size": 7120,
+        "path_in_zip": "clarinet_Gs3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_025_piano_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_Gs3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_05_forte_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_Gs3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_05_fortissimo_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_Gs3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_05_pianissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_Gs3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_05_piano_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_Gs3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_15_forte_normal.mp3",
+        "size": 20077,
+        "path_in_zip": "clarinet_Gs3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_15_fortissimo_normal.mp3",
+        "size": 19032,
+        "path_in_zip": "clarinet_Gs3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_15_pianissimo_normal.mp3",
+        "size": 18614,
+        "path_in_zip": "clarinet_Gs3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_15_piano_normal.mp3",
+        "size": 19868,
+        "path_in_zip": "clarinet_Gs3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_1_forte_normal.mp3",
+        "size": 15061,
+        "path_in_zip": "clarinet_Gs3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_1_fortissimo_normal.mp3",
+        "size": 15270,
+        "path_in_zip": "clarinet_Gs3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_1_pianissimo_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_Gs3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_1_piano_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_Gs3_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_long_mezzo-forte_major-trill.mp3",
+        "size": 40767,
+        "path_in_zip": "clarinet_Gs3_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_long_mezzo-forte_minor-trill.mp3",
+        "size": 39304,
+        "path_in_zip": "clarinet_Gs3_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_very-long_cresc-decresc_normal.mp3",
+        "size": 84652,
+        "path_in_zip": "clarinet_Gs3_very-long_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs3_very-long_piano_normal.mp3",
+        "size": 267092,
+        "path_in_zip": "clarinet_Gs3_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#4": [
+      {
+        "file": "clarinet_Gs4_025_forte_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_Gs4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_025_fortissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Gs4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_025_pianissimo_normal.mp3",
+        "size": 6284,
+        "path_in_zip": "clarinet_Gs4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_025_piano_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_Gs4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_05_forte_normal.mp3",
+        "size": 9210,
+        "path_in_zip": "clarinet_Gs4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_05_fortissimo_normal.mp3",
+        "size": 10882,
+        "path_in_zip": "clarinet_Gs4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_05_pianissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_Gs4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_Gs4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_15_forte_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_Gs4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_15_fortissimo_normal.mp3",
+        "size": 17987,
+        "path_in_zip": "clarinet_Gs4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_15_pianissimo_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_Gs4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_15_piano_normal.mp3",
+        "size": 19032,
+        "path_in_zip": "clarinet_Gs4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_1_forte_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_Gs4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_1_fortissimo_normal.mp3",
+        "size": 14225,
+        "path_in_zip": "clarinet_Gs4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_1_pianissimo_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_Gs4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_1_piano_normal.mp3",
+        "size": 15061,
+        "path_in_zip": "clarinet_Gs4_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_long_mezzo-forte_major-trill.mp3",
+        "size": 35333,
+        "path_in_zip": "clarinet_Gs4_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_Gs4_very-long_cresc-decresc_normal.mp3",
+        "size": 95728,
+        "path_in_zip": "clarinet_Gs4_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "G#5": [
+      {
+        "file": "clarinet_Gs5_025_forte_normal.mp3",
+        "size": 4821,
+        "path_in_zip": "clarinet_Gs5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_Gs5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_025_pianissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Gs5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Gs5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_05_forte_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_Gs5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_05_fortissimo_normal.mp3",
+        "size": 9420,
+        "path_in_zip": "clarinet_Gs5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_05_pianissimo_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_Gs5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_05_piano_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_Gs5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_15_forte_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_Gs5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_15_fortissimo_normal.mp3",
+        "size": 19451,
+        "path_in_zip": "clarinet_Gs5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_15_pianissimo_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_Gs5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_15_piano_normal.mp3",
+        "size": 17987,
+        "path_in_zip": "clarinet_Gs5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_1_forte_normal.mp3",
+        "size": 13389,
+        "path_in_zip": "clarinet_Gs5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_1_fortissimo_normal.mp3",
+        "size": 14644,
+        "path_in_zip": "clarinet_Gs5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_1_pianissimo_normal.mp3",
+        "size": 11509,
+        "path_in_zip": "clarinet_Gs5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_1_piano_normal.mp3",
+        "size": 13180,
+        "path_in_zip": "clarinet_Gs5_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_long_mezzo-forte_major-trill.mp3",
+        "size": 36169,
+        "path_in_zip": "clarinet_Gs5_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_long_mezzo-forte_minor-trill.mp3",
+        "size": 35960,
+        "path_in_zip": "clarinet_Gs5_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "clarinet_Gs5_very-long_cresc-decresc_normal.mp3",
+        "size": 85070,
+        "path_in_zip": "clarinet_Gs5_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "G#6": [
+      {
+        "file": "clarinet_Gs6_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Gs6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_Gs6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_025_pianissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_Gs6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_Gs6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_05_forte_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_Gs6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_05_fortissimo_normal.mp3",
+        "size": 10256,
+        "path_in_zip": "clarinet_Gs6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_05_pianissimo_normal.mp3",
+        "size": 9001,
+        "path_in_zip": "clarinet_Gs6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_05_piano_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_Gs6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_15_forte_normal.mp3",
+        "size": 17569,
+        "path_in_zip": "clarinet_Gs6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_15_fortissimo_normal.mp3",
+        "size": 18197,
+        "path_in_zip": "clarinet_Gs6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_15_pianissimo_normal.mp3",
+        "size": 17987,
+        "path_in_zip": "clarinet_Gs6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_15_piano_normal.mp3",
+        "size": 17360,
+        "path_in_zip": "clarinet_Gs6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_1_forte_normal.mp3",
+        "size": 14016,
+        "path_in_zip": "clarinet_Gs6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_1_fortissimo_normal.mp3",
+        "size": 13390,
+        "path_in_zip": "clarinet_Gs6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_1_pianissimo_normal.mp3",
+        "size": 13180,
+        "path_in_zip": "clarinet_Gs6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_Gs6_1_piano_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_Gs6_1_piano_normal.mp3"
+      }
+    ],
+    "G3": [
+      {
+        "file": "clarinet_G3_025_forte_normal.mp3",
+        "size": 5866,
+        "path_in_zip": "clarinet_G3_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_025_fortissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_G3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_025_pianissimo_normal.mp3",
+        "size": 7119,
+        "path_in_zip": "clarinet_G3_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_025_piano_normal.mp3",
+        "size": 6493,
+        "path_in_zip": "clarinet_G3_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_05_forte_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_G3_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_05_fortissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_G3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_05_pianissimo_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_G3_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_05_piano_normal.mp3",
+        "size": 11091,
+        "path_in_zip": "clarinet_G3_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_15_forte_normal.mp3",
+        "size": 19659,
+        "path_in_zip": "clarinet_G3_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_15_fortissimo_normal.mp3",
+        "size": 20913,
+        "path_in_zip": "clarinet_G3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_15_pianissimo_normal.mp3",
+        "size": 19868,
+        "path_in_zip": "clarinet_G3_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_15_piano_normal.mp3",
+        "size": 20286,
+        "path_in_zip": "clarinet_G3_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_1_forte_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_G3_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_1_fortissimo_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_G3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_1_pianissimo_normal.mp3",
+        "size": 99273,
+        "path_in_zip": "clarinet_G3_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_1_piano_normal.mp3",
+        "size": 15897,
+        "path_in_zip": "clarinet_G3_1_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G3_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 41394,
+        "path_in_zip": "clarinet_G3_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "clarinet_G3_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 71278,
+        "path_in_zip": "clarinet_G3_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "clarinet_G3_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 72114,
+        "path_in_zip": "clarinet_G3_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "clarinet_G3_phrase_mezzo-forte_staccato.mp3",
+        "size": 72532,
+        "path_in_zip": "clarinet_G3_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "clarinet_G3_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 76293,
+        "path_in_zip": "clarinet_G3_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "G4": [
+      {
+        "file": "clarinet_G4_025_forte_normal.mp3",
+        "size": 5657,
+        "path_in_zip": "clarinet_G4_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_025_fortissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_G4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_025_pianissimo_normal.mp3",
+        "size": 6284,
+        "path_in_zip": "clarinet_G4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_025_piano_normal.mp3",
+        "size": 5448,
+        "path_in_zip": "clarinet_G4_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_05_forte_normal.mp3",
+        "size": 10046,
+        "path_in_zip": "clarinet_G4_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_05_fortissimo_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_G4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_05_pianissimo_normal.mp3",
+        "size": 10673,
+        "path_in_zip": "clarinet_G4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_05_piano_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_G4_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_15_forte_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_G4_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_15_fortissimo_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_G4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_15_pianissimo_normal.mp3",
+        "size": 19450,
+        "path_in_zip": "clarinet_G4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_15_piano_normal.mp3",
+        "size": 19032,
+        "path_in_zip": "clarinet_G4_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_1_forte_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_G4_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_1_fortissimo_normal.mp3",
+        "size": 15479,
+        "path_in_zip": "clarinet_G4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_1_pianissimo_normal.mp3",
+        "size": 15688,
+        "path_in_zip": "clarinet_G4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G4_1_piano_normal.mp3",
+        "size": 14852,
+        "path_in_zip": "clarinet_G4_1_piano_normal.mp3"
+      }
+    ],
+    "G5": [
+      {
+        "file": "clarinet_G5_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_G5_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_025_fortissimo_normal.mp3",
+        "size": 5031,
+        "path_in_zip": "clarinet_G5_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_025_pianissimo_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_G5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_025_piano_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_G5_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_05_forte_normal.mp3",
+        "size": 10464,
+        "path_in_zip": "clarinet_G5_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_05_fortissimo_normal.mp3",
+        "size": 10047,
+        "path_in_zip": "clarinet_G5_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_05_pianissimo_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_G5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_05_piano_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_G5_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_15_forte_normal.mp3",
+        "size": 19241,
+        "path_in_zip": "clarinet_G5_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_15_fortissimo_normal.mp3",
+        "size": 19451,
+        "path_in_zip": "clarinet_G5_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_15_pianissimo_normal.mp3",
+        "size": 18405,
+        "path_in_zip": "clarinet_G5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_15_piano_normal.mp3",
+        "size": 17987,
+        "path_in_zip": "clarinet_G5_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_1_forte_normal.mp3",
+        "size": 14434,
+        "path_in_zip": "clarinet_G5_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_1_fortissimo_normal.mp3",
+        "size": 14226,
+        "path_in_zip": "clarinet_G5_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_1_pianissimo_normal.mp3",
+        "size": 13180,
+        "path_in_zip": "clarinet_G5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G5_1_piano_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_G5_1_piano_normal.mp3"
+      }
+    ],
+    "G6": [
+      {
+        "file": "clarinet_G6_025_forte_normal.mp3",
+        "size": 5030,
+        "path_in_zip": "clarinet_G6_025_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_025_fortissimo_normal.mp3",
+        "size": 4822,
+        "path_in_zip": "clarinet_G6_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_025_pianissimo_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_G6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_025_piano_normal.mp3",
+        "size": 5239,
+        "path_in_zip": "clarinet_G6_025_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_05_forte_normal.mp3",
+        "size": 9837,
+        "path_in_zip": "clarinet_G6_05_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_05_fortissimo_normal.mp3",
+        "size": 10256,
+        "path_in_zip": "clarinet_G6_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_05_pianissimo_normal.mp3",
+        "size": 9628,
+        "path_in_zip": "clarinet_G6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_05_piano_normal.mp3",
+        "size": 10255,
+        "path_in_zip": "clarinet_G6_05_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_15_forte_normal.mp3",
+        "size": 18405,
+        "path_in_zip": "clarinet_G6_15_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_15_fortissimo_normal.mp3",
+        "size": 17570,
+        "path_in_zip": "clarinet_G6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_15_pianissimo_normal.mp3",
+        "size": 18196,
+        "path_in_zip": "clarinet_G6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_15_piano_normal.mp3",
+        "size": 17778,
+        "path_in_zip": "clarinet_G6_15_piano_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_1_forte_normal.mp3",
+        "size": 13807,
+        "path_in_zip": "clarinet_G6_1_forte_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_1_fortissimo_normal.mp3",
+        "size": 13599,
+        "path_in_zip": "clarinet_G6_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_1_pianissimo_normal.mp3",
+        "size": 13180,
+        "path_in_zip": "clarinet_G6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "clarinet_G6_1_piano_normal.mp3",
+        "size": 14643,
+        "path_in_zip": "clarinet_G6_1_piano_normal.mp3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "instrument": "guitar",
+  "name": "guitar",
+  "zip": "guitar.zip",
+  "total_samples": 106,
+  "notes": {
+    "A#2": [
+      {
+        "file": "guitar_As2_very-long_forte_normal.mp3",
+        "size": 89546,
+        "path_in_zip": "guitar_As2_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_As2_very-long_piano_normal.mp3",
+        "size": 76067,
+        "path_in_zip": "guitar_As2_very-long_piano_normal.mp3"
+      }
+    ],
+    "A#3": [
+      {
+        "file": "guitar_As3_very-long_forte_normal.mp3",
+        "size": 38450,
+        "path_in_zip": "guitar_As3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_As3_very-long_piano_normal.mp3",
+        "size": 48481,
+        "path_in_zip": "guitar_As3_very-long_piano_normal.mp3"
+      }
+    ],
+    "A#4": [
+      {
+        "file": "guitar_As4_very-long_forte_normal.mp3",
+        "size": 60080,
+        "path_in_zip": "guitar_As4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_As4_very-long_piano_normal.mp3",
+        "size": 50676,
+        "path_in_zip": "guitar_As4_very-long_piano_normal.mp3"
+      }
+    ],
+    "A2": [
+      {
+        "file": "guitar_A2_very-long_forte_normal.mp3",
+        "size": 88606,
+        "path_in_zip": "guitar_A2_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_A2_very-long_piano_normal.mp3",
+        "size": 68230,
+        "path_in_zip": "guitar_A2_very-long_piano_normal.mp3"
+      }
+    ],
+    "A3": [
+      {
+        "file": "guitar_A3_very-long_forte_harmonics.mp3",
+        "size": 88292,
+        "path_in_zip": "guitar_A3_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_A3_very-long_forte_normal.mp3",
+        "size": 77321,
+        "path_in_zip": "guitar_A3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_A3_very-long_pianissimo_harmonics.mp3",
+        "size": 57572,
+        "path_in_zip": "guitar_A3_very-long_pianissimo_harmonics.mp3"
+      },
+      {
+        "file": "guitar_A3_very-long_piano_harmonics.mp3",
+        "size": 46603,
+        "path_in_zip": "guitar_A3_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_A3_very-long_piano_normal.mp3",
+        "size": 65409,
+        "path_in_zip": "guitar_A3_very-long_piano_normal.mp3"
+      }
+    ],
+    "A4": [
+      {
+        "file": "guitar_A4_very-long_forte_harmonics.mp3",
+        "size": 78261,
+        "path_in_zip": "guitar_A4_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_A4_very-long_forte_normal.mp3",
+        "size": 55691,
+        "path_in_zip": "guitar_A4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_A4_very-long_piano_harmonics.mp3",
+        "size": 69486,
+        "path_in_zip": "guitar_A4_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_A4_very-long_piano_normal.mp3",
+        "size": 52870,
+        "path_in_zip": "guitar_A4_very-long_piano_normal.mp3"
+      }
+    ],
+    "B2": [
+      {
+        "file": "guitar_B2_very-long_forte_normal.mp3",
+        "size": 77634,
+        "path_in_zip": "guitar_B2_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_B2_very-long_piano_normal.mp3",
+        "size": 65722,
+        "path_in_zip": "guitar_B2_very-long_piano_normal.mp3"
+      }
+    ],
+    "B3": [
+      {
+        "file": "guitar_B3_very-long_forte_normal.mp3",
+        "size": 52870,
+        "path_in_zip": "guitar_B3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_B3_very-long_piano_harmonics.mp3",
+        "size": 62903,
+        "path_in_zip": "guitar_B3_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_B3_very-long_piano_normal.mp3",
+        "size": 58826,
+        "path_in_zip": "guitar_B3_very-long_piano_normal.mp3"
+      }
+    ],
+    "B4": [
+      {
+        "file": "guitar_B4_very-long_forte_harmonics.mp3",
+        "size": 65095,
+        "path_in_zip": "guitar_B4_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_B4_very-long_forte_normal.mp3",
+        "size": 49108,
+        "path_in_zip": "guitar_B4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_B4_very-long_pianissimo_harmonics.mp3",
+        "size": 74813,
+        "path_in_zip": "guitar_B4_very-long_pianissimo_harmonics.mp3"
+      },
+      {
+        "file": "guitar_B4_very-long_piano_normal.mp3",
+        "size": 58512,
+        "path_in_zip": "guitar_B4_very-long_piano_normal.mp3"
+      }
+    ],
+    "B5": [
+      {
+        "file": "guitar_B5_very-long_forte_harmonics.mp3",
+        "size": 78575,
+        "path_in_zip": "guitar_B5_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_B5_very-long_piano_harmonics.mp3",
+        "size": 52559,
+        "path_in_zip": "guitar_B5_very-long_piano_harmonics.mp3"
+      }
+    ],
+    "C#3": [
+      {
+        "file": "guitar_Cs3_very-long_forte_normal.mp3",
+        "size": 72619,
+        "path_in_zip": "guitar_Cs3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Cs3_very-long_piano_normal.mp3",
+        "size": 63215,
+        "path_in_zip": "guitar_Cs3_very-long_piano_normal.mp3"
+      }
+    ],
+    "C#4": [
+      {
+        "file": "guitar_Cs4_very-long_forte_normal.mp3",
+        "size": 50049,
+        "path_in_zip": "guitar_Cs4_very-long_forte_normal.mp3"
+      }
+    ],
+    "C3": [
+      {
+        "file": "guitar_C3_very-long_forte_normal.mp3",
+        "size": 79515,
+        "path_in_zip": "guitar_C3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_C3_very-long_piano_normal.mp3",
+        "size": 68543,
+        "path_in_zip": "guitar_C3_very-long_piano_normal.mp3"
+      }
+    ],
+    "C4": [
+      {
+        "file": "guitar_C4_very-long_forte_normal.mp3",
+        "size": 49422,
+        "path_in_zip": "guitar_C4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_C4_very-long_piano_harmonics.mp3",
+        "size": 44722,
+        "path_in_zip": "guitar_C4_very-long_piano_harmonics.mp3"
+      }
+    ],
+    "C5": [
+      {
+        "file": "guitar_C5_very-long_piano_harmonics.mp3",
+        "size": 56007,
+        "path_in_zip": "guitar_C5_very-long_piano_harmonics.mp3"
+      }
+    ],
+    "C6": [
+      {
+        "file": "guitar_C6_very-long_piano_normal.mp3",
+        "size": 60080,
+        "path_in_zip": "guitar_C6_very-long_piano_normal.mp3"
+      }
+    ],
+    "D#3": [
+      {
+        "file": "guitar_Ds3_very-long_forte_normal.mp3",
+        "size": 118072,
+        "path_in_zip": "guitar_Ds3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Ds3_very-long_piano_normal.mp3",
+        "size": 61334,
+        "path_in_zip": "guitar_Ds3_very-long_piano_normal.mp3"
+      }
+    ],
+    "D#4": [
+      {
+        "file": "guitar_Ds4_very-long_forte_normal.mp3",
+        "size": 62588,
+        "path_in_zip": "guitar_Ds4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Ds4_very-long_piano_harmonics.mp3",
+        "size": 59768,
+        "path_in_zip": "guitar_Ds4_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_Ds4_very-long_piano_normal.mp3",
+        "size": 62274,
+        "path_in_zip": "guitar_Ds4_very-long_piano_normal.mp3"
+      }
+    ],
+    "D#5": [
+      {
+        "file": "guitar_Ds5_very-long_forte_normal.mp3",
+        "size": 44406,
+        "path_in_zip": "guitar_Ds5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Ds5_very-long_piano_normal.mp3",
+        "size": 46601,
+        "path_in_zip": "guitar_Ds5_very-long_piano_normal.mp3"
+      }
+    ],
+    "D3": [
+      {
+        "file": "guitar_D3_very-long_forte_normal.mp3",
+        "size": 76694,
+        "path_in_zip": "guitar_D3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_D3_very-long_piano_normal.mp3",
+        "size": 50676,
+        "path_in_zip": "guitar_D3_very-long_piano_normal.mp3"
+      }
+    ],
+    "D4": [
+      {
+        "file": "guitar_D4_very-long_forte_harmonics.mp3",
+        "size": 77321,
+        "path_in_zip": "guitar_D4_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_D4_very-long_forte_normal.mp3",
+        "size": 52870,
+        "path_in_zip": "guitar_D4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_D4_very-long_pianissimo_harmonics.mp3",
+        "size": 74186,
+        "path_in_zip": "guitar_D4_very-long_pianissimo_harmonics.mp3"
+      },
+      {
+        "file": "guitar_D4_very-long_piano_normal.mp3",
+        "size": 70424,
+        "path_in_zip": "guitar_D4_very-long_piano_normal.mp3"
+      }
+    ],
+    "D5": [
+      {
+        "file": "guitar_D5_very-long_forte_harmonics.mp3",
+        "size": 74186,
+        "path_in_zip": "guitar_D5_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_D5_very-long_forte_normal.mp3",
+        "size": 45974,
+        "path_in_zip": "guitar_D5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_D5_very-long_piano_harmonics.mp3",
+        "size": 60395,
+        "path_in_zip": "guitar_D5_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_D5_very-long_piano_normal.mp3",
+        "size": 59766,
+        "path_in_zip": "guitar_D5_very-long_piano_normal.mp3"
+      }
+    ],
+    "E2": [
+      {
+        "file": "guitar_E2_very-long_forte_normal.mp3",
+        "size": 58826,
+        "path_in_zip": "guitar_E2_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_E2_very-long_piano_normal.mp3",
+        "size": 60707,
+        "path_in_zip": "guitar_E2_very-long_piano_normal.mp3"
+      }
+    ],
+    "E3": [
+      {
+        "file": "guitar_E3_very-long_forte_harmonics.mp3",
+        "size": 84217,
+        "path_in_zip": "guitar_E3_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_E3_very-long_forte_normal.mp3",
+        "size": 77321,
+        "path_in_zip": "guitar_E3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_E3_very-long_pianissimo_harmonics.mp3",
+        "size": 74186,
+        "path_in_zip": "guitar_E3_very-long_pianissimo_harmonics.mp3"
+      },
+      {
+        "file": "guitar_E3_very-long_piano_normal.mp3",
+        "size": 58512,
+        "path_in_zip": "guitar_E3_very-long_piano_normal.mp3"
+      }
+    ],
+    "E4": [
+      {
+        "file": "guitar_E4_very-long_forte_harmonics.mp3",
+        "size": 78888,
+        "path_in_zip": "guitar_E4_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_E4_very-long_forte_normal.mp3",
+        "size": 64155,
+        "path_in_zip": "guitar_E4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_E4_very-long_piano_harmonics.mp3",
+        "size": 74499,
+        "path_in_zip": "guitar_E4_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_E4_very-long_piano_normal.mp3",
+        "size": 61647,
+        "path_in_zip": "guitar_E4_very-long_piano_normal.mp3"
+      }
+    ],
+    "E5": [
+      {
+        "file": "guitar_E5_very-long_forte_harmonics.mp3",
+        "size": 56318,
+        "path_in_zip": "guitar_E5_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_E5_very-long_forte_normal.mp3",
+        "size": 48168,
+        "path_in_zip": "guitar_E5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_E5_very-long_pianissimo_harmonics.mp3",
+        "size": 128730,
+        "path_in_zip": "guitar_E5_very-long_pianissimo_harmonics.mp3"
+      },
+      {
+        "file": "guitar_E5_very-long_piano_harmonics.mp3",
+        "size": 61022,
+        "path_in_zip": "guitar_E5_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_E5_very-long_piano_normal.mp3",
+        "size": 63215,
+        "path_in_zip": "guitar_E5_very-long_piano_normal.mp3"
+      }
+    ],
+    "E6": [
+      {
+        "file": "guitar_E6_very-long_forte_harmonics.mp3",
+        "size": 75440,
+        "path_in_zip": "guitar_E6_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_E6_very-long_piano_harmonics.mp3",
+        "size": 58514,
+        "path_in_zip": "guitar_E6_very-long_piano_harmonics.mp3"
+      }
+    ],
+    "F#2": [
+      {
+        "file": "guitar_Fs2_very-long_forte_normal.mp3",
+        "size": 57886,
+        "path_in_zip": "guitar_Fs2_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Fs2_very-long_piano_normal.mp3",
+        "size": 79515,
+        "path_in_zip": "guitar_Fs2_very-long_piano_normal.mp3"
+      }
+    ],
+    "F#3": [
+      {
+        "file": "guitar_Fs3_very-long_forte_normal.mp3",
+        "size": 71678,
+        "path_in_zip": "guitar_Fs3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Fs3_very-long_piano_normal.mp3",
+        "size": 58512,
+        "path_in_zip": "guitar_Fs3_very-long_piano_normal.mp3"
+      }
+    ],
+    "F#4": [
+      {
+        "file": "guitar_Fs4_very-long_forte_normal.mp3",
+        "size": 61334,
+        "path_in_zip": "guitar_Fs4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Fs4_very-long_piano_harmonics.mp3",
+        "size": 73561,
+        "path_in_zip": "guitar_Fs4_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_Fs4_very-long_piano_normal.mp3",
+        "size": 52557,
+        "path_in_zip": "guitar_Fs4_very-long_piano_normal.mp3"
+      }
+    ],
+    "F#5": [
+      {
+        "file": "guitar_Fs5_very-long_piano_harmonics.mp3",
+        "size": 61022,
+        "path_in_zip": "guitar_Fs5_very-long_piano_harmonics.mp3"
+      }
+    ],
+    "F2": [
+      {
+        "file": "guitar_F2_very-long_forte_normal.mp3",
+        "size": 78575,
+        "path_in_zip": "guitar_F2_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_F2_very-long_piano_normal.mp3",
+        "size": 63215,
+        "path_in_zip": "guitar_F2_very-long_piano_normal.mp3"
+      }
+    ],
+    "F3": [
+      {
+        "file": "guitar_F3_very-long_forte_normal.mp3",
+        "size": 101771,
+        "path_in_zip": "guitar_F3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_F3_very-long_piano_normal.mp3",
+        "size": 61020,
+        "path_in_zip": "guitar_F3_very-long_piano_normal.mp3"
+      }
+    ],
+    "F4": [
+      {
+        "file": "guitar_F4_very-long_forte_normal.mp3",
+        "size": 49422,
+        "path_in_zip": "guitar_F4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_F4_very-long_piano_harmonics.mp3",
+        "size": 57888,
+        "path_in_zip": "guitar_F4_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_F4_very-long_piano_normal.mp3",
+        "size": 66976,
+        "path_in_zip": "guitar_F4_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#2": [
+      {
+        "file": "guitar_Gs2_very-long_forte_normal.mp3",
+        "size": 79515,
+        "path_in_zip": "guitar_Gs2_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Gs2_very-long_piano_normal.mp3",
+        "size": 70738,
+        "path_in_zip": "guitar_Gs2_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#3": [
+      {
+        "file": "guitar_Gs3_very-long_forte_normal.mp3",
+        "size": 57259,
+        "path_in_zip": "guitar_Gs3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Gs3_very-long_piano_normal.mp3",
+        "size": 53810,
+        "path_in_zip": "guitar_Gs3_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#4": [
+      {
+        "file": "guitar_Gs4_very-long_forte_normal.mp3",
+        "size": 47228,
+        "path_in_zip": "guitar_Gs4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_Gs4_very-long_piano_normal.mp3",
+        "size": 57259,
+        "path_in_zip": "guitar_Gs4_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#5": [
+      {
+        "file": "guitar_Gs5_very-long_forte_normal.mp3",
+        "size": 42526,
+        "path_in_zip": "guitar_Gs5_very-long_forte_normal.mp3"
+      }
+    ],
+    "G2": [
+      {
+        "file": "guitar_G2_very-long_forte_normal.mp3",
+        "size": 60080,
+        "path_in_zip": "guitar_G2_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_G2_very-long_piano_normal.mp3",
+        "size": 61334,
+        "path_in_zip": "guitar_G2_very-long_piano_normal.mp3"
+      }
+    ],
+    "G3": [
+      {
+        "file": "guitar_G3_very-long_forte_normal.mp3",
+        "size": 44093,
+        "path_in_zip": "guitar_G3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_G3_very-long_piano_harmonics.mp3",
+        "size": 54439,
+        "path_in_zip": "guitar_G3_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_G3_very-long_piano_normal.mp3",
+        "size": 46287,
+        "path_in_zip": "guitar_G3_very-long_piano_normal.mp3"
+      }
+    ],
+    "G4": [
+      {
+        "file": "guitar_G4_very-long_forte_harmonics.mp3",
+        "size": 74813,
+        "path_in_zip": "guitar_G4_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_G4_very-long_forte_normal.mp3",
+        "size": 58512,
+        "path_in_zip": "guitar_G4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_G4_very-long_pianissimo_harmonics.mp3",
+        "size": 74813,
+        "path_in_zip": "guitar_G4_very-long_pianissimo_harmonics.mp3"
+      },
+      {
+        "file": "guitar_G4_very-long_piano_harmonics.mp3",
+        "size": 62276,
+        "path_in_zip": "guitar_G4_very-long_piano_harmonics.mp3"
+      },
+      {
+        "file": "guitar_G4_very-long_piano_normal.mp3",
+        "size": 59453,
+        "path_in_zip": "guitar_G4_very-long_piano_normal.mp3"
+      }
+    ],
+    "G5": [
+      {
+        "file": "guitar_G5_very-long_forte_harmonics.mp3",
+        "size": 71365,
+        "path_in_zip": "guitar_G5_very-long_forte_harmonics.mp3"
+      },
+      {
+        "file": "guitar_G5_very-long_forte_normal.mp3",
+        "size": 55378,
+        "path_in_zip": "guitar_G5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "guitar_G5_very-long_piano_harmonics.mp3",
+        "size": 35631,
+        "path_in_zip": "guitar_G5_very-long_piano_harmonics.mp3"
+      }
+    ]
+  }
+}

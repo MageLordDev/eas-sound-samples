@@ -1,0 +1,750 @@
+{
+  "instrument": "percussion",
+  "name": "percussion",
+  "zip": "percussion.zip",
+  "total_samples": 148,
+  "notes": {
+    "unknown": [
+      {
+        "file": "agogo-bells__025_mezzo-forte_struck-singly.mp3",
+        "size": 8795,
+        "path_in_zip": "agogo bells/agogo-bells__025_mezzo-forte_struck-singly.mp3"
+      },
+      {
+        "file": "agogo-bells__phrase_mezzo-forte_rhythm.mp3",
+        "size": 57069,
+        "path_in_zip": "agogo bells/agogo-bells__phrase_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "banana-shaker__long_forte_shaken.mp3",
+        "size": 24677,
+        "path_in_zip": "banana shaker/banana-shaker__long_forte_shaken.mp3"
+      },
+      {
+        "file": "banana-shaker__phrase_mezzo-forte_rhythm.mp3",
+        "size": 41606,
+        "path_in_zip": "banana shaker/banana-shaker__phrase_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "bass-drum__025_forte_bass-drum-mallet.mp3",
+        "size": 8168,
+        "path_in_zip": "bass drum/bass-drum__025_forte_bass-drum-mallet.mp3"
+      },
+      {
+        "file": "bass-drum__025_mezzo-forte_bass-drum-mallet.mp3",
+        "size": 7332,
+        "path_in_zip": "bass drum/bass-drum__025_mezzo-forte_bass-drum-mallet.mp3"
+      },
+      {
+        "file": "bass-drum__025_mezzo-forte_rute.mp3",
+        "size": 4824,
+        "path_in_zip": "bass drum/bass-drum__025_mezzo-forte_rute.mp3"
+      },
+      {
+        "file": "bass-drum__05_mezzo-forte_rute.mp3",
+        "size": 6287,
+        "path_in_zip": "bass drum/bass-drum__05_mezzo-forte_rute.mp3"
+      },
+      {
+        "file": "bass-drum__15_mezzo-piano_rhythm.mp3",
+        "size": 17154,
+        "path_in_zip": "bass drum/bass-drum__15_mezzo-piano_rhythm.mp3"
+      },
+      {
+        "file": "bass-drum__15_pianissimo_rhythm.mp3",
+        "size": 15900,
+        "path_in_zip": "bass drum/bass-drum__15_pianissimo_rhythm.mp3"
+      },
+      {
+        "file": "bass-drum__1_fortissimo_struck-singly.mp3",
+        "size": 13392,
+        "path_in_zip": "bass drum/bass-drum__1_fortissimo_struck-singly.mp3"
+      },
+      {
+        "file": "bass-drum__1_mezzo-forte_bass-drum-mallet.mp3",
+        "size": 14020,
+        "path_in_zip": "bass drum/bass-drum__1_mezzo-forte_bass-drum-mallet.mp3"
+      },
+      {
+        "file": "bass-drum__1_mezzo-forte_flam.mp3",
+        "size": 10467,
+        "path_in_zip": "bass drum/bass-drum__1_mezzo-forte_flam.mp3"
+      },
+      {
+        "file": "bass-drum__1_mezzo-piano_flam.mp3",
+        "size": 8795,
+        "path_in_zip": "bass drum/bass-drum__1_mezzo-piano_flam.mp3"
+      },
+      {
+        "file": "bass-drum__1_mezzo-piano_struck-singly.mp3",
+        "size": 12765,
+        "path_in_zip": "bass drum/bass-drum__1_mezzo-piano_struck-singly.mp3"
+      },
+      {
+        "file": "bass-drum__1_pianissimo_struck-singly.mp3",
+        "size": 7959,
+        "path_in_zip": "bass drum/bass-drum__1_pianissimo_struck-singly.mp3"
+      },
+      {
+        "file": "bass-drum__long_crescendo_bass-drum-mallet.mp3",
+        "size": 39933,
+        "path_in_zip": "bass drum/bass-drum__long_crescendo_bass-drum-mallet.mp3"
+      },
+      {
+        "file": "bass-drum__phrase_forte_rute.mp3",
+        "size": 13810,
+        "path_in_zip": "bass drum/bass-drum__phrase_forte_rute.mp3"
+      },
+      {
+        "file": "bass-drum__phrase_mezzo-forte_rute.mp3",
+        "size": 4824,
+        "path_in_zip": "bass drum/bass-drum__phrase_mezzo-forte_rute.mp3"
+      },
+      {
+        "file": "bass-drum__phrase_mezzo-forte_sticks.mp3",
+        "size": 64801,
+        "path_in_zip": "bass drum/bass-drum__phrase_mezzo-forte_sticks.mp3"
+      },
+      {
+        "file": "bass-drum__phrase_mezzo-piano_rhythm.mp3",
+        "size": 123317,
+        "path_in_zip": "bass drum/bass-drum__phrase_mezzo-piano_rhythm.mp3"
+      },
+      {
+        "file": "bass-drum__phrase_mezzo-piano_rute.mp3",
+        "size": 75877,
+        "path_in_zip": "bass drum/bass-drum__phrase_mezzo-piano_rute.mp3"
+      },
+      {
+        "file": "bell-tree__025_forte_struck-singly.mp3",
+        "size": 5034,
+        "path_in_zip": "bell tree/bell-tree__025_forte_struck-singly.mp3"
+      },
+      {
+        "file": "bell-tree__long_forte_glissando.mp3",
+        "size": 27186,
+        "path_in_zip": "bell tree/bell-tree__long_forte_glissando.mp3"
+      },
+      {
+        "file": "bell-tree__long_mezzo-forte_glissando.mp3",
+        "size": 15054,
+        "path_in_zip": "bell tree/bell-tree__long_mezzo-forte_glissando.mp3"
+      },
+      {
+        "file": "cabasa__025_mezzo-forte_effect.mp3",
+        "size": 4824,
+        "path_in_zip": "cabasa/cabasa__025_mezzo-forte_effect.mp3"
+      },
+      {
+        "file": "cabasa__phrase_mezzo-forte_effect.mp3",
+        "size": 60622,
+        "path_in_zip": "cabasa/cabasa__phrase_mezzo-forte_effect.mp3"
+      },
+      {
+        "file": "castanets__025_mezzo-forte_struck-singly.mp3",
+        "size": 4406,
+        "path_in_zip": "castanets/castanets__025_mezzo-forte_struck-singly.mp3"
+      },
+      {
+        "file": "castanets__long_mezzo-forte_roll.mp3",
+        "size": 23423,
+        "path_in_zip": "castanets/castanets__long_mezzo-forte_roll.mp3"
+      },
+      {
+        "file": "castanets__phrase_forte_rhythm.mp3",
+        "size": 30112,
+        "path_in_zip": "castanets/castanets__phrase_forte_rhythm.mp3"
+      },
+      {
+        "file": "castanets__phrase_mezzo-forte_roll.mp3",
+        "size": 39933,
+        "path_in_zip": "castanets/castanets__phrase_mezzo-forte_roll.mp3"
+      },
+      {
+        "file": "Chinese-cymbal__05_forte_damped.mp3",
+        "size": 7122,
+        "path_in_zip": "Chinese cymbal/Chinese-cymbal__05_forte_damped.mp3"
+      },
+      {
+        "file": "Chinese-cymbal__1_crescendo_roll.mp3",
+        "size": 12346,
+        "path_in_zip": "Chinese cymbal/Chinese-cymbal__1_crescendo_roll.mp3"
+      },
+      {
+        "file": "Chinese-hand-cymbals__15_forte_struck-together.mp3",
+        "size": 19872,
+        "path_in_zip": "Chinese hand cymbals/Chinese-hand-cymbals__15_forte_struck-together.mp3"
+      },
+      {
+        "file": "Chinese-hand-cymbals__1_mezzo-forte_struck-together.mp3",
+        "size": 12975,
+        "path_in_zip": "Chinese hand cymbals/Chinese-hand-cymbals__1_mezzo-forte_struck-together.mp3"
+      },
+      {
+        "file": "Chinese-hand-cymbals__long_mezzo-forte_rhythm.mp3",
+        "size": 26559,
+        "path_in_zip": "Chinese hand cymbals/Chinese-hand-cymbals__long_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "Chinese-hand-cymbals__very-long_mezzo-forte_rhythm.mp3",
+        "size": 51428,
+        "path_in_zip": "Chinese hand cymbals/Chinese-hand-cymbals__very-long_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "clash-cymbals__025_mezzo-forte_undamped.mp3",
+        "size": 5661,
+        "path_in_zip": "clash cymbals/clash-cymbals__025_mezzo-forte_undamped.mp3"
+      },
+      {
+        "file": "clash-cymbals__05_forte_damped.mp3",
+        "size": 9423,
+        "path_in_zip": "clash cymbals/clash-cymbals__05_forte_damped.mp3"
+      },
+      {
+        "file": "clash-cymbals__15_fortissimo_struck-together.mp3",
+        "size": 17780,
+        "path_in_zip": "clash cymbals/clash-cymbals__15_fortissimo_struck-together.mp3"
+      },
+      {
+        "file": "clash-cymbals__1_forte_damped.mp3",
+        "size": 16737,
+        "path_in_zip": "clash cymbals/clash-cymbals__1_forte_damped.mp3"
+      },
+      {
+        "file": "clash-cymbals__1_piano_struck-together.mp3",
+        "size": 16944,
+        "path_in_zip": "clash cymbals/clash-cymbals__1_piano_struck-together.mp3"
+      },
+      {
+        "file": "clash-cymbals__long_forte_undamped.mp3",
+        "size": 30948,
+        "path_in_zip": "clash cymbals/clash-cymbals__long_forte_undamped.mp3"
+      },
+      {
+        "file": "clash-cymbals__long_fortissimo_struck-together.mp3",
+        "size": 28856,
+        "path_in_zip": "clash cymbals/clash-cymbals__long_fortissimo_struck-together.mp3"
+      },
+      {
+        "file": "cowbell__025_mezzo-forte_damped.mp3",
+        "size": 4406,
+        "path_in_zip": "cowbell/cowbell__025_mezzo-forte_damped.mp3"
+      },
+      {
+        "file": "cowbell__1_forte_undamped.mp3",
+        "size": 14437,
+        "path_in_zip": "cowbell/cowbell__1_forte_undamped.mp3"
+      },
+      {
+        "file": "cowbell__1_mezzo-forte_undamped.mp3",
+        "size": 10467,
+        "path_in_zip": "cowbell/cowbell__1_mezzo-forte_undamped.mp3"
+      },
+      {
+        "file": "cowbell__long_mezzo-forte_rhythm.mp3",
+        "size": 31992,
+        "path_in_zip": "cowbell/cowbell__long_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "djembe__05_forte_undamped.mp3",
+        "size": 9632,
+        "path_in_zip": "djembe/djembe__05_forte_undamped.mp3"
+      },
+      {
+        "file": "djembe__phrase_fortissimo_rhythm.mp3",
+        "size": 138143,
+        "path_in_zip": "djembe/djembe__phrase_fortissimo_rhythm.mp3"
+      },
+      {
+        "file": "djembe__phrase_mezzo-forte_rhythm.mp3",
+        "size": 26977,
+        "path_in_zip": "djembe/djembe__phrase_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "djundjun__05_mezzo-forte_medium-sticks.mp3",
+        "size": 10039,
+        "path_in_zip": "djundjun/djundjun__05_mezzo-forte_medium-sticks.mp3"
+      },
+      {
+        "file": "djundjun__05_mezzo-forte_struck-singly.mp3",
+        "size": 9423,
+        "path_in_zip": "djundjun/djundjun__05_mezzo-forte_struck-singly.mp3"
+      },
+      {
+        "file": "djundjun__1_mezzo-forte_rhythm.mp3",
+        "size": 10259,
+        "path_in_zip": "djundjun/djundjun__1_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "djundjun__phrase_mezzo-forte_rhythm.mp3",
+        "size": 83402,
+        "path_in_zip": "djundjun/djundjun__phrase_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "flexatone__05_forte_shaken.mp3",
+        "size": 7959,
+        "path_in_zip": "flexatone/flexatone__05_forte_shaken.mp3"
+      },
+      {
+        "file": "flexatone__very-long_forte_effect.mp3",
+        "size": 43276,
+        "path_in_zip": "flexatone/flexatone__very-long_forte_effect.mp3"
+      },
+      {
+        "file": "guiro__025_mezzo-forte_struck-singly.mp3",
+        "size": 5242,
+        "path_in_zip": "guiro/guiro__025_mezzo-forte_struck-singly.mp3"
+      },
+      {
+        "file": "guiro__05_mezzo-forte_scraped.mp3",
+        "size": 8586,
+        "path_in_zip": "guiro/guiro__05_mezzo-forte_scraped.mp3"
+      },
+      {
+        "file": "guiro__1_mezzo-forte_scraped.mp3",
+        "size": 5033,
+        "path_in_zip": "guiro/guiro__1_mezzo-forte_scraped.mp3"
+      },
+      {
+        "file": "guiro__phrase_mezzo-forte_scraped.mp3",
+        "size": 51845,
+        "path_in_zip": "guiro/guiro__phrase_mezzo-forte_scraped.mp3"
+      },
+      {
+        "file": "lemon-shaker__long_forte_shaken.mp3",
+        "size": 30947,
+        "path_in_zip": "lemon shaker/lemon-shaker__long_forte_shaken.mp3"
+      },
+      {
+        "file": "lemon-shaker__long_mezzo-forte_shaken.mp3",
+        "size": 23633,
+        "path_in_zip": "lemon shaker/lemon-shaker__long_mezzo-forte_shaken.mp3"
+      },
+      {
+        "file": "lemon-shaker__phrase_mezzo-forte_rhythm.mp3",
+        "size": 59160,
+        "path_in_zip": "lemon shaker/lemon-shaker__phrase_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "motor-horn__05_forte_squeezed.mp3",
+        "size": 6706,
+        "path_in_zip": "motor horn/motor-horn__05_forte_squeezed.mp3"
+      },
+      {
+        "file": "ratchet__025_forte_clean.mp3",
+        "size": 8586,
+        "path_in_zip": "ratchet/ratchet__025_forte_clean.mp3"
+      },
+      {
+        "file": "ratchet__long_forte_roll.mp3",
+        "size": 21752,
+        "path_in_zip": "ratchet/ratchet__long_forte_roll.mp3"
+      },
+      {
+        "file": "sheeps-toenails__025_mezzo-forte_shaken.mp3",
+        "size": 4406,
+        "path_in_zip": "sheeps toenails/sheeps-toenails__025_mezzo-forte_shaken.mp3"
+      },
+      {
+        "file": "sheeps-toenails__very-long_mezzo-forte_shaken.mp3",
+        "size": 35962,
+        "path_in_zip": "sheeps toenails/sheeps-toenails__very-long_mezzo-forte_shaken.mp3"
+      },
+      {
+        "file": "sizzle-cymbal__long_mezzo-piano_sticks.mp3",
+        "size": 48918,
+        "path_in_zip": "sizzle cymbal/sizzle-cymbal__long_mezzo-piano_sticks.mp3"
+      },
+      {
+        "file": "sleigh-bells__05_mezzo-forte_shaken.mp3",
+        "size": 14228,
+        "path_in_zip": "sleigh bells/sleigh-bells__05_mezzo-forte_shaken.mp3"
+      },
+      {
+        "file": "sleigh-bells__long_forte_shaken.mp3",
+        "size": 43067,
+        "path_in_zip": "sleigh bells/sleigh-bells__long_forte_shaken.mp3"
+      },
+      {
+        "file": "sleigh-bells__long_mezzo-forte_shaken.mp3",
+        "size": 19662,
+        "path_in_zip": "sleigh bells/sleigh-bells__long_mezzo-forte_shaken.mp3"
+      },
+      {
+        "file": "sleigh-bells__very-long_mezzo-forte_shaken.mp3",
+        "size": 43903,
+        "path_in_zip": "sleigh bells/sleigh-bells__very-long_mezzo-forte_shaken.mp3"
+      },
+      {
+        "file": "snare-drum__025_forte_with-snares.mp3",
+        "size": 6287,
+        "path_in_zip": "snare drum/snare-drum__025_forte_with-snares.mp3"
+      },
+      {
+        "file": "snare-drum__025_fortissimo_with-snares.mp3",
+        "size": 5660,
+        "path_in_zip": "snare drum/snare-drum__025_fortissimo_with-snares.mp3"
+      },
+      {
+        "file": "snare-drum__025_mezzo-forte_with-snares.mp3",
+        "size": 5451,
+        "path_in_zip": "snare drum/snare-drum__025_mezzo-forte_with-snares.mp3"
+      },
+      {
+        "file": "snare-drum__long_forte_roll.mp3",
+        "size": 18617,
+        "path_in_zip": "snare drum/snare-drum__long_forte_roll.mp3"
+      },
+      {
+        "file": "snare-drum__long_mezzo-forte_rhythm.mp3",
+        "size": 29693,
+        "path_in_zip": "snare drum/snare-drum__long_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "snare-drum__long_mezzo-forte_roll.mp3",
+        "size": 26349,
+        "path_in_zip": "snare drum/snare-drum__long_mezzo-forte_roll.mp3"
+      },
+      {
+        "file": "snare-drum__phrase_cresc-decresc_rhythm.mp3",
+        "size": 65010,
+        "path_in_zip": "snare drum/snare-drum__phrase_cresc-decresc_rhythm.mp3"
+      },
+      {
+        "file": "snare-drum__phrase_crescendo_flam.mp3",
+        "size": 11303,
+        "path_in_zip": "snare drum/snare-drum__phrase_crescendo_flam.mp3"
+      },
+      {
+        "file": "snare-drum__phrase_decrescendo_roll.mp3",
+        "size": 63130,
+        "path_in_zip": "snare drum/snare-drum__phrase_decrescendo_roll.mp3"
+      },
+      {
+        "file": "snare-drum__phrase_mezzo-forte_rhythm.mp3",
+        "size": 19035,
+        "path_in_zip": "snare drum/snare-drum__phrase_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "snare-drum__phrase_mezzo-forte_without-snares.mp3",
+        "size": 17990,
+        "path_in_zip": "snare drum/snare-drum__phrase_mezzo-forte_without-snares.mp3"
+      },
+      {
+        "file": "snare-drum__very-long_cresc-decresc_roll.mp3",
+        "size": 66473,
+        "path_in_zip": "snare drum/snare-drum__very-long_cresc-decresc_roll.mp3"
+      },
+      {
+        "file": "spring-coil__05_mezzo-forte_struck-singly.mp3",
+        "size": 8576,
+        "path_in_zip": "spring coil/spring-coil__05_mezzo-forte_struck-singly.mp3"
+      },
+      {
+        "file": "spring-coil__1_mezzo-forte_glissando.mp3",
+        "size": 17144,
+        "path_in_zip": "spring coil/spring-coil__1_mezzo-forte_glissando.mp3"
+      },
+      {
+        "file": "spring-coil__1_mezzo-forte_struck-singly.mp3",
+        "size": 10457,
+        "path_in_zip": "spring coil/spring-coil__1_mezzo-forte_struck-singly.mp3"
+      },
+      {
+        "file": "spring-coil__long_forte_glissando.mp3",
+        "size": 35962,
+        "path_in_zip": "spring coil/spring-coil__long_forte_glissando.mp3"
+      },
+      {
+        "file": "spring-coil__long_forte_struck-singly.mp3",
+        "size": 28021,
+        "path_in_zip": "spring coil/spring-coil__long_forte_struck-singly.mp3"
+      },
+      {
+        "file": "squeaker__05_forte_squeezed.mp3",
+        "size": 9841,
+        "path_in_zip": "squeaker/squeaker__05_forte_squeezed.mp3"
+      },
+      {
+        "file": "strawberry-shaker__long_forte_shaken.mp3",
+        "size": 37634,
+        "path_in_zip": "strawberry shaker/strawberry-shaker__long_forte_shaken.mp3"
+      },
+      {
+        "file": "strawberry-shaker__phrase_mezzo-forte_rhythm.mp3",
+        "size": 54562,
+        "path_in_zip": "strawberry shaker/strawberry-shaker__phrase_mezzo-forte_rhythm.mp3"
+      },
+      {
+        "file": "surdo__05_forte_damped.mp3",
+        "size": 7124,
+        "path_in_zip": "surdo/surdo__05_forte_damped.mp3"
+      },
+      {
+        "file": "surdo__05_forte_undamped.mp3",
+        "size": 16737,
+        "path_in_zip": "surdo/surdo__05_forte_undamped.mp3"
+      },
+      {
+        "file": "surdo__15_forte_damped.mp3",
+        "size": 10259,
+        "path_in_zip": "surdo/surdo__15_forte_damped.mp3"
+      },
+      {
+        "file": "surdo__phrase_forte_rhythm.mp3",
+        "size": 58533,
+        "path_in_zip": "surdo/surdo__phrase_forte_rhythm.mp3"
+      },
+      {
+        "file": "suspended-cymbal__05_mezzo-forte_damped.mp3",
+        "size": 6495,
+        "path_in_zip": "suspended cymbal/suspended-cymbal__05_mezzo-forte_damped.mp3"
+      },
+      {
+        "file": "suspended-cymbal__1_forte_scraped.mp3",
+        "size": 17353,
+        "path_in_zip": "suspended cymbal/suspended-cymbal__1_forte_scraped.mp3"
+      },
+      {
+        "file": "suspended-cymbal__long_forte_vibe-mallet-undamped.mp3",
+        "size": 36588,
+        "path_in_zip": "suspended cymbal/suspended-cymbal__long_forte_vibe-mallet-undamped.mp3"
+      },
+      {
+        "file": "suspended-cymbal__very-long_cresc-decresc_roll.mp3",
+        "size": 107632,
+        "path_in_zip": "suspended cymbal/suspended-cymbal__very-long_cresc-decresc_roll.mp3"
+      },
+      {
+        "file": "swanee-whistle__05_forte_effect.mp3",
+        "size": 7751,
+        "path_in_zip": "swanee whistle/swanee-whistle__05_forte_effect.mp3"
+      },
+      {
+        "file": "swanee-whistle__1_forte_effect.mp3",
+        "size": 11513,
+        "path_in_zip": "swanee whistle/swanee-whistle__1_forte_effect.mp3"
+      },
+      {
+        "file": "swanee-whistle__very-long_forte_effect.mp3",
+        "size": 41188,
+        "path_in_zip": "swanee whistle/swanee-whistle__very-long_forte_effect.mp3"
+      },
+      {
+        "file": "tam-tam__long_forte_scraped.mp3",
+        "size": 30310,
+        "path_in_zip": "tam-tam/tam-tam__long_forte_scraped.mp3"
+      },
+      {
+        "file": "tam-tam__long_fortissimo_damped.mp3",
+        "size": 39306,
+        "path_in_zip": "tam-tam/tam-tam__long_fortissimo_damped.mp3"
+      },
+      {
+        "file": "tam-tam__long_mezzo-piano_undamped.mp3",
+        "size": 72524,
+        "path_in_zip": "tam-tam/tam-tam__long_mezzo-piano_undamped.mp3"
+      },
+      {
+        "file": "tam-tam__phrase_mezzo-piano_rimshot.mp3",
+        "size": 42848,
+        "path_in_zip": "tam-tam/tam-tam__phrase_mezzo-piano_rimshot.mp3"
+      },
+      {
+        "file": "tambourine__025_forte_hand.mp3",
+        "size": 5869,
+        "path_in_zip": "tambourine/tambourine__025_forte_hand.mp3"
+      },
+      {
+        "file": "tambourine__025_fortissimo_hand.mp3",
+        "size": 6287,
+        "path_in_zip": "tambourine/tambourine__025_fortissimo_hand.mp3"
+      },
+      {
+        "file": "tambourine__05_forte_hand.mp3",
+        "size": 7959,
+        "path_in_zip": "tambourine/tambourine__05_forte_hand.mp3"
+      },
+      {
+        "file": "tambourine__1_mezzo-piano_shaken.mp3",
+        "size": 14855,
+        "path_in_zip": "tambourine/tambourine__1_mezzo-piano_shaken.mp3"
+      },
+      {
+        "file": "tambourine__long_cresc-decresc_shaken.mp3",
+        "size": 54561,
+        "path_in_zip": "tambourine/tambourine__long_cresc-decresc_shaken.mp3"
+      },
+      {
+        "file": "tambourine__phrase_crescendo_hand.mp3",
+        "size": 49128,
+        "path_in_zip": "tambourine/tambourine__phrase_crescendo_hand.mp3"
+      },
+      {
+        "file": "tambourine__phrase_decrescendo_hand.mp3",
+        "size": 75668,
+        "path_in_zip": "tambourine/tambourine__phrase_decrescendo_hand.mp3"
+      },
+      {
+        "file": "tambourine__phrase_forte_hand.mp3",
+        "size": 38888,
+        "path_in_zip": "tambourine/tambourine__phrase_forte_hand.mp3"
+      },
+      {
+        "file": "tambourine__phrase_mezzo-forte_body.mp3",
+        "size": 41396,
+        "path_in_zip": "tambourine/tambourine__phrase_mezzo-forte_body.mp3"
+      },
+      {
+        "file": "tambourine__phrase_mezzo-forte_hand.mp3",
+        "size": 76504,
+        "path_in_zip": "tambourine/tambourine__phrase_mezzo-forte_hand.mp3"
+      },
+      {
+        "file": "tambourine__phrase_mezzo-piano_shaken.mp3",
+        "size": 23423,
+        "path_in_zip": "tambourine/tambourine__phrase_mezzo-piano_shaken.mp3"
+      },
+      {
+        "file": "tenor-drum__phrase_forte_damped.mp3",
+        "size": 24886,
+        "path_in_zip": "tenor drum/tenor-drum__phrase_forte_damped.mp3"
+      },
+      {
+        "file": "tenor-drum__phrase_forte_undamped.mp3",
+        "size": 23005,
+        "path_in_zip": "tenor drum/tenor-drum__phrase_forte_undamped.mp3"
+      },
+      {
+        "file": "Thai-gong__long_forte_damped.mp3",
+        "size": 26140,
+        "path_in_zip": "Thai gong/Thai-gong__long_forte_damped.mp3"
+      },
+      {
+        "file": "Thai-gong__long_forte_undamped.mp3",
+        "size": 26350,
+        "path_in_zip": "Thai gong/Thai-gong__long_forte_undamped.mp3"
+      },
+      {
+        "file": "Thai-gong__long_fortissimo_undamped.mp3",
+        "size": 16737,
+        "path_in_zip": "Thai gong/Thai-gong__long_fortissimo_undamped.mp3"
+      },
+      {
+        "file": "tom-toms__05_mezzo-forte_struck-singly.mp3",
+        "size": 5034,
+        "path_in_zip": "tom-toms/tom-toms__05_mezzo-forte_struck-singly.mp3"
+      },
+      {
+        "file": "tom-toms__phrase_forte_medium-sticks.mp3",
+        "size": 80266,
+        "path_in_zip": "tom-toms/tom-toms__phrase_forte_medium-sticks.mp3"
+      },
+      {
+        "file": "train-whistle__025_forte_clean.mp3",
+        "size": 5034,
+        "path_in_zip": "train whistle/train-whistle__025_forte_clean.mp3"
+      },
+      {
+        "file": "train-whistle__1_forte_effect.mp3",
+        "size": 10886,
+        "path_in_zip": "train whistle/train-whistle__1_forte_effect.mp3"
+      },
+      {
+        "file": "train-whistle__long_forte_clean.mp3",
+        "size": 21335,
+        "path_in_zip": "train whistle/train-whistle__long_forte_clean.mp3"
+      },
+      {
+        "file": "triangle__long_decrescendo_roll.mp3",
+        "size": 7541,
+        "path_in_zip": "triangle/triangle__long_decrescendo_roll.mp3"
+      },
+      {
+        "file": "triangle__long_piano_struck-singly.mp3",
+        "size": 38052,
+        "path_in_zip": "triangle/triangle__long_piano_struck-singly.mp3"
+      },
+      {
+        "file": "triangle__phrase_mezzo-piano_damped.mp3",
+        "size": 45157,
+        "path_in_zip": "triangle/triangle__phrase_mezzo-piano_damped.mp3"
+      },
+      {
+        "file": "triangle__phrase_mezzo-piano_rhythm.mp3",
+        "size": 29066,
+        "path_in_zip": "triangle/triangle__phrase_mezzo-piano_rhythm.mp3"
+      },
+      {
+        "file": "triangle__very-long_mezzo-forte_roll.mp3",
+        "size": 59369,
+        "path_in_zip": "triangle/triangle__very-long_mezzo-forte_roll.mp3"
+      },
+      {
+        "file": "vibraslap__05_forte_damped.mp3",
+        "size": 8796,
+        "path_in_zip": "vibraslap/vibraslap__05_forte_damped.mp3"
+      },
+      {
+        "file": "vibraslap__1_forte_damped.mp3",
+        "size": 17155,
+        "path_in_zip": "vibraslap/vibraslap__1_forte_damped.mp3"
+      },
+      {
+        "file": "vibraslap__very-long_forte_undamped.mp3",
+        "size": 51428,
+        "path_in_zip": "vibraslap/vibraslap__very-long_forte_undamped.mp3"
+      },
+      {
+        "file": "washboard__025_forte_scraped.mp3",
+        "size": 5451,
+        "path_in_zip": "washboard/washboard__025_forte_scraped.mp3"
+      },
+      {
+        "file": "washboard__05_forte_scraped.mp3",
+        "size": 6705,
+        "path_in_zip": "washboard/washboard__05_forte_scraped.mp3"
+      },
+      {
+        "file": "washboard__phrase_forte_scraped.mp3",
+        "size": 41187,
+        "path_in_zip": "washboard/washboard__phrase_forte_scraped.mp3"
+      },
+      {
+        "file": "whip__025_forte_struck-together.mp3",
+        "size": 4615,
+        "path_in_zip": "whip/whip__025_forte_struck-together.mp3"
+      },
+      {
+        "file": "whip__025_fortissimo_struck-together.mp3",
+        "size": 4406,
+        "path_in_zip": "whip/whip__025_fortissimo_struck-together.mp3"
+      },
+      {
+        "file": "whip__025_mezzo-forte_struck-together.mp3",
+        "size": 4615,
+        "path_in_zip": "whip/whip__025_mezzo-forte_struck-together.mp3"
+      },
+      {
+        "file": "whip__phrase_forte_struck-together.mp3",
+        "size": 30320,
+        "path_in_zip": "whip/whip__phrase_forte_struck-together.mp3"
+      },
+      {
+        "file": "wind-chimes__long_mezzo-piano_hand.mp3",
+        "size": 49954,
+        "path_in_zip": "wind chimes/wind-chimes__long_mezzo-piano_hand.mp3"
+      },
+      {
+        "file": "woodblock__025_mezzo-forte_struck-singly.mp3",
+        "size": 4406,
+        "path_in_zip": "woodblock/woodblock__025_mezzo-forte_struck-singly.mp3"
+      },
+      {
+        "file": "woodblock__phrase_mezzo-piano_rhythm.mp3",
+        "size": 38680,
+        "path_in_zip": "woodblock/woodblock__phrase_mezzo-piano_rhythm.mp3"
+      }
+    ]
+  }
+}

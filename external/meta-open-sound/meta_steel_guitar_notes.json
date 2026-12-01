@@ -1,0 +1,1939 @@
+{
+  "instrument": "meta_steel_guitar",
+  "source": "Meta Open Sound (CC0)",
+  "zip": "meta-steel-guitar-ogg.zip",
+  "total_samples": 375,
+  "notes": {
+    "A2": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_A2_01.ogg",
+        "size": 138966,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_A2_01.ogg",
+        "size": 141183,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_A2_01.ogg",
+        "size": 155192,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_A2_01.ogg",
+        "size": 60202,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_A2_01.ogg",
+        "size": 58736,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_A2_01.ogg",
+        "size": 64465,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_A2_01.ogg"
+      }
+    ],
+    "A3": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_A3_01.ogg",
+        "size": 51082,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_A3_01.ogg",
+        "size": 69487,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_A3_01.ogg",
+        "size": 81544,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_A3_01.ogg",
+        "size": 45298,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_A3_01.ogg",
+        "size": 65071,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_A3_01.ogg",
+        "size": 64198,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_A3_01.ogg",
+        "size": 65900,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_A3_01.ogg",
+        "size": 82345,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_A3_01.ogg",
+        "size": 91158,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_A3_01.ogg",
+        "size": 34988,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_A3_01.ogg",
+        "size": 35072,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_A3_01.ogg",
+        "size": 42253,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_A3_01.ogg"
+      }
+    ],
+    "A4": [
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_A4_01.ogg",
+        "size": 70913,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_A4_01.ogg",
+        "size": 82347,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_A4_01.ogg",
+        "size": 86252,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_A4_01.ogg",
+        "size": 38479,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_A4_01.ogg",
+        "size": 41207,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_A4_01.ogg",
+        "size": 47639,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_A4_01.ogg",
+        "size": 58948,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_A4_01.ogg",
+        "size": 75757,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_A4_01.ogg",
+        "size": 83382,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_A4_01.ogg",
+        "size": 62421,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_A4_01.ogg",
+        "size": 64368,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_A4_01.ogg",
+        "size": 73466,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_A4_01.ogg"
+      }
+    ],
+    "A5": [
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_A5_01.ogg",
+        "size": 28733,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_A5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_A5_01.ogg",
+        "size": 33297,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_A5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_A5_01.ogg",
+        "size": 40870,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_A5_01.ogg"
+      }
+    ],
+    "B2": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_B2_01.ogg",
+        "size": 100945,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_B2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_B2_01.ogg",
+        "size": 103154,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_B2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_B2_01.ogg",
+        "size": 91203,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_B2_01.ogg"
+      }
+    ],
+    "B3": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_B3_01.ogg",
+        "size": 94060,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_B3_01.ogg",
+        "size": 51371,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_B3_01.ogg",
+        "size": 115431,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_B3_01.ogg",
+        "size": 77733,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_B3_01.ogg",
+        "size": 73073,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_B3_01.ogg",
+        "size": 77143,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_B3_01.ogg",
+        "size": 63327,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_B3_01.ogg",
+        "size": 51892,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_B3_01.ogg",
+        "size": 60033,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_B3_01.ogg",
+        "size": 53052,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_B3_01.ogg",
+        "size": 56417,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_B3_01.ogg",
+        "size": 52481,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_B3_01.ogg",
+        "size": 70576,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_B3_01.ogg",
+        "size": 82036,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_B3_01.ogg",
+        "size": 97206,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_B3_01.ogg"
+      }
+    ],
+    "B4": [
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_B4_01.ogg",
+        "size": 56075,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_B4_01.ogg",
+        "size": 59652,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_B4_01.ogg",
+        "size": 69275,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_B4_01.ogg",
+        "size": 43227,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_B4_01.ogg",
+        "size": 48874,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_B4_01.ogg",
+        "size": 48059,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_B4_01.ogg",
+        "size": 48546,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_B4_01.ogg",
+        "size": 46658,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_B4_01.ogg",
+        "size": 56290,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_B4_01.ogg"
+      }
+    ],
+    "B5": [
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_B5_01.ogg",
+        "size": 26656,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_B5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_B5_01.ogg",
+        "size": 28519,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_B5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_B5_01.ogg",
+        "size": 29324,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_B5_01.ogg"
+      }
+    ],
+    "C3": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_C3_01.ogg",
+        "size": 115168,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_C3_01.ogg",
+        "size": 112325,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_C3_01.ogg",
+        "size": 103841,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_C3_01.ogg",
+        "size": 104330,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_C3_01.ogg",
+        "size": 125871,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_C3_01.ogg",
+        "size": 128905,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_C3_01.ogg"
+      }
+    ],
+    "C4": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_C4_01.ogg",
+        "size": 46410,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_C4_01.ogg",
+        "size": 45166,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_C4_01.ogg",
+        "size": 56110,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_C4_01.ogg",
+        "size": 86522,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_C4_01.ogg",
+        "size": 84309,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_C4_01.ogg",
+        "size": 94345,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_C4_01.ogg",
+        "size": 83428,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_C4_01.ogg",
+        "size": 102559,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_C4_01.ogg",
+        "size": 110466,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_C4_01.ogg",
+        "size": 75355,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_C4_01.ogg",
+        "size": 74490,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_C4_01.ogg",
+        "size": 78499,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_C4_01.ogg",
+        "size": 42780,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_C4_01.ogg",
+        "size": 44980,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_C4_01.ogg",
+        "size": 50143,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_C4_01.ogg"
+      }
+    ],
+    "C5": [
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_C5_01.ogg",
+        "size": 62434,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_C5_01.ogg",
+        "size": 59619,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_C5_01.ogg",
+        "size": 77016,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_C5_01.ogg",
+        "size": 32580,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_C5_01.ogg",
+        "size": 40730,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_C5_01.ogg",
+        "size": 49294,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_C5_01.ogg",
+        "size": 43855,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_C5_01.ogg",
+        "size": 42051,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_C5_01.ogg",
+        "size": 54226,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_C5_01.ogg"
+      }
+    ],
+    "C6": [
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_C6_01.ogg",
+        "size": 21867,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_C6_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_C6_01.ogg",
+        "size": 25406,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_C6_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_C6_01.ogg",
+        "size": 31402,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_C6_01.ogg"
+      }
+    ],
+    "D3": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_D3_01.ogg",
+        "size": 109066,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_D3_01.ogg",
+        "size": 129749,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_D3_01.ogg",
+        "size": 140988,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_D3_01.ogg",
+        "size": 128559,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_D3_01.ogg",
+        "size": 114382,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_D3_01.ogg",
+        "size": 128449,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_D3_01.ogg",
+        "size": 88018,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_D3_01.ogg",
+        "size": 99573,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_D3_01.ogg",
+        "size": 119604,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_D3_01.ogg"
+      }
+    ],
+    "D4": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_D4_01.ogg",
+        "size": 65035,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_D4_01.ogg",
+        "size": 59661,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_D4_01.ogg",
+        "size": 74008,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_D4_01.ogg",
+        "size": 97545,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_D4_01.ogg",
+        "size": 81182,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_D4_01.ogg",
+        "size": 108589,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_D4_01.ogg",
+        "size": 70604,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_D4_01.ogg",
+        "size": 73886,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_D4_01.ogg",
+        "size": 75556,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_D4_01.ogg",
+        "size": 84426,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_D4_01.ogg",
+        "size": 74570,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_D4_01.ogg",
+        "size": 77785,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_D4_01.ogg"
+      }
+    ],
+    "D5": [
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_D5_01.ogg",
+        "size": 26874,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_D5_01.ogg",
+        "size": 40416,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_D5_01.ogg",
+        "size": 46221,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_D5_01.ogg",
+        "size": 21703,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_D5_01.ogg",
+        "size": 26141,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_D5_01.ogg",
+        "size": 30348,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_D5_01.ogg",
+        "size": 41278,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_D5_01.ogg",
+        "size": 48292,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_D5_01.ogg",
+        "size": 54578,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_D5_01.ogg"
+      }
+    ],
+    "E2": [
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_E2_01.ogg",
+        "size": 129893,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_E2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_E2_01.ogg",
+        "size": 139615,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_E2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_E2_01.ogg",
+        "size": 148932,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_E2_01.ogg"
+      }
+    ],
+    "E3": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_E3_01.ogg",
+        "size": 45296,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_E3_01.ogg",
+        "size": 69799,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_E3_01.ogg",
+        "size": 69310,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_E3_01.ogg",
+        "size": 54133,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_E3_01.ogg",
+        "size": 86781,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_E3_01.ogg",
+        "size": 91116,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_E3_01.ogg",
+        "size": 51079,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_E3_01.ogg",
+        "size": 49983,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_E3_01.ogg",
+        "size": 55909,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_E3_01.ogg"
+      }
+    ],
+    "E4": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_E4_01.ogg",
+        "size": 35287,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_E4_01.ogg",
+        "size": 30110,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_E4_01.ogg",
+        "size": 37615,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_E4_01.ogg",
+        "size": 84410,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_E4_01.ogg",
+        "size": 57408,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_E4_01.ogg",
+        "size": 71509,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_E4_01.ogg",
+        "size": 78282,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_E4_01.ogg",
+        "size": 85533,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_E4_01.ogg",
+        "size": 91872,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_E4_01.ogg",
+        "size": 83908,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_E4_01.ogg",
+        "size": 98296,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_E4_01.ogg",
+        "size": 91387,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_E4_01.ogg",
+        "size": 62067,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_E4_01.ogg",
+        "size": 60165,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_E4_01.ogg",
+        "size": 70552,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_E4_01.ogg"
+      }
+    ],
+    "E5": [
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_E5_01.ogg",
+        "size": 37193,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_E5_01.ogg",
+        "size": 40239,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_E5_01.ogg",
+        "size": 37084,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_E5_01.ogg",
+        "size": 36779,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_E5_01.ogg",
+        "size": 42202,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_E5_01.ogg",
+        "size": 48807,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_E5_01.ogg"
+      }
+    ],
+    "F2": [
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_F2_01.ogg",
+        "size": 66359,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_F2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_F2_01.ogg",
+        "size": 72915,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_F2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_F2_01.ogg",
+        "size": 63145,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_F2_01.ogg"
+      }
+    ],
+    "F3": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_F3_01.ogg",
+        "size": 41858,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_F3_01.ogg",
+        "size": 53165,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_F3_01.ogg",
+        "size": 61050,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_F3_01.ogg",
+        "size": 49072,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_F3_01.ogg",
+        "size": 64183,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_F3_01.ogg",
+        "size": 68547,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_F3_01.ogg",
+        "size": 37079,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_F3_01.ogg",
+        "size": 46125,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_F3_01.ogg",
+        "size": 47767,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_F3_01.ogg"
+      }
+    ],
+    "F4": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_F4_01.ogg",
+        "size": 26462,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_F4_01.ogg",
+        "size": 23666,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_F4_01.ogg",
+        "size": 21675,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_F4_01.ogg",
+        "size": 59639,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_F4_01.ogg",
+        "size": 59993,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_F4_01.ogg",
+        "size": 73654,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_F4_01.ogg",
+        "size": 47173,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_F4_01.ogg",
+        "size": 66432,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_F4_01.ogg",
+        "size": 68752,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_F4_01.ogg",
+        "size": 81670,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_F4_01.ogg",
+        "size": 98267,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_F4_01.ogg",
+        "size": 111987,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_F4_01.ogg",
+        "size": 59210,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_F4_01.ogg",
+        "size": 64161,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_F4_01.ogg",
+        "size": 65875,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_F4_01.ogg"
+      }
+    ],
+    "F5": [
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_F5_01.ogg",
+        "size": 34892,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_F5_01.ogg",
+        "size": 35563,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_F5_01.ogg",
+        "size": 41741,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_F5_01.ogg",
+        "size": 41887,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_F5_01.ogg",
+        "size": 40054,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_F5_01.ogg",
+        "size": 39927,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_F5_01.ogg"
+      }
+    ],
+    "G2": [
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_G2_01.ogg",
+        "size": 86948,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_G2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_G2_01.ogg",
+        "size": 97659,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_G2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_G2_01.ogg",
+        "size": 68237,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_G2_01.ogg"
+      }
+    ],
+    "G3": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_G3_01.ogg",
+        "size": 48305,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_G3_01.ogg",
+        "size": 58944,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_G3_01.ogg",
+        "size": 76595,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_G3_01.ogg",
+        "size": 74019,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_G3_01.ogg",
+        "size": 96456,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_G3_01.ogg",
+        "size": 94633,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_G3_01.ogg",
+        "size": 98126,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_G3_01.ogg",
+        "size": 124996,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_G3_01.ogg",
+        "size": 133478,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_G3_01.ogg",
+        "size": 49152,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_G3_01.ogg",
+        "size": 58803,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_G3_01.ogg",
+        "size": 59391,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_G3_01.ogg"
+      }
+    ],
+    "G4": [
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_G4_01.ogg",
+        "size": 90546,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_G4_01.ogg",
+        "size": 98038,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_G4_01.ogg",
+        "size": 100167,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_G4_01.ogg",
+        "size": 56845,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_G4_01.ogg",
+        "size": 68702,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_G4_01.ogg",
+        "size": 75301,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_G4_01.ogg",
+        "size": 63845,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_G4_01.ogg",
+        "size": 102585,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_G4_01.ogg",
+        "size": 104474,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_G4_01.ogg",
+        "size": 60387,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_G4_01.ogg",
+        "size": 65922,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_G4_01.ogg",
+        "size": 68577,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_G4_01.ogg"
+      }
+    ],
+    "G5": [
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_G5_01.ogg",
+        "size": 27229,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_G5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_G5_01.ogg",
+        "size": 28459,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_G5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_G5_01.ogg",
+        "size": 41941,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_G5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_G5_01.ogg",
+        "size": 32022,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_G5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_G5_01.ogg",
+        "size": 46503,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_G5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_G5_01.ogg",
+        "size": 49366,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_G5_01.ogg"
+      }
+    ],
+    "unknown": [
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_As2_01.ogg",
+        "size": 110077,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_As3_01.ogg",
+        "size": 63462,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_Cs3_01.ogg",
+        "size": 97271,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_Cs4_01.ogg",
+        "size": 56476,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_Ds3_01.ogg",
+        "size": 97332,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_Ds4_01.ogg",
+        "size": 64037,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_Fs3_01.ogg",
+        "size": 43872,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel01_Gs3_01.ogg",
+        "size": 78841,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel01_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_As2_01.ogg",
+        "size": 103989,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_As3_01.ogg",
+        "size": 61438,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_Cs3_01.ogg",
+        "size": 96401,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_Cs4_01.ogg",
+        "size": 52910,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_Ds3_01.ogg",
+        "size": 98195,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_Ds4_01.ogg",
+        "size": 70506,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_Fs3_01.ogg",
+        "size": 38127,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel02_Gs3_01.ogg",
+        "size": 95526,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_As2_01.ogg",
+        "size": 115401,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_As3_01.ogg",
+        "size": 100510,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_Cs3_01.ogg",
+        "size": 98968,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_Cs4_01.ogg",
+        "size": 59339,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_Ds3_01.ogg",
+        "size": 111582,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_Ds4_01.ogg",
+        "size": 60367,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_Fs3_01.ogg",
+        "size": 48150,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringA_Vel03_Gs3_01.ogg",
+        "size": 99648,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_As4_01.ogg",
+        "size": 69627,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_Cs4_01.ogg",
+        "size": 87883,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_Cs5_01.ogg",
+        "size": 41892,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_Ds4_01.ogg",
+        "size": 100653,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_Ds5_01.ogg",
+        "size": 26302,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_Fs4_01.ogg",
+        "size": 73334,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_Fs5_01.ogg",
+        "size": 28786,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_Fs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel01_Gs4_01.ogg",
+        "size": 77323,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel01_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_As4_01.ogg",
+        "size": 77031,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_Cs4_01.ogg",
+        "size": 79989,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_Cs5_01.ogg",
+        "size": 44801,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_Ds4_01.ogg",
+        "size": 82346,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_Ds5_01.ogg",
+        "size": 34131,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_Fs4_01.ogg",
+        "size": 79561,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_Fs5_01.ogg",
+        "size": 34435,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_Fs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel02_Gs4_01.ogg",
+        "size": 84919,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_As4_01.ogg",
+        "size": 80116,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_Cs4_01.ogg",
+        "size": 93220,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_Cs5_01.ogg",
+        "size": 48918,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_Ds4_01.ogg",
+        "size": 74419,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_Ds5_01.ogg",
+        "size": 36461,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_Fs4_01.ogg",
+        "size": 87710,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_Fs5_01.ogg",
+        "size": 34796,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_Fs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringB_Vel03_Gs4_01.ogg",
+        "size": 97730,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_As3_01.ogg",
+        "size": 66551,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_As4_01.ogg",
+        "size": 19738,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_Cs4_01.ogg",
+        "size": 78674,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_Ds3_01.ogg",
+        "size": 96892,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_Ds4_01.ogg",
+        "size": 89232,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_Fs3_01.ogg",
+        "size": 63488,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_Fs4_01.ogg",
+        "size": 70200,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_Gs3_01.ogg",
+        "size": 70415,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel01_Gs4_01.ogg",
+        "size": 55746,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel01_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_As3_01.ogg",
+        "size": 91302,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_As4_01.ogg",
+        "size": 39545,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_Cs4_01.ogg",
+        "size": 93775,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_Ds3_01.ogg",
+        "size": 93661,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_Ds4_01.ogg",
+        "size": 104317,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_Fs3_01.ogg",
+        "size": 62282,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_Fs4_01.ogg",
+        "size": 78927,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_Gs3_01.ogg",
+        "size": 101623,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel02_Gs4_01.ogg",
+        "size": 51532,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel02_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_As3_01.ogg",
+        "size": 101610,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_As4_01.ogg",
+        "size": 33534,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_Cs4_01.ogg",
+        "size": 98204,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_Ds3_01.ogg",
+        "size": 108713,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_Ds4_01.ogg",
+        "size": 117639,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_Fs3_01.ogg",
+        "size": 80139,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_Fs4_01.ogg",
+        "size": 84322,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_Gs3_01.ogg",
+        "size": 118910,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringD_Vel03_Gs4_01.ogg",
+        "size": 72113,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringD_Vel03_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_As3_01.ogg",
+        "size": 91519,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_As4_01.ogg",
+        "size": 53209,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_Cs4_01.ogg",
+        "size": 102373,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_Cs5_01.ogg",
+        "size": 27417,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_Ds4_01.ogg",
+        "size": 85157,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_Ds5_01.ogg",
+        "size": 21641,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_Fs4_01.ogg",
+        "size": 80752,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_Gs3_01.ogg",
+        "size": 82435,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel01_Gs4_01.ogg",
+        "size": 92526,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel01_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_As3_01.ogg",
+        "size": 102975,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_As4_01.ogg",
+        "size": 75849,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_Cs4_01.ogg",
+        "size": 87264,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_Cs5_01.ogg",
+        "size": 33077,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_Ds4_01.ogg",
+        "size": 90420,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_Ds5_01.ogg",
+        "size": 27710,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_Fs4_01.ogg",
+        "size": 91353,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_Gs3_01.ogg",
+        "size": 105605,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel02_Gs4_01.ogg",
+        "size": 110274,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel02_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_As3_01.ogg",
+        "size": 108857,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_As4_01.ogg",
+        "size": 75220,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_Cs4_01.ogg",
+        "size": 86821,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_Cs5_01.ogg",
+        "size": 36895,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_Ds4_01.ogg",
+        "size": 91616,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_Ds5_01.ogg",
+        "size": 31668,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_Fs4_01.ogg",
+        "size": 93229,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_Gs3_01.ogg",
+        "size": 120080,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringG_Vel03_Gs4_01.ogg",
+        "size": 121097,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringG_Vel03_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_As4_01.ogg",
+        "size": 47708,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_As5_01.ogg",
+        "size": 22076,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_As5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_Cs5_01.ogg",
+        "size": 49825,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_Ds5_01.ogg",
+        "size": 43046,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_Fs4_01.ogg",
+        "size": 43846,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_Fs5_01.ogg",
+        "size": 30658,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_Fs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_Gs4_01.ogg",
+        "size": 73576,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel01_Gs5_01.ogg",
+        "size": 36514,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel01_Gs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_As4_01.ogg",
+        "size": 46487,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_As5_01.ogg",
+        "size": 35978,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_As5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_Cs5_01.ogg",
+        "size": 52108,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_Ds5_01.ogg",
+        "size": 46019,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_Fs4_01.ogg",
+        "size": 46520,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_Fs5_01.ogg",
+        "size": 40276,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_Fs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_Gs4_01.ogg",
+        "size": 83668,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel02_Gs5_01.ogg",
+        "size": 44022,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_Gs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_As4_01.ogg",
+        "size": 53283,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_As5_01.ogg",
+        "size": 38321,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_As5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_Cs5_01.ogg",
+        "size": 56560,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_Ds5_01.ogg",
+        "size": 55929,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_Fs4_01.ogg",
+        "size": 47996,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_Fs5_01.ogg",
+        "size": 41591,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_Fs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_Gs4_01.ogg",
+        "size": 72473,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringHighE_Vel03_Gs5_01.ogg",
+        "size": 44715,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_Gs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_As2_01.ogg",
+        "size": 89446,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_As3_01.ogg",
+        "size": 36108,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_Cs3_01.ogg",
+        "size": 89585,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_Ds3_01.ogg",
+        "size": 68330,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_Fs2_01.ogg",
+        "size": 81124,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_Fs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_Fs3_01.ogg",
+        "size": 29161,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_Gs2_01.ogg",
+        "size": 75576,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_Gs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel01_Gs3_01.ogg",
+        "size": 61668,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel01_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_As2_01.ogg",
+        "size": 81010,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_As3_01.ogg",
+        "size": 39226,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_Cs3_01.ogg",
+        "size": 114526,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_Ds3_01.ogg",
+        "size": 77759,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_Fs2_01.ogg",
+        "size": 69843,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_Fs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_Fs3_01.ogg",
+        "size": 31294,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_Gs2_01.ogg",
+        "size": 93744,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_Gs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel02_Gs3_01.ogg",
+        "size": 54013,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_As2_01.ogg",
+        "size": 81088,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_As3_01.ogg",
+        "size": 46638,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_Cs3_01.ogg",
+        "size": 111126,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_Ds3_01.ogg",
+        "size": 86596,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_Fs2_01.ogg",
+        "size": 83939,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_Fs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_Fs3_01.ogg",
+        "size": 42796,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_Gs2_01.ogg",
+        "size": 101078,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_Gs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarSteel_StringLowE_Vel03_Gs3_01.ogg",
+        "size": 62504,
+        "path_in_zip": "meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_Gs3_01.ogg"
+      }
+    ]
+  }
+}

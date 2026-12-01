@@ -1,0 +1,3640 @@
+{
+  "instrument": "contrabassoon",
+  "name": "contrabassoon",
+  "zip": "contrabassoon.zip",
+  "total_samples": 710,
+  "notes": {
+    "A#0": [
+      {
+        "file": "contrabassoon_As0_025_forte_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "contrabassoon_As0_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_025_mezzo-forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_As0_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_05_forte_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "contrabassoon_As0_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_05_mezzo-forte_normal.mp3",
+        "size": 13687,
+        "path_in_zip": "contrabassoon_As0_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_15_forte_normal.mp3",
+        "size": 27793,
+        "path_in_zip": "contrabassoon_As0_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_15_fortissimo_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_As0_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_15_mezzo-forte_normal.mp3",
+        "size": 29674,
+        "path_in_zip": "contrabassoon_As0_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_1_forte_normal.mp3",
+        "size": 19016,
+        "path_in_zip": "contrabassoon_As0_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_1_fortissimo_normal.mp3",
+        "size": 19957,
+        "path_in_zip": "contrabassoon_As0_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_1_mezzo-forte_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "contrabassoon_As0_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_long_forte_major-trill.mp3",
+        "size": 45348,
+        "path_in_zip": "contrabassoon_As0_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_long_forte_tremolo.mp3",
+        "size": 69798,
+        "path_in_zip": "contrabassoon_As0_long_forte_tremolo.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_phrase_mezzo-forte_legato.mp3",
+        "size": 178888,
+        "path_in_zip": "contrabassoon_As0_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 180140,
+        "path_in_zip": "contrabassoon_As0_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 162901,
+        "path_in_zip": "contrabassoon_As0_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_phrase_mezzo-forte_staccato.mp3",
+        "size": 169484,
+        "path_in_zip": "contrabassoon_As0_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_phrase_mezzo-forte_tenuto.mp3",
+        "size": 193305,
+        "path_in_zip": "contrabassoon_As0_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 211802,
+        "path_in_zip": "contrabassoon_As0_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "contrabassoon_As0_very-long_cresc-decresc_normal.mp3",
+        "size": 169484,
+        "path_in_zip": "contrabassoon_As0_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "A#1": [
+      {
+        "file": "contrabassoon_As1_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_As1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_025_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_As1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_025_mezzo-forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_As1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_025_piano_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "contrabassoon_As1_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_05_forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_As1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_05_fortissimo_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_As1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_05_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_As1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_05_piano_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_As1_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_15_forte_normal.mp3",
+        "size": 26226,
+        "path_in_zip": "contrabassoon_As1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_15_fortissimo_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_As1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_15_mezzo-forte_normal.mp3",
+        "size": 28107,
+        "path_in_zip": "contrabassoon_As1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_15_piano_normal.mp3",
+        "size": 35630,
+        "path_in_zip": "contrabassoon_As1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_1_forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_As1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_1_fortissimo_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "contrabassoon_As1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_1_mezzo-forte_normal.mp3",
+        "size": 19643,
+        "path_in_zip": "contrabassoon_As1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_1_piano_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_As1_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_phrase_mezzo-forte_legato.mp3",
+        "size": 191113,
+        "path_in_zip": "contrabassoon_As1_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 181709,
+        "path_in_zip": "contrabassoon_As1_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 161020,
+        "path_in_zip": "contrabassoon_As1_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_phrase_mezzo-forte_staccato.mp3",
+        "size": 173870,
+        "path_in_zip": "contrabassoon_As1_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_phrase_mezzo-forte_tenuto.mp3",
+        "size": 186724,
+        "path_in_zip": "contrabassoon_As1_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 218383,
+        "path_in_zip": "contrabassoon_As1_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "contrabassoon_As1_very-long_cresc-decresc_normal.mp3",
+        "size": 219950,
+        "path_in_zip": "contrabassoon_As1_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "A#2": [
+      {
+        "file": "contrabassoon_As2_025_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_As2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_025_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_As2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_025_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_As2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_025_piano_normal.mp3",
+        "size": 11807,
+        "path_in_zip": "contrabassoon_As2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_As2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_05_fortissimo_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_As2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_05_mezzo-forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_As2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_05_piano_normal.mp3",
+        "size": 13374,
+        "path_in_zip": "contrabassoon_As2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_15_forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_As2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_15_fortissimo_normal.mp3",
+        "size": 28734,
+        "path_in_zip": "contrabassoon_As2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_15_mezzo-forte_normal.mp3",
+        "size": 25913,
+        "path_in_zip": "contrabassoon_As2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_15_piano_normal.mp3",
+        "size": 30615,
+        "path_in_zip": "contrabassoon_As2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_1_forte_fluttertonguing.mp3",
+        "size": 17451,
+        "path_in_zip": "contrabassoon_As2_1_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_1_forte_normal.mp3",
+        "size": 24972,
+        "path_in_zip": "contrabassoon_As2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_1_fortissimo_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "contrabassoon_As2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_1_mezzo-forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_As2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_1_piano_normal.mp3",
+        "size": 21838,
+        "path_in_zip": "contrabassoon_As2_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_long_forte_major-trill.mp3",
+        "size": 35946,
+        "path_in_zip": "contrabassoon_As2_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_long_forte_minor-trill.mp3",
+        "size": 34690,
+        "path_in_zip": "contrabassoon_As2_long_forte_minor-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_As2_very-long_cresc-decresc_normal.mp3",
+        "size": 216191,
+        "path_in_zip": "contrabassoon_As2_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "A#3": [
+      {
+        "file": "contrabassoon_As3_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_As3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_025_fortissimo_normal.mp3",
+        "size": 8987,
+        "path_in_zip": "contrabassoon_As3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_025_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_As3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_025_piano_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_As3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_As3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_05_fortissimo_normal.mp3",
+        "size": 14630,
+        "path_in_zip": "contrabassoon_As3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_05_mezzo-forte_normal.mp3",
+        "size": 12747,
+        "path_in_zip": "contrabassoon_As3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_05_piano_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "contrabassoon_As3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_15_forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_As3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_15_fortissimo_normal.mp3",
+        "size": 29049,
+        "path_in_zip": "contrabassoon_As3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_15_mezzo-forte_normal.mp3",
+        "size": 24972,
+        "path_in_zip": "contrabassoon_As3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_15_piano_normal.mp3",
+        "size": 30615,
+        "path_in_zip": "contrabassoon_As3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_1_forte_normal.mp3",
+        "size": 24032,
+        "path_in_zip": "contrabassoon_As3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_1_fortissimo_normal.mp3",
+        "size": 16509,
+        "path_in_zip": "contrabassoon_As3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_1_mezzo-forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_As3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_1_piano_normal.mp3",
+        "size": 19016,
+        "path_in_zip": "contrabassoon_As3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_long_forte_major-trill.mp3",
+        "size": 41902,
+        "path_in_zip": "contrabassoon_As3_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_As3_long_forte_minor-trill.mp3",
+        "size": 95816,
+        "path_in_zip": "contrabassoon_As3_long_forte_minor-trill.mp3"
+      }
+    ],
+    "A1": [
+      {
+        "file": "contrabassoon_A1_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_A1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_025_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_A1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_025_mezzo-forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_A1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_05_forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_A1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_05_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_A1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_05_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_A1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_15_forte_normal.mp3",
+        "size": 24659,
+        "path_in_zip": "contrabassoon_A1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_15_fortissimo_normal.mp3",
+        "size": 26226,
+        "path_in_zip": "contrabassoon_A1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_15_mezzo-forte_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_A1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_15_piano_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_A1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_1_forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_A1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_1_fortissimo_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_A1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_1_mezzo-forte_normal.mp3",
+        "size": 22464,
+        "path_in_zip": "contrabassoon_A1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A1_1_piano_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_A1_1_piano_normal.mp3"
+      }
+    ],
+    "A2": [
+      {
+        "file": "contrabassoon_A2_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_A2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_025_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_A2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_A2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_05_mezzo-forte_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_A2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_15_forte_normal.mp3",
+        "size": 26226,
+        "path_in_zip": "contrabassoon_A2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_15_fortissimo_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_A2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_15_mezzo-forte_normal.mp3",
+        "size": 25913,
+        "path_in_zip": "contrabassoon_A2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_15_piano_normal.mp3",
+        "size": 31242,
+        "path_in_zip": "contrabassoon_A2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_1_forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_A2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_1_fortissimo_normal.mp3",
+        "size": 17762,
+        "path_in_zip": "contrabassoon_A2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_1_mezzo-forte_normal.mp3",
+        "size": 17449,
+        "path_in_zip": "contrabassoon_A2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A2_1_piano_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_A2_1_piano_normal.mp3"
+      }
+    ],
+    "A3": [
+      {
+        "file": "contrabassoon_A3_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_A3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_025_fortissimo_normal.mp3",
+        "size": 9301,
+        "path_in_zip": "contrabassoon_A3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_025_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_A3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_025_piano_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_A3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_05_forte_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "contrabassoon_A3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_05_fortissimo_normal.mp3",
+        "size": 18078,
+        "path_in_zip": "contrabassoon_A3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_05_mezzo-forte_normal.mp3",
+        "size": 12747,
+        "path_in_zip": "contrabassoon_A3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_05_piano_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_A3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_15_forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_A3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_15_fortissimo_normal.mp3",
+        "size": 28422,
+        "path_in_zip": "contrabassoon_A3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_15_mezzo-forte_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_A3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_15_piano_normal.mp3",
+        "size": 34063,
+        "path_in_zip": "contrabassoon_A3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_1_forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_A3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_1_fortissimo_normal.mp3",
+        "size": 18389,
+        "path_in_zip": "contrabassoon_A3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_1_mezzo-forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_A3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_1_piano_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_A3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_very-long_forte_normal.mp3",
+        "size": 272615,
+        "path_in_zip": "contrabassoon_A3_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_A3_very-long_piano_normal.mp3",
+        "size": 334680,
+        "path_in_zip": "contrabassoon_A3_very-long_piano_normal.mp3"
+      }
+    ],
+    "B0": [
+      {
+        "file": "contrabassoon_B0_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_B0_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_025_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_B0_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_025_mezzo-forte_normal.mp3",
+        "size": 8045,
+        "path_in_zip": "contrabassoon_B0_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_025_piano_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "contrabassoon_B0_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_B0_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_05_fortissimo_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_B0_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_05_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_B0_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_05_piano_normal.mp3",
+        "size": 18703,
+        "path_in_zip": "contrabassoon_B0_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_15_forte_normal.mp3",
+        "size": 29361,
+        "path_in_zip": "contrabassoon_B0_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_15_fortissimo_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_B0_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_15_mezzo-forte_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_B0_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_15_piano_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_B0_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_1_forte_normal.mp3",
+        "size": 19957,
+        "path_in_zip": "contrabassoon_B0_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_1_fortissimo_normal.mp3",
+        "size": 17449,
+        "path_in_zip": "contrabassoon_B0_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_1_mezzo-forte_normal.mp3",
+        "size": 21211,
+        "path_in_zip": "contrabassoon_B0_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B0_1_piano_normal.mp3",
+        "size": 19957,
+        "path_in_zip": "contrabassoon_B0_1_piano_normal.mp3"
+      }
+    ],
+    "B1": [
+      {
+        "file": "contrabassoon_B1_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_B1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_025_fortissimo_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_B1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_025_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_B1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_025_piano_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_B1_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_05_forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_B1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_05_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_B1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_05_piano_normal.mp3",
+        "size": 11180,
+        "path_in_zip": "contrabassoon_B1_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_15_forte_normal.mp3",
+        "size": 24659,
+        "path_in_zip": "contrabassoon_B1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_15_mezzo-forte_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_B1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_15_piano_normal.mp3",
+        "size": 34376,
+        "path_in_zip": "contrabassoon_B1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_1_forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_B1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_1_mezzo-forte_normal.mp3",
+        "size": 23718,
+        "path_in_zip": "contrabassoon_B1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B1_1_piano_normal.mp3",
+        "size": 19330,
+        "path_in_zip": "contrabassoon_B1_1_piano_normal.mp3"
+      }
+    ],
+    "B2": [
+      {
+        "file": "contrabassoon_B2_025_forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_B2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_025_fortissimo_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_B2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_025_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_B2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_B2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_05_fortissimo_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_B2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_05_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_B2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_15_forte_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_B2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_15_fortissimo_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_B2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_15_mezzo-forte_normal.mp3",
+        "size": 26226,
+        "path_in_zip": "contrabassoon_B2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_15_piano_normal.mp3",
+        "size": 30615,
+        "path_in_zip": "contrabassoon_B2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_1_forte_normal.mp3",
+        "size": 22151,
+        "path_in_zip": "contrabassoon_B2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_1_fortissimo_normal.mp3",
+        "size": 20897,
+        "path_in_zip": "contrabassoon_B2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_1_mezzo-forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_B2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_1_piano_normal.mp3",
+        "size": 19643,
+        "path_in_zip": "contrabassoon_B2_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B2_long_forte_tremolo.mp3",
+        "size": 97697,
+        "path_in_zip": "contrabassoon_B2_long_forte_tremolo.mp3"
+      }
+    ],
+    "B3": [
+      {
+        "file": "contrabassoon_B3_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_B3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_025_fortissimo_normal.mp3",
+        "size": 8360,
+        "path_in_zip": "contrabassoon_B3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_025_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_B3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_025_piano_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_B3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_05_forte_normal.mp3",
+        "size": 12433,
+        "path_in_zip": "contrabassoon_B3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_05_fortissimo_normal.mp3",
+        "size": 15568,
+        "path_in_zip": "contrabassoon_B3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_05_mezzo-forte_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "contrabassoon_B3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_05_piano_normal.mp3",
+        "size": 11180,
+        "path_in_zip": "contrabassoon_B3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_15_forte_normal.mp3",
+        "size": 22151,
+        "path_in_zip": "contrabassoon_B3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_15_fortissimo_normal.mp3",
+        "size": 21526,
+        "path_in_zip": "contrabassoon_B3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_15_mezzo-forte_normal.mp3",
+        "size": 28420,
+        "path_in_zip": "contrabassoon_B3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_15_piano_normal.mp3",
+        "size": 29361,
+        "path_in_zip": "contrabassoon_B3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_1_forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_B3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_1_fortissimo_normal.mp3",
+        "size": 18391,
+        "path_in_zip": "contrabassoon_B3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_1_mezzo-forte_normal.mp3",
+        "size": 26226,
+        "path_in_zip": "contrabassoon_B3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_B3_1_piano_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_B3_1_piano_normal.mp3"
+      }
+    ],
+    "C#1": [
+      {
+        "file": "contrabassoon_Cs1_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Cs1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_025_fortissimo_normal.mp3",
+        "size": 8045,
+        "path_in_zip": "contrabassoon_Cs1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_025_mezzo-forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Cs1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Cs1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_05_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Cs1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_05_mezzo-forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_Cs1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_15_forte_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_Cs1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_15_fortissimo_normal.mp3",
+        "size": 28420,
+        "path_in_zip": "contrabassoon_Cs1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_15_mezzo-forte_normal.mp3",
+        "size": 30615,
+        "path_in_zip": "contrabassoon_Cs1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_15_piano_normal.mp3",
+        "size": 35003,
+        "path_in_zip": "contrabassoon_Cs1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_1_forte_normal.mp3",
+        "size": 19330,
+        "path_in_zip": "contrabassoon_Cs1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_1_fortissimo_normal.mp3",
+        "size": 19016,
+        "path_in_zip": "contrabassoon_Cs1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_1_mezzo-forte_normal.mp3",
+        "size": 22464,
+        "path_in_zip": "contrabassoon_Cs1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_1_piano_normal.mp3",
+        "size": 25913,
+        "path_in_zip": "contrabassoon_Cs1_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs1_very-long_cresc-decresc_normal.mp3",
+        "size": 184844,
+        "path_in_zip": "contrabassoon_Cs1_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "C#2": [
+      {
+        "file": "contrabassoon_Cs2_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Cs2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_025_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Cs2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_025_mezzo-forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_Cs2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_025_piano_normal.mp3",
+        "size": 13687,
+        "path_in_zip": "contrabassoon_Cs2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_05_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Cs2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_05_fortissimo_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Cs2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_05_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Cs2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_05_piano_normal.mp3",
+        "size": 14941,
+        "path_in_zip": "contrabassoon_Cs2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_15_forte_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_Cs2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_15_fortissimo_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_Cs2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_15_mezzo-forte_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_Cs2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_15_piano_normal.mp3",
+        "size": 29361,
+        "path_in_zip": "contrabassoon_Cs2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_1_forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_Cs2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_1_fortissimo_normal.mp3",
+        "size": 22464,
+        "path_in_zip": "contrabassoon_Cs2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_1_mezzo-forte_normal.mp3",
+        "size": 19016,
+        "path_in_zip": "contrabassoon_Cs2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_1_piano_normal.mp3",
+        "size": 24032,
+        "path_in_zip": "contrabassoon_Cs2_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs2_very-long_cresc-decresc_normal.mp3",
+        "size": 216189,
+        "path_in_zip": "contrabassoon_Cs2_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "C#3": [
+      {
+        "file": "contrabassoon_Cs3_025_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Cs3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_025_mezzo-forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_Cs3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_05_forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_Cs3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_05_mezzo-forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_Cs3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_15_forte_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_Cs3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_15_fortissimo_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_Cs3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_15_mezzo-forte_normal.mp3",
+        "size": 29674,
+        "path_in_zip": "contrabassoon_Cs3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_15_piano_normal.mp3",
+        "size": 32182,
+        "path_in_zip": "contrabassoon_Cs3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_1_forte_normal.mp3",
+        "size": 27793,
+        "path_in_zip": "contrabassoon_Cs3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_1_fortissimo_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_Cs3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_1_mezzo-forte_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "contrabassoon_Cs3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_1_piano_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_Cs3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs3_very-long_cresc-decresc_normal.mp3",
+        "size": 198950,
+        "path_in_zip": "contrabassoon_Cs3_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "C#4": [
+      {
+        "file": "contrabassoon_Cs4_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Cs4_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_025_fortissimo_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_Cs4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_025_mezzo-forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_Cs4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_025_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Cs4_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_05_forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_Cs4_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_05_fortissimo_normal.mp3",
+        "size": 14003,
+        "path_in_zip": "contrabassoon_Cs4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_05_mezzo-forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_Cs4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_05_piano_normal.mp3",
+        "size": 12120,
+        "path_in_zip": "contrabassoon_Cs4_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_15_forte_normal.mp3",
+        "size": 29361,
+        "path_in_zip": "contrabassoon_Cs4_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_15_fortissimo_normal.mp3",
+        "size": 37826,
+        "path_in_zip": "contrabassoon_Cs4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_15_mezzo-forte_normal.mp3",
+        "size": 30928,
+        "path_in_zip": "contrabassoon_Cs4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_15_piano_normal.mp3",
+        "size": 40332,
+        "path_in_zip": "contrabassoon_Cs4_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_1_forte_normal.mp3",
+        "size": 17762,
+        "path_in_zip": "contrabassoon_Cs4_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_1_fortissimo_normal.mp3",
+        "size": 22466,
+        "path_in_zip": "contrabassoon_Cs4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_1_mezzo-forte_normal.mp3",
+        "size": 24032,
+        "path_in_zip": "contrabassoon_Cs4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Cs4_1_piano_normal.mp3",
+        "size": 19016,
+        "path_in_zip": "contrabassoon_Cs4_1_piano_normal.mp3"
+      }
+    ],
+    "C1": [
+      {
+        "file": "contrabassoon_C1_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_C1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_025_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_C1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_025_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_C1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_05_forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_C1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_05_fortissimo_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_C1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_05_mezzo-forte_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_C1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_15_forte_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_C1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_15_fortissimo_normal.mp3",
+        "size": 25913,
+        "path_in_zip": "contrabassoon_C1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_15_mezzo-forte_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_C1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_15_piano_normal.mp3",
+        "size": 32496,
+        "path_in_zip": "contrabassoon_C1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_1_forte_normal.mp3",
+        "size": 22151,
+        "path_in_zip": "contrabassoon_C1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_1_fortissimo_normal.mp3",
+        "size": 18389,
+        "path_in_zip": "contrabassoon_C1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_1_mezzo-forte_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "contrabassoon_C1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C1_1_piano_normal.mp3",
+        "size": 22464,
+        "path_in_zip": "contrabassoon_C1_1_piano_normal.mp3"
+      }
+    ],
+    "C2": [
+      {
+        "file": "contrabassoon_C2_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_C2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_025_mezzo-forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_C2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_025_piano_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_C2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_C2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_05_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_C2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_05_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_C2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_15_forte_normal.mp3",
+        "size": 25286,
+        "path_in_zip": "contrabassoon_C2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_15_fortissimo_normal.mp3",
+        "size": 25913,
+        "path_in_zip": "contrabassoon_C2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_15_mezzo-forte_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_C2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_15_piano_normal.mp3",
+        "size": 34063,
+        "path_in_zip": "contrabassoon_C2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_1_forte_fluttertonguing.mp3",
+        "size": 18078,
+        "path_in_zip": "contrabassoon_C2_1_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_1_forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_C2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_1_mezzo-forte_normal.mp3",
+        "size": 21211,
+        "path_in_zip": "contrabassoon_C2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_1_piano_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_C2_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_phrase_mezzo-forte_legato.mp3",
+        "size": 196127,
+        "path_in_zip": "contrabassoon_C2_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 182961,
+        "path_in_zip": "contrabassoon_C2_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 199263,
+        "path_in_zip": "contrabassoon_C2_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_phrase_mezzo-forte_staccato.mp3",
+        "size": 178261,
+        "path_in_zip": "contrabassoon_C2_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_phrase_mezzo-forte_tenuto.mp3",
+        "size": 188919,
+        "path_in_zip": "contrabassoon_C2_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "contrabassoon_C2_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 215877,
+        "path_in_zip": "contrabassoon_C2_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "C3": [
+      {
+        "file": "contrabassoon_C3_025_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_C3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_025_fortissimo_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_C3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_025_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_C3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_025_piano_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "contrabassoon_C3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_05_forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_C3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_05_fortissimo_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_C3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_05_mezzo-forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_C3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_05_piano_normal.mp3",
+        "size": 11807,
+        "path_in_zip": "contrabassoon_C3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_15_forte_normal.mp3",
+        "size": 26226,
+        "path_in_zip": "contrabassoon_C3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_15_fortissimo_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_C3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_15_mezzo-forte_normal.mp3",
+        "size": 28734,
+        "path_in_zip": "contrabassoon_C3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_15_piano_normal.mp3",
+        "size": 33122,
+        "path_in_zip": "contrabassoon_C3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_1_forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_C3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_1_fortissimo_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_C3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_1_mezzo-forte_normal.mp3",
+        "size": 19957,
+        "path_in_zip": "contrabassoon_C3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_1_piano_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_C3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_long_forte_fluttertonguing.mp3",
+        "size": 36573,
+        "path_in_zip": "contrabassoon_C3_long_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_phrase_mezzo-forte_legato.mp3",
+        "size": 197380,
+        "path_in_zip": "contrabassoon_C3_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 182334,
+        "path_in_zip": "contrabassoon_C3_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 156631,
+        "path_in_zip": "contrabassoon_C3_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_phrase_mezzo-forte_staccato.mp3",
+        "size": 219952,
+        "path_in_zip": "contrabassoon_C3_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_phrase_mezzo-forte_tenuto.mp3",
+        "size": 217442,
+        "path_in_zip": "contrabassoon_C3_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "contrabassoon_C3_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 239074,
+        "path_in_zip": "contrabassoon_C3_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "C4": [
+      {
+        "file": "contrabassoon_C4_025_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_C4_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_025_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_C4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_025_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_C4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_025_piano_normal.mp3",
+        "size": 13374,
+        "path_in_zip": "contrabassoon_C4_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_05_forte_normal.mp3",
+        "size": 7731,
+        "path_in_zip": "contrabassoon_C4_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_05_fortissimo_normal.mp3",
+        "size": 19018,
+        "path_in_zip": "contrabassoon_C4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_05_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_C4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_05_piano_normal.mp3",
+        "size": 11180,
+        "path_in_zip": "contrabassoon_C4_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_15_forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_C4_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_15_fortissimo_normal.mp3",
+        "size": 21840,
+        "path_in_zip": "contrabassoon_C4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_15_mezzo-forte_normal.mp3",
+        "size": 30301,
+        "path_in_zip": "contrabassoon_C4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_15_piano_normal.mp3",
+        "size": 25286,
+        "path_in_zip": "contrabassoon_C4_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_1_forte_normal.mp3",
+        "size": 14628,
+        "path_in_zip": "contrabassoon_C4_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_1_fortissimo_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "contrabassoon_C4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_1_mezzo-forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_C4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_1_piano_normal.mp3",
+        "size": 24972,
+        "path_in_zip": "contrabassoon_C4_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_C4_long_forte_fluttertonguing.mp3",
+        "size": 51619,
+        "path_in_zip": "contrabassoon_C4_long_forte_fluttertonguing.mp3"
+      }
+    ],
+    "D#1": [
+      {
+        "file": "contrabassoon_Ds1_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Ds1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_025_fortissimo_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_Ds1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_025_mezzo-forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Ds1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_025_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Ds1_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Ds1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_05_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Ds1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_05_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Ds1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_05_piano_normal.mp3",
+        "size": 12747,
+        "path_in_zip": "contrabassoon_Ds1_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_15_forte_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_Ds1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_15_fortissimo_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_Ds1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_15_mezzo-forte_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_Ds1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_15_piano_normal.mp3",
+        "size": 31555,
+        "path_in_zip": "contrabassoon_Ds1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_1_forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_Ds1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_1_fortissimo_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "contrabassoon_Ds1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_1_mezzo-forte_normal.mp3",
+        "size": 19330,
+        "path_in_zip": "contrabassoon_Ds1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_1_piano_normal.mp3",
+        "size": 24032,
+        "path_in_zip": "contrabassoon_Ds1_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_phrase_mezzo-forte_legato.mp3",
+        "size": 185157,
+        "path_in_zip": "contrabassoon_Ds1_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 180140,
+        "path_in_zip": "contrabassoon_Ds1_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 161647,
+        "path_in_zip": "contrabassoon_Ds1_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_phrase_mezzo-forte_staccato.mp3",
+        "size": 171049,
+        "path_in_zip": "contrabassoon_Ds1_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_phrase_mezzo-forte_tenuto.mp3",
+        "size": 198323,
+        "path_in_zip": "contrabassoon_Ds1_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds1_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 218071,
+        "path_in_zip": "contrabassoon_Ds1_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "D#2": [
+      {
+        "file": "contrabassoon_Ds2_025_forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_Ds2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_025_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Ds2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_025_mezzo-forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Ds2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_025_piano_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Ds2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_05_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Ds2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_05_fortissimo_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_Ds2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_05_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Ds2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_05_piano_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "contrabassoon_Ds2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_15_forte_normal.mp3",
+        "size": 24659,
+        "path_in_zip": "contrabassoon_Ds2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_15_fortissimo_normal.mp3",
+        "size": 28420,
+        "path_in_zip": "contrabassoon_Ds2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_15_mezzo-forte_normal.mp3",
+        "size": 23718,
+        "path_in_zip": "contrabassoon_Ds2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_15_piano_normal.mp3",
+        "size": 31242,
+        "path_in_zip": "contrabassoon_Ds2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_1_forte_fluttertonguing.mp3",
+        "size": 22153,
+        "path_in_zip": "contrabassoon_Ds2_1_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_1_forte_normal.mp3",
+        "size": 23718,
+        "path_in_zip": "contrabassoon_Ds2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_1_fortissimo_normal.mp3",
+        "size": 21838,
+        "path_in_zip": "contrabassoon_Ds2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_1_mezzo-forte_normal.mp3",
+        "size": 23718,
+        "path_in_zip": "contrabassoon_Ds2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds2_1_piano_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "contrabassoon_Ds2_1_piano_normal.mp3"
+      }
+    ],
+    "D#3": [
+      {
+        "file": "contrabassoon_Ds3_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Ds3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_025_fortissimo_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Ds3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_025_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Ds3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_025_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Ds3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_05_forte_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "contrabassoon_Ds3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_05_fortissimo_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_Ds3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_05_mezzo-forte_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "contrabassoon_Ds3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_05_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Ds3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_15_forte_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_Ds3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_15_fortissimo_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_Ds3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_15_mezzo-forte_normal.mp3",
+        "size": 28420,
+        "path_in_zip": "contrabassoon_Ds3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_15_piano_normal.mp3",
+        "size": 31242,
+        "path_in_zip": "contrabassoon_Ds3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_1_forte_normal.mp3",
+        "size": 22464,
+        "path_in_zip": "contrabassoon_Ds3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_1_fortissimo_normal.mp3",
+        "size": 24972,
+        "path_in_zip": "contrabassoon_Ds3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_1_mezzo-forte_normal.mp3",
+        "size": 20897,
+        "path_in_zip": "contrabassoon_Ds3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_1_piano_normal.mp3",
+        "size": 21524,
+        "path_in_zip": "contrabassoon_Ds3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Ds3_long_forte_fluttertonguing.mp3",
+        "size": 46290,
+        "path_in_zip": "contrabassoon_Ds3_long_forte_fluttertonguing.mp3"
+      }
+    ],
+    "D1": [
+      {
+        "file": "contrabassoon_D1_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_D1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_025_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_D1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_025_mezzo-forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_D1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_025_piano_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_D1_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_D1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_05_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_D1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_05_mezzo-forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_D1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_05_piano_normal.mp3",
+        "size": 11180,
+        "path_in_zip": "contrabassoon_D1_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_15_forte_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_D1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_15_fortissimo_normal.mp3",
+        "size": 26226,
+        "path_in_zip": "contrabassoon_D1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_15_mezzo-forte_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_D1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_15_piano_normal.mp3",
+        "size": 31869,
+        "path_in_zip": "contrabassoon_D1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_1_forte_normal.mp3",
+        "size": 23718,
+        "path_in_zip": "contrabassoon_D1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_1_fortissimo_normal.mp3",
+        "size": 19957,
+        "path_in_zip": "contrabassoon_D1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_1_mezzo-forte_normal.mp3",
+        "size": 19016,
+        "path_in_zip": "contrabassoon_D1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_1_piano_normal.mp3",
+        "size": 21524,
+        "path_in_zip": "contrabassoon_D1_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_long_forte_major-trill.mp3",
+        "size": 42213,
+        "path_in_zip": "contrabassoon_D1_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_D1_long_forte_minor-trill.mp3",
+        "size": 37511,
+        "path_in_zip": "contrabassoon_D1_long_forte_minor-trill.mp3"
+      }
+    ],
+    "D2": [
+      {
+        "file": "contrabassoon_D2_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_D2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_025_fortissimo_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_D2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_025_mezzo-forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_D2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_025_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_D2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_05_forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_D2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_05_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_D2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_05_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_D2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_05_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_D2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_15_forte_normal.mp3",
+        "size": 25913,
+        "path_in_zip": "contrabassoon_D2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_15_fortissimo_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_D2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_15_mezzo-forte_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_D2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_15_piano_normal.mp3",
+        "size": 30301,
+        "path_in_zip": "contrabassoon_D2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_1_forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_D2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_1_fortissimo_normal.mp3",
+        "size": 22151,
+        "path_in_zip": "contrabassoon_D2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_1_mezzo-forte_normal.mp3",
+        "size": 22151,
+        "path_in_zip": "contrabassoon_D2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D2_1_piano_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "contrabassoon_D2_1_piano_normal.mp3"
+      }
+    ],
+    "D3": [
+      {
+        "file": "contrabassoon_D3_025_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_D3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_025_mezzo-forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_D3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_025_piano_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "contrabassoon_D3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_05_forte_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_D3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_05_mezzo-forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_D3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_05_piano_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "contrabassoon_D3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_15_forte_normal.mp3",
+        "size": 24659,
+        "path_in_zip": "contrabassoon_D3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_15_fortissimo_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_D3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_15_mezzo-forte_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_D3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_15_piano_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_D3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_1_forte_normal.mp3",
+        "size": 21211,
+        "path_in_zip": "contrabassoon_D3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_1_fortissimo_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_D3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_1_mezzo-forte_normal.mp3",
+        "size": 24032,
+        "path_in_zip": "contrabassoon_D3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_1_piano_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_D3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_long_forte_fluttertonguing.mp3",
+        "size": 40961,
+        "path_in_zip": "contrabassoon_D3_long_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_long_forte_major-trill.mp3",
+        "size": 36257,
+        "path_in_zip": "contrabassoon_D3_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_D3_long_forte_minor-trill.mp3",
+        "size": 36886,
+        "path_in_zip": "contrabassoon_D3_long_forte_minor-trill.mp3"
+      }
+    ],
+    "D4": [
+      {
+        "file": "contrabassoon_D4_025_fortissimo_normal.mp3",
+        "size": 8045,
+        "path_in_zip": "contrabassoon_D4_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D4_05_fortissimo_normal.mp3",
+        "size": 17449,
+        "path_in_zip": "contrabassoon_D4_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D4_15_fortissimo_normal.mp3",
+        "size": 23407,
+        "path_in_zip": "contrabassoon_D4_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D4_1_fortissimo_normal.mp3",
+        "size": 20586,
+        "path_in_zip": "contrabassoon_D4_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_D4_long_forte_major-trill.mp3",
+        "size": 52558,
+        "path_in_zip": "contrabassoon_D4_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_D4_long_forte_minor-trill.mp3",
+        "size": 38451,
+        "path_in_zip": "contrabassoon_D4_long_forte_minor-trill.mp3"
+      }
+    ],
+    "E1": [
+      {
+        "file": "contrabassoon_E1_025_forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_E1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_025_fortissimo_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_E1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_025_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_E1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_025_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_E1_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_05_forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_E1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_05_fortissimo_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_E1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_05_mezzo-forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_E1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_05_piano_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_E1_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_15_forte_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_E1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_15_fortissimo_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_E1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_15_mezzo-forte_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_E1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_15_piano_normal.mp3",
+        "size": 29361,
+        "path_in_zip": "contrabassoon_E1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_1_forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_E1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_1_fortissimo_normal.mp3",
+        "size": 20897,
+        "path_in_zip": "contrabassoon_E1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_1_mezzo-forte_normal.mp3",
+        "size": 21524,
+        "path_in_zip": "contrabassoon_E1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_1_piano_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "contrabassoon_E1_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_long_forte_major-trill.mp3",
+        "size": 45975,
+        "path_in_zip": "contrabassoon_E1_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_long_forte_minor-trill.mp3",
+        "size": 44094,
+        "path_in_zip": "contrabassoon_E1_long_forte_minor-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_very-long_cresc-decresc_normal.mp3",
+        "size": 182336,
+        "path_in_zip": "contrabassoon_E1_very-long_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_very-long_forte_normal.mp3",
+        "size": 122461,
+        "path_in_zip": "contrabassoon_E1_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E1_very-long_piano_normal.mp3",
+        "size": 314618,
+        "path_in_zip": "contrabassoon_E1_very-long_piano_normal.mp3"
+      }
+    ],
+    "E2": [
+      {
+        "file": "contrabassoon_E2_025_forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_E2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_025_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_E2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_025_mezzo-forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_E2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_025_piano_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_E2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_05_forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_E2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_05_fortissimo_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_E2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_05_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_E2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_05_piano_normal.mp3",
+        "size": 13060,
+        "path_in_zip": "contrabassoon_E2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_15_forte_normal.mp3",
+        "size": 24659,
+        "path_in_zip": "contrabassoon_E2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_15_fortissimo_normal.mp3",
+        "size": 28420,
+        "path_in_zip": "contrabassoon_E2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_15_mezzo-forte_normal.mp3",
+        "size": 25913,
+        "path_in_zip": "contrabassoon_E2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_15_piano_normal.mp3",
+        "size": 29361,
+        "path_in_zip": "contrabassoon_E2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_1_forte_fluttertonguing.mp3",
+        "size": 22466,
+        "path_in_zip": "contrabassoon_E2_1_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_1_forte_normal.mp3",
+        "size": 23718,
+        "path_in_zip": "contrabassoon_E2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_1_fortissimo_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_E2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_1_mezzo-forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_E2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_1_piano_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_E2_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E2_very-long_cresc-decresc_normal.mp3",
+        "size": 235310,
+        "path_in_zip": "contrabassoon_E2_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "E3": [
+      {
+        "file": "contrabassoon_E3_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_E3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_025_fortissimo_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_E3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_025_mezzo-forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_E3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_05_forte_normal.mp3",
+        "size": 11180,
+        "path_in_zip": "contrabassoon_E3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_05_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_E3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_05_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_E3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_15_forte_normal.mp3",
+        "size": 22151,
+        "path_in_zip": "contrabassoon_E3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_15_fortissimo_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_E3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_15_mezzo-forte_normal.mp3",
+        "size": 26226,
+        "path_in_zip": "contrabassoon_E3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_15_piano_normal.mp3",
+        "size": 31242,
+        "path_in_zip": "contrabassoon_E3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_1_forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_E3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_1_fortissimo_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_E3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_1_mezzo-forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_E3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_1_piano_normal.mp3",
+        "size": 25286,
+        "path_in_zip": "contrabassoon_E3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_long_forte_major-trill.mp3",
+        "size": 40021,
+        "path_in_zip": "contrabassoon_E3_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_E3_long_forte_minor-trill.mp3",
+        "size": 50992,
+        "path_in_zip": "contrabassoon_E3_long_forte_minor-trill.mp3"
+      }
+    ],
+    "F#1": [
+      {
+        "file": "contrabassoon_Fs1_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Fs1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_025_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Fs1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_025_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Fs1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_05_forte_normal.mp3",
+        "size": 12433,
+        "path_in_zip": "contrabassoon_Fs1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_05_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Fs1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_05_mezzo-forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_Fs1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_15_forte_normal.mp3",
+        "size": 24972,
+        "path_in_zip": "contrabassoon_Fs1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_15_fortissimo_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_Fs1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_15_mezzo-forte_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_Fs1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_15_piano_normal.mp3",
+        "size": 34376,
+        "path_in_zip": "contrabassoon_Fs1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_1_forte_normal.mp3",
+        "size": 17449,
+        "path_in_zip": "contrabassoon_Fs1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_1_fortissimo_normal.mp3",
+        "size": 21524,
+        "path_in_zip": "contrabassoon_Fs1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_1_mezzo-forte_normal.mp3",
+        "size": 19643,
+        "path_in_zip": "contrabassoon_Fs1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs1_1_piano_normal.mp3",
+        "size": 21211,
+        "path_in_zip": "contrabassoon_Fs1_1_piano_normal.mp3"
+      }
+    ],
+    "F#2": [
+      {
+        "file": "contrabassoon_Fs2_025_forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Fs2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_025_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Fs2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_025_mezzo-forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Fs2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_025_piano_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Fs2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_05_forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_Fs2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_05_fortissimo_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_Fs2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_05_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Fs2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_05_piano_normal.mp3",
+        "size": 14941,
+        "path_in_zip": "contrabassoon_Fs2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_15_forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_Fs2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_15_fortissimo_normal.mp3",
+        "size": 26540,
+        "path_in_zip": "contrabassoon_Fs2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_15_mezzo-forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_Fs2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_15_piano_normal.mp3",
+        "size": 28420,
+        "path_in_zip": "contrabassoon_Fs2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_1_forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_Fs2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_1_fortissimo_normal.mp3",
+        "size": 24659,
+        "path_in_zip": "contrabassoon_Fs2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_1_mezzo-forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_Fs2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_1_piano_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_Fs2_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_very-long_forte_normal.mp3",
+        "size": 184528,
+        "path_in_zip": "contrabassoon_Fs2_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs2_very-long_piano_normal.mp3",
+        "size": 378881,
+        "path_in_zip": "contrabassoon_Fs2_very-long_piano_normal.mp3"
+      }
+    ],
+    "F#3": [
+      {
+        "file": "contrabassoon_Fs3_025_forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Fs3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_025_fortissimo_normal.mp3",
+        "size": 9301,
+        "path_in_zip": "contrabassoon_Fs3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_025_mezzo-forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Fs3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_025_piano_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_Fs3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_05_forte_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_Fs3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_05_fortissimo_normal.mp3",
+        "size": 15570,
+        "path_in_zip": "contrabassoon_Fs3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_05_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Fs3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_05_piano_normal.mp3",
+        "size": 12120,
+        "path_in_zip": "contrabassoon_Fs3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_15_forte_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "contrabassoon_Fs3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_15_fortissimo_normal.mp3",
+        "size": 28109,
+        "path_in_zip": "contrabassoon_Fs3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_15_mezzo-forte_normal.mp3",
+        "size": 28420,
+        "path_in_zip": "contrabassoon_Fs3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_15_piano_normal.mp3",
+        "size": 33436,
+        "path_in_zip": "contrabassoon_Fs3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_1_forte_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_Fs3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_1_fortissimo_normal.mp3",
+        "size": 21840,
+        "path_in_zip": "contrabassoon_Fs3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_1_mezzo-forte_normal.mp3",
+        "size": 21524,
+        "path_in_zip": "contrabassoon_Fs3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Fs3_1_piano_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_Fs3_1_piano_normal.mp3"
+      }
+    ],
+    "F1": [
+      {
+        "file": "contrabassoon_F1_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_F1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_025_fortissimo_normal.mp3",
+        "size": 8045,
+        "path_in_zip": "contrabassoon_F1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_025_mezzo-forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_F1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_025_piano_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_F1_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_05_forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_F1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_05_fortissimo_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_F1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_05_mezzo-forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_F1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_05_piano_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_F1_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_15_forte_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_F1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_15_fortissimo_normal.mp3",
+        "size": 29047,
+        "path_in_zip": "contrabassoon_F1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_15_mezzo-forte_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_F1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_15_piano_normal.mp3",
+        "size": 33122,
+        "path_in_zip": "contrabassoon_F1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_1_forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_F1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_1_fortissimo_normal.mp3",
+        "size": 21211,
+        "path_in_zip": "contrabassoon_F1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_1_mezzo-forte_normal.mp3",
+        "size": 19957,
+        "path_in_zip": "contrabassoon_F1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_1_piano_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "contrabassoon_F1_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_phrase_mezzo-forte_legato.mp3",
+        "size": 189546,
+        "path_in_zip": "contrabassoon_F1_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 185157,
+        "path_in_zip": "contrabassoon_F1_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 160080,
+        "path_in_zip": "contrabassoon_F1_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_phrase_mezzo-forte_staccato.mp3",
+        "size": 173872,
+        "path_in_zip": "contrabassoon_F1_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_phrase_mezzo-forte_tenuto.mp3",
+        "size": 193934,
+        "path_in_zip": "contrabassoon_F1_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "contrabassoon_F1_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 218071,
+        "path_in_zip": "contrabassoon_F1_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "F2": [
+      {
+        "file": "contrabassoon_F2_025_forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_F2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_025_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_F2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_025_mezzo-forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_F2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_025_piano_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_F2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_05_forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_F2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_05_fortissimo_normal.mp3",
+        "size": 11807,
+        "path_in_zip": "contrabassoon_F2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_05_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_F2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_05_piano_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "contrabassoon_F2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_15_forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_F2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_15_fortissimo_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_F2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_15_mezzo-forte_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_F2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_15_piano_normal.mp3",
+        "size": 30928,
+        "path_in_zip": "contrabassoon_F2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_1_forte_fluttertonguing.mp3",
+        "size": 45350,
+        "path_in_zip": "contrabassoon_F2_1_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_1_forte_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_F2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_1_fortissimo_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_F2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_1_mezzo-forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_F2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_1_piano_normal.mp3",
+        "size": 18076,
+        "path_in_zip": "contrabassoon_F2_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_long_forte_tremolo.mp3",
+        "size": 67604,
+        "path_in_zip": "contrabassoon_F2_long_forte_tremolo.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_phrase_mezzo-forte_legato.mp3",
+        "size": 197382,
+        "path_in_zip": "contrabassoon_F2_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 155064,
+        "path_in_zip": "contrabassoon_F2_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 155378,
+        "path_in_zip": "contrabassoon_F2_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_phrase_mezzo-forte_staccato.mp3",
+        "size": 178261,
+        "path_in_zip": "contrabassoon_F2_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_phrase_mezzo-forte_tenuto.mp3",
+        "size": 192994,
+        "path_in_zip": "contrabassoon_F2_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "contrabassoon_F2_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 206158,
+        "path_in_zip": "contrabassoon_F2_phrase_mezzo-forte_tongued-slur.mp3"
+      }
+    ],
+    "F3": [
+      {
+        "file": "contrabassoon_F3_025_forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_F3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_025_fortissimo_normal.mp3",
+        "size": 8360,
+        "path_in_zip": "contrabassoon_F3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_025_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_F3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_025_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_F3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_05_forte_normal.mp3",
+        "size": 11807,
+        "path_in_zip": "contrabassoon_F3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_05_fortissimo_normal.mp3",
+        "size": 14316,
+        "path_in_zip": "contrabassoon_F3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_05_mezzo-forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_F3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_05_piano_normal.mp3",
+        "size": 15568,
+        "path_in_zip": "contrabassoon_F3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_15_forte_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_F3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_15_fortissimo_normal.mp3",
+        "size": 26542,
+        "path_in_zip": "contrabassoon_F3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_15_mezzo-forte_normal.mp3",
+        "size": 27793,
+        "path_in_zip": "contrabassoon_F3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_15_piano_normal.mp3",
+        "size": 32809,
+        "path_in_zip": "contrabassoon_F3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_1_forte_normal.mp3",
+        "size": 24032,
+        "path_in_zip": "contrabassoon_F3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_1_fortissimo_normal.mp3",
+        "size": 20899,
+        "path_in_zip": "contrabassoon_F3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_1_mezzo-forte_normal.mp3",
+        "size": 21524,
+        "path_in_zip": "contrabassoon_F3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_1_piano_normal.mp3",
+        "size": 22151,
+        "path_in_zip": "contrabassoon_F3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_F3_long_forte_fluttertonguing.mp3",
+        "size": 35632,
+        "path_in_zip": "contrabassoon_F3_long_forte_fluttertonguing.mp3"
+      }
+    ],
+    "G#1": [
+      {
+        "file": "contrabassoon_Gs1_025_forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_Gs1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_025_fortissimo_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_Gs1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_025_mezzo-forte_normal.mp3",
+        "size": 8358,
+        "path_in_zip": "contrabassoon_Gs1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_025_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Gs1_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_05_forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Gs1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_05_fortissimo_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Gs1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_05_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Gs1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_05_piano_normal.mp3",
+        "size": 11807,
+        "path_in_zip": "contrabassoon_Gs1_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_15_forte_normal.mp3",
+        "size": 25286,
+        "path_in_zip": "contrabassoon_Gs1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_15_fortissimo_normal.mp3",
+        "size": 28734,
+        "path_in_zip": "contrabassoon_Gs1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_15_mezzo-forte_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_Gs1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_15_piano_normal.mp3",
+        "size": 31555,
+        "path_in_zip": "contrabassoon_Gs1_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_1_forte_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "contrabassoon_Gs1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_1_fortissimo_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "contrabassoon_Gs1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_1_mezzo-forte_normal.mp3",
+        "size": 18703,
+        "path_in_zip": "contrabassoon_Gs1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_1_piano_normal.mp3",
+        "size": 22151,
+        "path_in_zip": "contrabassoon_Gs1_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs1_long_forte_tremolo.mp3",
+        "size": 100832,
+        "path_in_zip": "contrabassoon_Gs1_long_forte_tremolo.mp3"
+      }
+    ],
+    "G#2": [
+      {
+        "file": "contrabassoon_Gs2_025_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Gs2_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_025_fortissimo_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "contrabassoon_Gs2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_025_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Gs2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_025_piano_normal.mp3",
+        "size": 12433,
+        "path_in_zip": "contrabassoon_Gs2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_05_forte_normal.mp3",
+        "size": 8985,
+        "path_in_zip": "contrabassoon_Gs2_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_05_fortissimo_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_Gs2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_05_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_Gs2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_05_piano_normal.mp3",
+        "size": 15882,
+        "path_in_zip": "contrabassoon_Gs2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_15_forte_normal.mp3",
+        "size": 28420,
+        "path_in_zip": "contrabassoon_Gs2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_15_fortissimo_normal.mp3",
+        "size": 28107,
+        "path_in_zip": "contrabassoon_Gs2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_15_mezzo-forte_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_Gs2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_15_piano_normal.mp3",
+        "size": 29047,
+        "path_in_zip": "contrabassoon_Gs2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_1_forte_fluttertonguing.mp3",
+        "size": 18078,
+        "path_in_zip": "contrabassoon_Gs2_1_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_1_forte_normal.mp3",
+        "size": 23405,
+        "path_in_zip": "contrabassoon_Gs2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_1_fortissimo_normal.mp3",
+        "size": 19643,
+        "path_in_zip": "contrabassoon_Gs2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_1_mezzo-forte_normal.mp3",
+        "size": 19330,
+        "path_in_zip": "contrabassoon_Gs2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_1_piano_normal.mp3",
+        "size": 27480,
+        "path_in_zip": "contrabassoon_Gs2_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs2_long_forte_fluttertonguing.mp3",
+        "size": 39394,
+        "path_in_zip": "contrabassoon_Gs2_long_forte_fluttertonguing.mp3"
+      }
+    ],
+    "G#3": [
+      {
+        "file": "contrabassoon_Gs3_025_forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_Gs3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_025_fortissimo_normal.mp3",
+        "size": 9614,
+        "path_in_zip": "contrabassoon_Gs3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_025_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_Gs3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_025_piano_normal.mp3",
+        "size": 11807,
+        "path_in_zip": "contrabassoon_Gs3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_05_forte_normal.mp3",
+        "size": 14001,
+        "path_in_zip": "contrabassoon_Gs3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_05_fortissimo_normal.mp3",
+        "size": 18078,
+        "path_in_zip": "contrabassoon_Gs3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_05_mezzo-forte_normal.mp3",
+        "size": 16195,
+        "path_in_zip": "contrabassoon_Gs3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_05_piano_normal.mp3",
+        "size": 11807,
+        "path_in_zip": "contrabassoon_Gs3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_15_forte_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_Gs3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_15_fortissimo_normal.mp3",
+        "size": 27169,
+        "path_in_zip": "contrabassoon_Gs3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_15_mezzo-forte_normal.mp3",
+        "size": 32496,
+        "path_in_zip": "contrabassoon_Gs3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_15_piano_normal.mp3",
+        "size": 34063,
+        "path_in_zip": "contrabassoon_Gs3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_1_forte_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_Gs3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_1_fortissimo_normal.mp3",
+        "size": 18078,
+        "path_in_zip": "contrabassoon_Gs3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_1_mezzo-forte_normal.mp3",
+        "size": 26853,
+        "path_in_zip": "contrabassoon_Gs3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_1_piano_normal.mp3",
+        "size": 23091,
+        "path_in_zip": "contrabassoon_Gs3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_long_forte_fluttertonguing.mp3",
+        "size": 45036,
+        "path_in_zip": "contrabassoon_Gs3_long_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_Gs3_long_forte_minor-trill.mp3",
+        "size": 48484,
+        "path_in_zip": "contrabassoon_Gs3_long_forte_minor-trill.mp3"
+      }
+    ],
+    "G1": [
+      {
+        "file": "contrabassoon_G1_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_G1_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_025_fortissimo_normal.mp3",
+        "size": 8045,
+        "path_in_zip": "contrabassoon_G1_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_025_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_G1_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_025_piano_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_G1_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_05_forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_G1_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_05_fortissimo_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_G1_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_05_mezzo-forte_normal.mp3",
+        "size": 9926,
+        "path_in_zip": "contrabassoon_G1_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_05_piano_normal.mp3",
+        "size": 12747,
+        "path_in_zip": "contrabassoon_G1_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_15_forte_normal.mp3",
+        "size": 25599,
+        "path_in_zip": "contrabassoon_G1_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_15_fortissimo_normal.mp3",
+        "size": 27167,
+        "path_in_zip": "contrabassoon_G1_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_15_mezzo-forte_normal.mp3",
+        "size": 28107,
+        "path_in_zip": "contrabassoon_G1_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_1_forte_normal.mp3",
+        "size": 18076,
+        "path_in_zip": "contrabassoon_G1_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_1_fortissimo_normal.mp3",
+        "size": 17449,
+        "path_in_zip": "contrabassoon_G1_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_1_mezzo-forte_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "contrabassoon_G1_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_1_piano_normal.mp3",
+        "size": 18076,
+        "path_in_zip": "contrabassoon_G1_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_long_forte_major-trill.mp3",
+        "size": 18705,
+        "path_in_zip": "contrabassoon_G1_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_long_forte_minor-trill.mp3",
+        "size": 40334,
+        "path_in_zip": "contrabassoon_G1_long_forte_minor-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_G1_very-long_cresc-decresc_normal.mp3",
+        "size": 181395,
+        "path_in_zip": "contrabassoon_G1_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "G2": [
+      {
+        "file": "contrabassoon_G2_025_fortissimo_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_G2_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_025_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_G2_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_025_piano_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_G2_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_05_fortissimo_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_G2_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_05_mezzo-forte_normal.mp3",
+        "size": 9612,
+        "path_in_zip": "contrabassoon_G2_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_05_piano_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_G2_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_15_forte_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_G2_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_15_fortissimo_normal.mp3",
+        "size": 26226,
+        "path_in_zip": "contrabassoon_G2_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_15_mezzo-forte_normal.mp3",
+        "size": 25913,
+        "path_in_zip": "contrabassoon_G2_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_15_piano_normal.mp3",
+        "size": 29047,
+        "path_in_zip": "contrabassoon_G2_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_1_forte_fluttertonguing.mp3",
+        "size": 22780,
+        "path_in_zip": "contrabassoon_G2_1_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_1_forte_normal.mp3",
+        "size": 21524,
+        "path_in_zip": "contrabassoon_G2_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_1_fortissimo_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "contrabassoon_G2_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_1_mezzo-forte_normal.mp3",
+        "size": 22778,
+        "path_in_zip": "contrabassoon_G2_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_1_piano_normal.mp3",
+        "size": 23718,
+        "path_in_zip": "contrabassoon_G2_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_phrase_mezzo-forte_legato.mp3",
+        "size": 192994,
+        "path_in_zip": "contrabassoon_G2_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 178261,
+        "path_in_zip": "contrabassoon_G2_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 167289,
+        "path_in_zip": "contrabassoon_G2_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_phrase_mezzo-forte_staccato.mp3",
+        "size": 179515,
+        "path_in_zip": "contrabassoon_G2_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_phrase_mezzo-forte_tenuto.mp3",
+        "size": 188290,
+        "path_in_zip": "contrabassoon_G2_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 212429,
+        "path_in_zip": "contrabassoon_G2_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "contrabassoon_G2_very-long_cresc-decresc_normal.mp3",
+        "size": 207411,
+        "path_in_zip": "contrabassoon_G2_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "G3": [
+      {
+        "file": "contrabassoon_G3_025_forte_normal.mp3",
+        "size": 8672,
+        "path_in_zip": "contrabassoon_G3_025_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_025_fortissimo_normal.mp3",
+        "size": 9301,
+        "path_in_zip": "contrabassoon_G3_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_025_mezzo-forte_normal.mp3",
+        "size": 9299,
+        "path_in_zip": "contrabassoon_G3_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_025_piano_normal.mp3",
+        "size": 10553,
+        "path_in_zip": "contrabassoon_G3_025_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_05_forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_G3_05_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_05_fortissimo_normal.mp3",
+        "size": 13060,
+        "path_in_zip": "contrabassoon_G3_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_05_mezzo-forte_normal.mp3",
+        "size": 10239,
+        "path_in_zip": "contrabassoon_G3_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_05_piano_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "contrabassoon_G3_05_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_15_forte_normal.mp3",
+        "size": 24972,
+        "path_in_zip": "contrabassoon_G3_15_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_15_fortissimo_normal.mp3",
+        "size": 28107,
+        "path_in_zip": "contrabassoon_G3_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_15_mezzo-forte_normal.mp3",
+        "size": 25286,
+        "path_in_zip": "contrabassoon_G3_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_15_piano_normal.mp3",
+        "size": 33749,
+        "path_in_zip": "contrabassoon_G3_15_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_1_forte_normal.mp3",
+        "size": 21838,
+        "path_in_zip": "contrabassoon_G3_1_forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_1_fortissimo_normal.mp3",
+        "size": 18078,
+        "path_in_zip": "contrabassoon_G3_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_1_mezzo-forte_normal.mp3",
+        "size": 19016,
+        "path_in_zip": "contrabassoon_G3_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_1_piano_normal.mp3",
+        "size": 24659,
+        "path_in_zip": "contrabassoon_G3_1_piano_normal.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_long_forte_fluttertonguing.mp3",
+        "size": 45350,
+        "path_in_zip": "contrabassoon_G3_long_forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_long_forte_major-trill.mp3",
+        "size": 45348,
+        "path_in_zip": "contrabassoon_G3_long_forte_major-trill.mp3"
+      },
+      {
+        "file": "contrabassoon_G3_long_forte_minor-trill.mp3",
+        "size": 41900,
+        "path_in_zip": "contrabassoon_G3_long_forte_minor-trill.mp3"
+      }
+    ]
+  }
+}

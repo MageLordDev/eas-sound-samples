@@ -1,0 +1,4482 @@
+{
+  "instrument": "flute",
+  "name": "flute",
+  "zip": "flute.zip",
+  "total_samples": 878,
+  "notes": {
+    "A#4": [
+      {
+        "file": "flute_As4_025_forte_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_As4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As4_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_As4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As4_025_mezzo-piano_normal.mp3",
+        "size": 7419,
+        "path_in_zip": "flute_As4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_As4_025_pianissimo_normal.mp3",
+        "size": 13375,
+        "path_in_zip": "flute_As4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As4_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_As4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As4_05_forte_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_As4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As4_05_mezzo-forte_normal.mp3",
+        "size": 13062,
+        "path_in_zip": "flute_As4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As4_05_mezzo-piano_normal.mp3",
+        "size": 10552,
+        "path_in_zip": "flute_As4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_As4_05_pianissimo_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_As4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As4_05_piano_normal.mp3",
+        "size": 12121,
+        "path_in_zip": "flute_As4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As4_15_forte_normal.mp3",
+        "size": 19331,
+        "path_in_zip": "flute_As4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As4_15_mezzo-forte_normal.mp3",
+        "size": 19959,
+        "path_in_zip": "flute_As4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As4_15_mezzo-forte_tremolo.mp3",
+        "size": 44093,
+        "path_in_zip": "flute_As4_15_mezzo-forte_tremolo.mp3"
+      },
+      {
+        "file": "flute_As4_15_mezzo-piano_normal.mp3",
+        "size": 19015,
+        "path_in_zip": "flute_As4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_As4_15_pianissimo_normal.mp3",
+        "size": 18704,
+        "path_in_zip": "flute_As4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As4_15_piano_normal.mp3",
+        "size": 20897,
+        "path_in_zip": "flute_As4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As4_1_forte_normal.mp3",
+        "size": 13373,
+        "path_in_zip": "flute_As4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As4_1_mezzo-forte_normal.mp3",
+        "size": 15257,
+        "path_in_zip": "flute_As4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As4_1_mezzo-piano_normal.mp3",
+        "size": 16823,
+        "path_in_zip": "flute_As4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_As4_1_pianissimo_normal.mp3",
+        "size": 13688,
+        "path_in_zip": "flute_As4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As4_1_piano_normal.mp3",
+        "size": 16822,
+        "path_in_zip": "flute_As4_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As4_long_mezzo-forte_tremolo.mp3",
+        "size": 65095,
+        "path_in_zip": "flute_As4_long_mezzo-forte_tremolo.mp3"
+      }
+    ],
+    "A#5": [
+      {
+        "file": "flute_As5_025_forte_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_As5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As5_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_As5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As5_025_mezzo-piano_normal.mp3",
+        "size": 7105,
+        "path_in_zip": "flute_As5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_As5_025_pianissimo_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_As5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As5_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_As5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As5_05_forte_normal.mp3",
+        "size": 10867,
+        "path_in_zip": "flute_As5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As5_05_mezzo-forte_normal.mp3",
+        "size": 11495,
+        "path_in_zip": "flute_As5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As5_05_mezzo-piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_As5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_As5_05_pianissimo_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_As5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As5_05_piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_As5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As5_15_forte_normal.mp3",
+        "size": 16823,
+        "path_in_zip": "flute_As5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As5_15_mezzo-forte_normal.mp3",
+        "size": 19332,
+        "path_in_zip": "flute_As5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As5_15_mezzo-piano_normal.mp3",
+        "size": 16823,
+        "path_in_zip": "flute_As5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_As5_15_pianissimo_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_As5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As5_15_piano_normal.mp3",
+        "size": 19644,
+        "path_in_zip": "flute_As5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As5_1_forte_normal.mp3",
+        "size": 15883,
+        "path_in_zip": "flute_As5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As5_1_mezzo-forte_normal.mp3",
+        "size": 14628,
+        "path_in_zip": "flute_As5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As5_1_mezzo-piano_normal.mp3",
+        "size": 13375,
+        "path_in_zip": "flute_As5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_As5_1_pianissimo_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_As5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As5_1_piano_normal.mp3",
+        "size": 14315,
+        "path_in_zip": "flute_As5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As5_long_piano_normal.mp3",
+        "size": 56320,
+        "path_in_zip": "flute_As5_long_piano_normal.mp3"
+      }
+    ],
+    "A#6": [
+      {
+        "file": "flute_As6_025_forte_normal.mp3",
+        "size": 20272,
+        "path_in_zip": "flute_As6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As6_025_mezzo-forte_normal.mp3",
+        "size": 5537,
+        "path_in_zip": "flute_As6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As6_025_pianissimo_normal.mp3",
+        "size": 11494,
+        "path_in_zip": "flute_As6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As6_025_piano_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_As6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As6_05_forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_As6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As6_05_mezzo-forte_normal.mp3",
+        "size": 12435,
+        "path_in_zip": "flute_As6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As6_05_pianissimo_normal.mp3",
+        "size": 12434,
+        "path_in_zip": "flute_As6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As6_05_piano_normal.mp3",
+        "size": 10238,
+        "path_in_zip": "flute_As6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As6_15_forte_normal.mp3",
+        "size": 20586,
+        "path_in_zip": "flute_As6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As6_15_mezzo-forte_normal.mp3",
+        "size": 18391,
+        "path_in_zip": "flute_As6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As6_15_pianissimo_normal.mp3",
+        "size": 15883,
+        "path_in_zip": "flute_As6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As6_15_piano_normal.mp3",
+        "size": 17448,
+        "path_in_zip": "flute_As6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_As6_1_forte_normal.mp3",
+        "size": 14942,
+        "path_in_zip": "flute_As6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_As6_1_mezzo-forte_normal.mp3",
+        "size": 16195,
+        "path_in_zip": "flute_As6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_As6_1_pianissimo_normal.mp3",
+        "size": 17763,
+        "path_in_zip": "flute_As6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_As6_1_piano_normal.mp3",
+        "size": 14627,
+        "path_in_zip": "flute_As6_1_piano_normal.mp3"
+      }
+    ],
+    "A4": [
+      {
+        "file": "flute_A4_025_forte_normal.mp3",
+        "size": 6477,
+        "path_in_zip": "flute_A4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A4_025_mezzo-forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_A4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A4_025_mezzo-piano_normal.mp3",
+        "size": 7730,
+        "path_in_zip": "flute_A4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_A4_025_pianissimo_normal.mp3",
+        "size": 5223,
+        "path_in_zip": "flute_A4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A4_025_piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_A4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A4_05_forte_normal.mp3",
+        "size": 11806,
+        "path_in_zip": "flute_A4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A4_05_mezzo-forte_normal.mp3",
+        "size": 12122,
+        "path_in_zip": "flute_A4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A4_05_mezzo-piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_A4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_A4_05_pianissimo_normal.mp3",
+        "size": 11492,
+        "path_in_zip": "flute_A4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A4_05_piano_normal.mp3",
+        "size": 12121,
+        "path_in_zip": "flute_A4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A4_15_forte_normal.mp3",
+        "size": 17137,
+        "path_in_zip": "flute_A4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A4_15_mezzo-forte_normal.mp3",
+        "size": 20272,
+        "path_in_zip": "flute_A4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A4_15_mezzo-piano_normal.mp3",
+        "size": 18704,
+        "path_in_zip": "flute_A4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_A4_15_pianissimo_normal.mp3",
+        "size": 19958,
+        "path_in_zip": "flute_A4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A4_15_piano_normal.mp3",
+        "size": 19643,
+        "path_in_zip": "flute_A4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A4_1_forte_normal.mp3",
+        "size": 14940,
+        "path_in_zip": "flute_A4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A4_1_mezzo-forte_normal.mp3",
+        "size": 15884,
+        "path_in_zip": "flute_A4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A4_1_mezzo-piano_normal.mp3",
+        "size": 14942,
+        "path_in_zip": "flute_A4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_A4_1_pianissimo_normal.mp3",
+        "size": 12746,
+        "path_in_zip": "flute_A4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A4_1_piano_normal.mp3",
+        "size": 15884,
+        "path_in_zip": "flute_A4_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A4_long_mezzo-forte_major-trill.mp3",
+        "size": 41901,
+        "path_in_zip": "flute_A4_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_A4_long_mezzo-forte_minor-trill.mp3",
+        "size": 43781,
+        "path_in_zip": "flute_A4_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_A4_phrase_mezzo-forte_normal.mp3",
+        "size": 100202,
+        "path_in_zip": "flute_A4_phrase_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A4_very-long_cresc-decresc_normal.mp3",
+        "size": 203338,
+        "path_in_zip": "flute_A4_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "A5": [
+      {
+        "file": "flute_A5_025_forte_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_A5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A5_025_mezzo-forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_A5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A5_025_mezzo-piano_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_A5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_A5_025_pianissimo_normal.mp3",
+        "size": 4909,
+        "path_in_zip": "flute_A5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A5_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_A5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A5_05_forte_normal.mp3",
+        "size": 12119,
+        "path_in_zip": "flute_A5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A5_05_mezzo-forte_normal.mp3",
+        "size": 12435,
+        "path_in_zip": "flute_A5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A5_05_mezzo-piano_normal.mp3",
+        "size": 9927,
+        "path_in_zip": "flute_A5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_A5_05_pianissimo_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_A5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A5_05_piano_normal.mp3",
+        "size": 11808,
+        "path_in_zip": "flute_A5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A5_15_forte_normal.mp3",
+        "size": 17763,
+        "path_in_zip": "flute_A5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A5_15_mezzo-forte_normal.mp3",
+        "size": 19645,
+        "path_in_zip": "flute_A5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A5_15_mezzo-piano_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_A5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_A5_15_pianissimo_normal.mp3",
+        "size": 18075,
+        "path_in_zip": "flute_A5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A5_15_piano_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_A5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A5_1_forte_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_A5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A5_1_mezzo-forte_normal.mp3",
+        "size": 14941,
+        "path_in_zip": "flute_A5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A5_1_mezzo-piano_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_A5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_A5_1_pianissimo_normal.mp3",
+        "size": 15569,
+        "path_in_zip": "flute_A5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A5_1_piano_normal.mp3",
+        "size": 14942,
+        "path_in_zip": "flute_A5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A5_long_mezzo-forte_major-trill.mp3",
+        "size": 40958,
+        "path_in_zip": "flute_A5_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_A5_long_mezzo-forte_minor-trill.mp3",
+        "size": 45349,
+        "path_in_zip": "flute_A5_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_A5_long_piano_normal.mp3",
+        "size": 56320,
+        "path_in_zip": "flute_A5_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A5_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 94561,
+        "path_in_zip": "flute_A5_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "flute_A5_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 136566,
+        "path_in_zip": "flute_A5_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "flute_A5_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 98010,
+        "path_in_zip": "flute_A5_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "flute_A5_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 175123,
+        "path_in_zip": "flute_A5_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "flute_A5_phrase_mezzo-forte_staccato.mp3",
+        "size": 176377,
+        "path_in_zip": "flute_A5_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "flute_A5_phrase_mezzo-forte_tenuto.mp3",
+        "size": 96756,
+        "path_in_zip": "flute_A5_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "flute_A5_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 103654,
+        "path_in_zip": "flute_A5_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "flute_A5_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 99890,
+        "path_in_zip": "flute_A5_phrase_mezzo-forte_triple-tonguing.mp3"
+      },
+      {
+        "file": "flute_A5_very-long_cresc-decresc_normal.mp3",
+        "size": 135313,
+        "path_in_zip": "flute_A5_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "A6": [
+      {
+        "file": "flute_A6_025_forte_normal.mp3",
+        "size": 7418,
+        "path_in_zip": "flute_A6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A6_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_A6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A6_025_pianissimo_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_A6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A6_025_piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_A6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A6_05_forte_normal.mp3",
+        "size": 12749,
+        "path_in_zip": "flute_A6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A6_05_mezzo-forte_normal.mp3",
+        "size": 12122,
+        "path_in_zip": "flute_A6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A6_05_pianissimo_normal.mp3",
+        "size": 12121,
+        "path_in_zip": "flute_A6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A6_05_piano_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_A6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A6_15_forte_normal.mp3",
+        "size": 18077,
+        "path_in_zip": "flute_A6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A6_15_mezzo-forte_normal.mp3",
+        "size": 21838,
+        "path_in_zip": "flute_A6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A6_15_pianissimo_normal.mp3",
+        "size": 16510,
+        "path_in_zip": "flute_A6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A6_15_piano_normal.mp3",
+        "size": 17135,
+        "path_in_zip": "flute_A6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A6_1_forte_normal.mp3",
+        "size": 15884,
+        "path_in_zip": "flute_A6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_A6_1_fortissimo_minor-trill.mp3",
+        "size": 27168,
+        "path_in_zip": "flute_A6_1_fortissimo_minor-trill.mp3"
+      },
+      {
+        "file": "flute_A6_1_mezzo-forte_normal.mp3",
+        "size": 15570,
+        "path_in_zip": "flute_A6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_A6_1_pianissimo_normal.mp3",
+        "size": 16194,
+        "path_in_zip": "flute_A6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_A6_1_piano_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_A6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A6_long_fortissimo_major-trill.mp3",
+        "size": 35318,
+        "path_in_zip": "flute_A6_long_fortissimo_major-trill.mp3"
+      },
+      {
+        "file": "flute_A6_long_mezzo-forte_minor-trill.mp3",
+        "size": 46601,
+        "path_in_zip": "flute_A6_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_A6_long_piano_normal.mp3",
+        "size": 33748,
+        "path_in_zip": "flute_A6_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_A6_very-long_cresc-decresc_normal.mp3",
+        "size": 142523,
+        "path_in_zip": "flute_A6_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "B4": [
+      {
+        "file": "flute_B4_025_forte_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_B4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B4_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_B4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B4_025_mezzo-piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_B4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_B4_025_pianissimo_normal.mp3",
+        "size": 6792,
+        "path_in_zip": "flute_B4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B4_025_piano_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_B4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B4_05_forte_normal.mp3",
+        "size": 11808,
+        "path_in_zip": "flute_B4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B4_05_mezzo-forte_normal.mp3",
+        "size": 12435,
+        "path_in_zip": "flute_B4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B4_05_mezzo-piano_normal.mp3",
+        "size": 11806,
+        "path_in_zip": "flute_B4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_B4_05_pianissimo_normal.mp3",
+        "size": 13373,
+        "path_in_zip": "flute_B4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B4_05_piano_normal.mp3",
+        "size": 12121,
+        "path_in_zip": "flute_B4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B4_15_forte_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_B4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B4_15_mezzo-forte_normal.mp3",
+        "size": 19332,
+        "path_in_zip": "flute_B4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B4_15_mezzo-piano_normal.mp3",
+        "size": 20269,
+        "path_in_zip": "flute_B4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_B4_15_pianissimo_normal.mp3",
+        "size": 19958,
+        "path_in_zip": "flute_B4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B4_15_piano_normal.mp3",
+        "size": 20586,
+        "path_in_zip": "flute_B4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B4_1_forte_normal.mp3",
+        "size": 14627,
+        "path_in_zip": "flute_B4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B4_1_mezzo-forte_normal.mp3",
+        "size": 16197,
+        "path_in_zip": "flute_B4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B4_1_mezzo-piano_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_B4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_B4_1_pianissimo_normal.mp3",
+        "size": 15254,
+        "path_in_zip": "flute_B4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B4_1_piano_normal.mp3",
+        "size": 15883,
+        "path_in_zip": "flute_B4_1_piano_normal.mp3"
+      }
+    ],
+    "B5": [
+      {
+        "file": "flute_B5_025_forte_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_B5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B5_025_mezzo-forte_normal.mp3",
+        "size": 6166,
+        "path_in_zip": "flute_B5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B5_025_mezzo-piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_B5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_B5_025_pianissimo_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_B5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B5_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_B5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B5_05_forte_normal.mp3",
+        "size": 9613,
+        "path_in_zip": "flute_B5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B5_05_mezzo-forte_normal.mp3",
+        "size": 10868,
+        "path_in_zip": "flute_B5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B5_05_mezzo-piano_normal.mp3",
+        "size": 7105,
+        "path_in_zip": "flute_B5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_B5_05_pianissimo_normal.mp3",
+        "size": 15883,
+        "path_in_zip": "flute_B5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B5_05_piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_B5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B5_15_forte_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_B5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B5_15_mezzo-forte_normal.mp3",
+        "size": 19013,
+        "path_in_zip": "flute_B5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B5_15_mezzo-piano_normal.mp3",
+        "size": 18077,
+        "path_in_zip": "flute_B5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_B5_15_piano_normal.mp3",
+        "size": 15569,
+        "path_in_zip": "flute_B5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B5_1_forte_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_B5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B5_1_mezzo-forte_normal.mp3",
+        "size": 15884,
+        "path_in_zip": "flute_B5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B5_1_mezzo-piano_normal.mp3",
+        "size": 14315,
+        "path_in_zip": "flute_B5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_B5_1_pianissimo_normal.mp3",
+        "size": 19331,
+        "path_in_zip": "flute_B5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B5_1_piano_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_B5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B5_long_piano_normal.mp3",
+        "size": 56318,
+        "path_in_zip": "flute_B5_long_piano_normal.mp3"
+      }
+    ],
+    "B6": [
+      {
+        "file": "flute_B6_025_forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_B6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B6_025_mezzo-forte_normal.mp3",
+        "size": 7731,
+        "path_in_zip": "flute_B6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B6_025_pianissimo_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_B6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B6_025_piano_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_B6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B6_05_forte_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_B6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B6_05_mezzo-forte_normal.mp3",
+        "size": 12122,
+        "path_in_zip": "flute_B6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B6_05_pianissimo_normal.mp3",
+        "size": 12121,
+        "path_in_zip": "flute_B6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B6_05_piano_normal.mp3",
+        "size": 8671,
+        "path_in_zip": "flute_B6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B6_15_forte_normal.mp3",
+        "size": 19957,
+        "path_in_zip": "flute_B6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B6_15_mezzo-forte_normal.mp3",
+        "size": 19955,
+        "path_in_zip": "flute_B6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B6_15_pianissimo_normal.mp3",
+        "size": 18704,
+        "path_in_zip": "flute_B6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B6_15_piano_normal.mp3",
+        "size": 17761,
+        "path_in_zip": "flute_B6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B6_1_forte_normal.mp3",
+        "size": 13062,
+        "path_in_zip": "flute_B6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_B6_1_mezzo-forte_normal.mp3",
+        "size": 13060,
+        "path_in_zip": "flute_B6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_B6_1_pianissimo_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_B6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_B6_1_piano_normal.mp3",
+        "size": 14313,
+        "path_in_zip": "flute_B6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_B6_long_fortissimo_minor-trill.mp3",
+        "size": 41901,
+        "path_in_zip": "flute_B6_long_fortissimo_minor-trill.mp3"
+      }
+    ],
+    "C#4": [
+      {
+        "file": "flute_Cs4_025_forte_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_Cs4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_Cs4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_025_mezzo-piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Cs4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_025_pianissimo_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_Cs4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_025_piano_normal.mp3",
+        "size": 5851,
+        "path_in_zip": "flute_Cs4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_05_forte_normal.mp3",
+        "size": 9927,
+        "path_in_zip": "flute_Cs4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_05_mezzo-forte_normal.mp3",
+        "size": 11807,
+        "path_in_zip": "flute_Cs4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_05_mezzo-piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_Cs4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_05_pianissimo_normal.mp3",
+        "size": 17137,
+        "path_in_zip": "flute_Cs4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_05_piano_normal.mp3",
+        "size": 13062,
+        "path_in_zip": "flute_Cs4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_15_forte_normal.mp3",
+        "size": 17450,
+        "path_in_zip": "flute_Cs4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_15_mezzo-forte_normal.mp3",
+        "size": 18391,
+        "path_in_zip": "flute_Cs4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_15_mezzo-piano_normal.mp3",
+        "size": 19331,
+        "path_in_zip": "flute_Cs4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_15_piano_normal.mp3",
+        "size": 22466,
+        "path_in_zip": "flute_Cs4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_1_forte_normal.mp3",
+        "size": 16196,
+        "path_in_zip": "flute_Cs4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_1_mezzo-forte_normal.mp3",
+        "size": 14630,
+        "path_in_zip": "flute_Cs4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_1_mezzo-piano_normal.mp3",
+        "size": 14313,
+        "path_in_zip": "flute_Cs4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_1_pianissimo_normal.mp3",
+        "size": 21525,
+        "path_in_zip": "flute_Cs4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs4_1_piano_normal.mp3",
+        "size": 16822,
+        "path_in_zip": "flute_Cs4_1_piano_normal.mp3"
+      }
+    ],
+    "C#5": [
+      {
+        "file": "flute_Cs5_025_forte_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_Cs5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_025_mezzo-forte_normal.mp3",
+        "size": 6793,
+        "path_in_zip": "flute_Cs5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_025_mezzo-piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Cs5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_025_pianissimo_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Cs5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_025_piano_normal.mp3",
+        "size": 6791,
+        "path_in_zip": "flute_Cs5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_05_forte_normal.mp3",
+        "size": 11808,
+        "path_in_zip": "flute_Cs5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_05_mezzo-forte_normal.mp3",
+        "size": 12122,
+        "path_in_zip": "flute_Cs5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_05_mezzo-piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_Cs5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_05_pianissimo_normal.mp3",
+        "size": 11808,
+        "path_in_zip": "flute_Cs5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_05_piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_Cs5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_15_forte_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_Cs5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_15_mezzo-forte_normal.mp3",
+        "size": 19332,
+        "path_in_zip": "flute_Cs5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_15_mezzo-piano_normal.mp3",
+        "size": 16823,
+        "path_in_zip": "flute_Cs5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_15_pianissimo_normal.mp3",
+        "size": 15569,
+        "path_in_zip": "flute_Cs5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_15_piano_normal.mp3",
+        "size": 22151,
+        "path_in_zip": "flute_Cs5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_1_forte_normal.mp3",
+        "size": 14627,
+        "path_in_zip": "flute_Cs5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_1_mezzo-forte_normal.mp3",
+        "size": 15884,
+        "path_in_zip": "flute_Cs5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_1_mezzo-piano_normal.mp3",
+        "size": 13375,
+        "path_in_zip": "flute_Cs5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_1_pianissimo_normal.mp3",
+        "size": 13375,
+        "path_in_zip": "flute_Cs5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_1_piano_normal.mp3",
+        "size": 16195,
+        "path_in_zip": "flute_Cs5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs5_long_piano_normal.mp3",
+        "size": 47230,
+        "path_in_zip": "flute_Cs5_long_piano_normal.mp3"
+      }
+    ],
+    "C#6": [
+      {
+        "file": "flute_Cs6_025_forte_normal.mp3",
+        "size": 20899,
+        "path_in_zip": "flute_Cs6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_025_mezzo-forte_normal.mp3",
+        "size": 5537,
+        "path_in_zip": "flute_Cs6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_025_mezzo-piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Cs6_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_025_pianissimo_normal.mp3",
+        "size": 14940,
+        "path_in_zip": "flute_Cs6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Cs6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_05_forte_normal.mp3",
+        "size": 9925,
+        "path_in_zip": "flute_Cs6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_05_mezzo-forte_normal.mp3",
+        "size": 11491,
+        "path_in_zip": "flute_Cs6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_05_mezzo-piano_normal.mp3",
+        "size": 10867,
+        "path_in_zip": "flute_Cs6_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_05_pianissimo_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_Cs6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_05_piano_normal.mp3",
+        "size": 10867,
+        "path_in_zip": "flute_Cs6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_15_forte_normal.mp3",
+        "size": 19956,
+        "path_in_zip": "flute_Cs6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_15_mezzo-forte_normal.mp3",
+        "size": 20586,
+        "path_in_zip": "flute_Cs6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_15_piano_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_Cs6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_1_forte_normal.mp3",
+        "size": 13686,
+        "path_in_zip": "flute_Cs6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_1_mezzo-forte_normal.mp3",
+        "size": 16511,
+        "path_in_zip": "flute_Cs6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_1_mezzo-piano_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_Cs6_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_1_pianissimo_normal.mp3",
+        "size": 21212,
+        "path_in_zip": "flute_Cs6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_1_piano_normal.mp3",
+        "size": 14942,
+        "path_in_zip": "flute_Cs6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_long_piano_normal.mp3",
+        "size": 57572,
+        "path_in_zip": "flute_Cs6_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs6_phrase_mezzo-forte_tremolo.mp3",
+        "size": 64155,
+        "path_in_zip": "flute_Cs6_phrase_mezzo-forte_tremolo.mp3"
+      }
+    ],
+    "C#7": [
+      {
+        "file": "flute_Cs7_025_forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_Cs7_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_025_mezzo-forte_normal.mp3",
+        "size": 5535,
+        "path_in_zip": "flute_Cs7_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_025_pianissimo_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_Cs7_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_025_piano_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_Cs7_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_05_forte_normal.mp3",
+        "size": 10868,
+        "path_in_zip": "flute_Cs7_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_05_mezzo-forte_normal.mp3",
+        "size": 9297,
+        "path_in_zip": "flute_Cs7_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_05_pianissimo_normal.mp3",
+        "size": 10552,
+        "path_in_zip": "flute_Cs7_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_05_piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_Cs7_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_15_forte_normal.mp3",
+        "size": 17451,
+        "path_in_zip": "flute_Cs7_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_15_mezzo-forte_normal.mp3",
+        "size": 17136,
+        "path_in_zip": "flute_Cs7_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_15_pianissimo_normal.mp3",
+        "size": 19331,
+        "path_in_zip": "flute_Cs7_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_15_piano_normal.mp3",
+        "size": 15569,
+        "path_in_zip": "flute_Cs7_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_1_forte_normal.mp3",
+        "size": 14630,
+        "path_in_zip": "flute_Cs7_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_1_fortissimo_major-trill.mp3",
+        "size": 12748,
+        "path_in_zip": "flute_Cs7_1_fortissimo_major-trill.mp3"
+      },
+      {
+        "file": "flute_Cs7_1_mezzo-forte_normal.mp3",
+        "size": 13060,
+        "path_in_zip": "flute_Cs7_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_1_pianissimo_normal.mp3",
+        "size": 14627,
+        "path_in_zip": "flute_Cs7_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Cs7_1_piano_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_Cs7_1_piano_normal.mp3"
+      }
+    ],
+    "C4": [
+      {
+        "file": "flute_C4_025_forte_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_C4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C4_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_C4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C4_025_mezzo-piano_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_C4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C4_025_pianissimo_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_C4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C4_025_piano_normal.mp3",
+        "size": 6478,
+        "path_in_zip": "flute_C4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C4_05_forte_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_C4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C4_05_mezzo-forte_normal.mp3",
+        "size": 10868,
+        "path_in_zip": "flute_C4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C4_05_mezzo-piano_normal.mp3",
+        "size": 10867,
+        "path_in_zip": "flute_C4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C4_05_pianissimo_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_C4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C4_05_piano_normal.mp3",
+        "size": 11807,
+        "path_in_zip": "flute_C4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C4_15_forte_normal.mp3",
+        "size": 19644,
+        "path_in_zip": "flute_C4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C4_15_mezzo-forte_normal.mp3",
+        "size": 17451,
+        "path_in_zip": "flute_C4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C4_15_mezzo-piano_normal.mp3",
+        "size": 16510,
+        "path_in_zip": "flute_C4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C4_15_pianissimo_normal.mp3",
+        "size": 9300,
+        "path_in_zip": "flute_C4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C4_15_piano_normal.mp3",
+        "size": 19645,
+        "path_in_zip": "flute_C4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C4_1_forte_normal.mp3",
+        "size": 16510,
+        "path_in_zip": "flute_C4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C4_1_mezzo-forte_normal.mp3",
+        "size": 15884,
+        "path_in_zip": "flute_C4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C4_1_mezzo-piano_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_C4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C4_1_pianissimo_normal.mp3",
+        "size": 16196,
+        "path_in_zip": "flute_C4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C4_1_piano_normal.mp3",
+        "size": 17451,
+        "path_in_zip": "flute_C4_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C4_long_mezzo-forte_tremolo.mp3",
+        "size": 58514,
+        "path_in_zip": "flute_C4_long_mezzo-forte_tremolo.mp3"
+      },
+      {
+        "file": "flute_C4_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 82963,
+        "path_in_zip": "flute_C4_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "flute_C4_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 144405,
+        "path_in_zip": "flute_C4_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "flute_C4_phrase_mezzo-forte_legato.mp3",
+        "size": 89232,
+        "path_in_zip": "flute_C4_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "flute_C4_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 107727,
+        "path_in_zip": "flute_C4_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "flute_C4_phrase_mezzo-forte_staccato.mp3",
+        "size": 98323,
+        "path_in_zip": "flute_C4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "flute_C4_phrase_mezzo-forte_tenuto.mp3",
+        "size": 102712,
+        "path_in_zip": "flute_C4_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "flute_C4_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 107729,
+        "path_in_zip": "flute_C4_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "flute_C4_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 98325,
+        "path_in_zip": "flute_C4_phrase_mezzo-forte_triple-tonguing.mp3"
+      },
+      {
+        "file": "flute_C4_very-long_cresc-decresc_normal.mp3",
+        "size": 137195,
+        "path_in_zip": "flute_C4_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "C5": [
+      {
+        "file": "flute_C5_025_forte_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_C5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C5_025_mezzo-forte_normal.mp3",
+        "size": 7418,
+        "path_in_zip": "flute_C5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C5_025_mezzo-piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_C5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C5_025_pianissimo_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_C5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C5_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_C5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C5_05_forte_normal.mp3",
+        "size": 11808,
+        "path_in_zip": "flute_C5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C5_05_mezzo-forte_normal.mp3",
+        "size": 12122,
+        "path_in_zip": "flute_C5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C5_05_mezzo-piano_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_C5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C5_05_pianissimo_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_C5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C5_05_piano_normal.mp3",
+        "size": 12747,
+        "path_in_zip": "flute_C5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C5_15_forte_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_C5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C5_15_mezzo-forte_normal.mp3",
+        "size": 20272,
+        "path_in_zip": "flute_C5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C5_15_mezzo-piano_normal.mp3",
+        "size": 17450,
+        "path_in_zip": "flute_C5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C5_15_pianissimo_normal.mp3",
+        "size": 19958,
+        "path_in_zip": "flute_C5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C5_15_piano_normal.mp3",
+        "size": 20899,
+        "path_in_zip": "flute_C5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C5_1_forte_normal.mp3",
+        "size": 16508,
+        "path_in_zip": "flute_C5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C5_1_mezzo-forte_normal.mp3",
+        "size": 15257,
+        "path_in_zip": "flute_C5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C5_1_mezzo-piano_normal.mp3",
+        "size": 14942,
+        "path_in_zip": "flute_C5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C5_1_pianissimo_normal.mp3",
+        "size": 14627,
+        "path_in_zip": "flute_C5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C5_1_piano_normal.mp3",
+        "size": 16510,
+        "path_in_zip": "flute_C5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C5_long_mezzo-forte_major-trill.mp3",
+        "size": 36256,
+        "path_in_zip": "flute_C5_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_C5_long_mezzo-forte_minor-trill.mp3",
+        "size": 40020,
+        "path_in_zip": "flute_C5_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_C5_long_piano_normal.mp3",
+        "size": 38450,
+        "path_in_zip": "flute_C5_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C5_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 81082,
+        "path_in_zip": "flute_C5_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "flute_C5_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 166659,
+        "path_in_zip": "flute_C5_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "flute_C5_phrase_mezzo-forte_legato.mp3",
+        "size": 92367,
+        "path_in_zip": "flute_C5_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "flute_C5_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 103652,
+        "path_in_zip": "flute_C5_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "flute_C5_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 94248,
+        "path_in_zip": "flute_C5_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "flute_C5_phrase_mezzo-forte_staccato.mp3",
+        "size": 94248,
+        "path_in_zip": "flute_C5_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "flute_C5_phrase_mezzo-forte_tenuto.mp3",
+        "size": 100204,
+        "path_in_zip": "flute_C5_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "flute_C5_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 94250,
+        "path_in_zip": "flute_C5_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "flute_C5_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 99263,
+        "path_in_zip": "flute_C5_phrase_mezzo-forte_triple-tonguing.mp3"
+      },
+      {
+        "file": "flute_C5_very-long_cresc-decresc_normal.mp3",
+        "size": 203025,
+        "path_in_zip": "flute_C5_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "C6": [
+      {
+        "file": "flute_C6_025_forte_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_C6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C6_025_mezzo-forte_normal.mp3",
+        "size": 6793,
+        "path_in_zip": "flute_C6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C6_025_mezzo-piano_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_C6_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C6_025_pianissimo_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_C6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C6_025_piano_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_C6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C6_05_forte_normal.mp3",
+        "size": 10867,
+        "path_in_zip": "flute_C6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C6_05_mezzo-forte_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_C6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C6_05_mezzo-piano_normal.mp3",
+        "size": 9927,
+        "path_in_zip": "flute_C6_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C6_05_pianissimo_normal.mp3",
+        "size": 13373,
+        "path_in_zip": "flute_C6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C6_05_piano_normal.mp3",
+        "size": 15569,
+        "path_in_zip": "flute_C6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C6_15_forte_normal.mp3",
+        "size": 18704,
+        "path_in_zip": "flute_C6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C6_15_mezzo-forte_normal.mp3",
+        "size": 19645,
+        "path_in_zip": "flute_C6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C6_15_mezzo-piano_normal.mp3",
+        "size": 19958,
+        "path_in_zip": "flute_C6_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C6_1_forte_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_C6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C6_1_mezzo-forte_normal.mp3",
+        "size": 16197,
+        "path_in_zip": "flute_C6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C6_1_mezzo-piano_normal.mp3",
+        "size": 13375,
+        "path_in_zip": "flute_C6_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_C6_long_mezzo-forte_major-trill.mp3",
+        "size": 43152,
+        "path_in_zip": "flute_C6_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_C6_long_mezzo-forte_minor-trill.mp3",
+        "size": 50364,
+        "path_in_zip": "flute_C6_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_C6_long_piano_normal.mp3",
+        "size": 60709,
+        "path_in_zip": "flute_C6_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C6_very-long_cresc-decresc_normal.mp3",
+        "size": 157256,
+        "path_in_zip": "flute_C6_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "C7": [
+      {
+        "file": "flute_C7_025_forte_normal.mp3",
+        "size": 7104,
+        "path_in_zip": "flute_C7_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C7_025_mezzo-forte_normal.mp3",
+        "size": 5851,
+        "path_in_zip": "flute_C7_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C7_025_pianissimo_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_C7_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C7_025_piano_normal.mp3",
+        "size": 5223,
+        "path_in_zip": "flute_C7_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C7_05_forte_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_C7_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C7_05_mezzo-forte_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_C7_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C7_05_pianissimo_normal.mp3",
+        "size": 10238,
+        "path_in_zip": "flute_C7_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C7_05_piano_normal.mp3",
+        "size": 10865,
+        "path_in_zip": "flute_C7_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C7_15_forte_normal.mp3",
+        "size": 16196,
+        "path_in_zip": "flute_C7_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C7_15_mezzo-forte_normal.mp3",
+        "size": 19955,
+        "path_in_zip": "flute_C7_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C7_15_pianissimo_normal.mp3",
+        "size": 16194,
+        "path_in_zip": "flute_C7_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C7_15_piano_normal.mp3",
+        "size": 17135,
+        "path_in_zip": "flute_C7_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C7_1_forte_normal.mp3",
+        "size": 13061,
+        "path_in_zip": "flute_C7_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_C7_1_mezzo-forte_normal.mp3",
+        "size": 16824,
+        "path_in_zip": "flute_C7_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_C7_1_pianissimo_normal.mp3",
+        "size": 14940,
+        "path_in_zip": "flute_C7_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_C7_1_piano_normal.mp3",
+        "size": 13686,
+        "path_in_zip": "flute_C7_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_C7_very-long_cresc-decresc_normal.mp3",
+        "size": 168855,
+        "path_in_zip": "flute_C7_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "D#4": [
+      {
+        "file": "flute_Ds4_025_forte_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Ds4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_Ds4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_025_mezzo-piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_Ds4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_025_pianissimo_normal.mp3",
+        "size": 4911,
+        "path_in_zip": "flute_Ds4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_025_piano_normal.mp3",
+        "size": 6793,
+        "path_in_zip": "flute_Ds4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_05_forte_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_Ds4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_05_mezzo-forte_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "flute_Ds4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_05_mezzo-piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_Ds4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_05_pianissimo_normal.mp3",
+        "size": 7417,
+        "path_in_zip": "flute_Ds4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_05_piano_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "flute_Ds4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_15_forte_normal.mp3",
+        "size": 19329,
+        "path_in_zip": "flute_Ds4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_15_mezzo-forte_normal.mp3",
+        "size": 18389,
+        "path_in_zip": "flute_Ds4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_15_mezzo-piano_normal.mp3",
+        "size": 19644,
+        "path_in_zip": "flute_Ds4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_15_piano_normal.mp3",
+        "size": 19959,
+        "path_in_zip": "flute_Ds4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_1_forte_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_Ds4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_1_mezzo-forte_normal.mp3",
+        "size": 15255,
+        "path_in_zip": "flute_Ds4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_1_mezzo-piano_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_Ds4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_1_pianissimo_normal.mp3",
+        "size": 10552,
+        "path_in_zip": "flute_Ds4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_1_piano_normal.mp3",
+        "size": 16511,
+        "path_in_zip": "flute_Ds4_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds4_long_mezzo-forte_major-trill.mp3",
+        "size": 42526,
+        "path_in_zip": "flute_Ds4_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_Ds4_long_mezzo-forte_minor-trill.mp3",
+        "size": 47541,
+        "path_in_zip": "flute_Ds4_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_Ds4_very-long_cresc-decresc_normal.mp3",
+        "size": 124031,
+        "path_in_zip": "flute_Ds4_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "D#5": [
+      {
+        "file": "flute_Ds5_025_forte_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_Ds5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_Ds5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_025_mezzo-piano_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_Ds5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_025_pianissimo_normal.mp3",
+        "size": 7732,
+        "path_in_zip": "flute_Ds5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_025_piano_normal.mp3",
+        "size": 7104,
+        "path_in_zip": "flute_Ds5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_05_forte_normal.mp3",
+        "size": 10238,
+        "path_in_zip": "flute_Ds5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_05_mezzo-forte_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_Ds5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_05_mezzo-piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_Ds5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_05_pianissimo_normal.mp3",
+        "size": 11494,
+        "path_in_zip": "flute_Ds5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_05_piano_normal.mp3",
+        "size": 12435,
+        "path_in_zip": "flute_Ds5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_15_forte_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_Ds5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_15_mezzo-forte_normal.mp3",
+        "size": 19332,
+        "path_in_zip": "flute_Ds5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_15_mezzo-piano_normal.mp3",
+        "size": 18390,
+        "path_in_zip": "flute_Ds5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_15_pianissimo_normal.mp3",
+        "size": 19331,
+        "path_in_zip": "flute_Ds5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_15_piano_normal.mp3",
+        "size": 19645,
+        "path_in_zip": "flute_Ds5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_1_forte_normal.mp3",
+        "size": 13375,
+        "path_in_zip": "flute_Ds5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_1_mezzo-forte_normal.mp3",
+        "size": 15255,
+        "path_in_zip": "flute_Ds5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_1_mezzo-piano_normal.mp3",
+        "size": 14942,
+        "path_in_zip": "flute_Ds5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_1_pianissimo_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_Ds5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_1_piano_normal.mp3",
+        "size": 16509,
+        "path_in_zip": "flute_Ds5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_long_mezzo-forte_major-trill.mp3",
+        "size": 37199,
+        "path_in_zip": "flute_Ds5_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_Ds5_long_mezzo-forte_minor-trill.mp3",
+        "size": 40333,
+        "path_in_zip": "flute_Ds5_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_Ds5_long_mezzo-forte_tremolo.mp3",
+        "size": 50989,
+        "path_in_zip": "flute_Ds5_long_mezzo-forte_tremolo.mp3"
+      },
+      {
+        "file": "flute_Ds5_long_piano_normal.mp3",
+        "size": 36883,
+        "path_in_zip": "flute_Ds5_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds5_very-long_cresc-decresc_normal.mp3",
+        "size": 173243,
+        "path_in_zip": "flute_Ds5_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "D#6": [
+      {
+        "file": "flute_Ds6_025_forte_normal.mp3",
+        "size": 7730,
+        "path_in_zip": "flute_Ds6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_025_mezzo-forte_normal.mp3",
+        "size": 6478,
+        "path_in_zip": "flute_Ds6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_025_pianissimo_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_Ds6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Ds6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_05_forte_normal.mp3",
+        "size": 12435,
+        "path_in_zip": "flute_Ds6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_05_mezzo-forte_normal.mp3",
+        "size": 11180,
+        "path_in_zip": "flute_Ds6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_05_pianissimo_normal.mp3",
+        "size": 12434,
+        "path_in_zip": "flute_Ds6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_05_piano_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_Ds6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_15_forte_normal.mp3",
+        "size": 17761,
+        "path_in_zip": "flute_Ds6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_15_mezzo-forte_normal.mp3",
+        "size": 21213,
+        "path_in_zip": "flute_Ds6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_15_pianissimo_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_Ds6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_15_piano_normal.mp3",
+        "size": 17763,
+        "path_in_zip": "flute_Ds6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_1_forte_normal.mp3",
+        "size": 15884,
+        "path_in_zip": "flute_Ds6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_1_mezzo-forte_normal.mp3",
+        "size": 13687,
+        "path_in_zip": "flute_Ds6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_1_pianissimo_normal.mp3",
+        "size": 15567,
+        "path_in_zip": "flute_Ds6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_1_piano_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_Ds6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_long_mezzo-forte_major-trill.mp3",
+        "size": 42214,
+        "path_in_zip": "flute_Ds6_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_Ds6_long_mezzo-forte_minor-trill.mp3",
+        "size": 38766,
+        "path_in_zip": "flute_Ds6_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_Ds6_long_piano_normal.mp3",
+        "size": 39706,
+        "path_in_zip": "flute_Ds6_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds6_phrase_mezzo-forte_legato.mp3",
+        "size": 81084,
+        "path_in_zip": "flute_Ds6_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "flute_Ds6_very-long_cresc-decresc_normal.mp3",
+        "size": 216816,
+        "path_in_zip": "flute_Ds6_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "D#7": [
+      {
+        "file": "flute_Ds7_025_forte_normal.mp3",
+        "size": 12120,
+        "path_in_zip": "flute_Ds7_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds7_025_fortissimo_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_Ds7_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds7_025_piano_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_Ds7_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds7_05_forte_normal.mp3",
+        "size": 9613,
+        "path_in_zip": "flute_Ds7_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds7_05_fortissimo_normal.mp3",
+        "size": 7733,
+        "path_in_zip": "flute_Ds7_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Ds7_05_piano_normal.mp3",
+        "size": 9300,
+        "path_in_zip": "flute_Ds7_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds7_15_forte_normal.mp3",
+        "size": 13375,
+        "path_in_zip": "flute_Ds7_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds7_15_piano_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_Ds7_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Ds7_1_forte_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_Ds7_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Ds7_1_piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_Ds7_1_piano_normal.mp3"
+      }
+    ],
+    "D4": [
+      {
+        "file": "flute_D4_025_forte_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_D4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D4_025_mezzo-forte_normal.mp3",
+        "size": 7104,
+        "path_in_zip": "flute_D4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D4_025_mezzo-piano_normal.mp3",
+        "size": 6792,
+        "path_in_zip": "flute_D4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_D4_025_pianissimo_normal.mp3",
+        "size": 7419,
+        "path_in_zip": "flute_D4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D4_025_piano_normal.mp3",
+        "size": 6164,
+        "path_in_zip": "flute_D4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D4_05_forte_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_D4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D4_05_mezzo-forte_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_D4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D4_05_mezzo-piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_D4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_D4_05_pianissimo_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_D4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D4_05_piano_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "flute_D4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D4_15_forte_normal.mp3",
+        "size": 17763,
+        "path_in_zip": "flute_D4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D4_15_mezzo-forte_normal.mp3",
+        "size": 19018,
+        "path_in_zip": "flute_D4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D4_15_mezzo-piano_normal.mp3",
+        "size": 18077,
+        "path_in_zip": "flute_D4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_D4_15_piano_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "flute_D4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D4_1_forte_normal.mp3",
+        "size": 16823,
+        "path_in_zip": "flute_D4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D4_1_mezzo-forte_normal.mp3",
+        "size": 16197,
+        "path_in_zip": "flute_D4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D4_1_mezzo-piano_normal.mp3",
+        "size": 15883,
+        "path_in_zip": "flute_D4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_D4_1_pianissimo_normal.mp3",
+        "size": 16196,
+        "path_in_zip": "flute_D4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D4_1_piano_normal.mp3",
+        "size": 15568,
+        "path_in_zip": "flute_D4_1_piano_normal.mp3"
+      }
+    ],
+    "D5": [
+      {
+        "file": "flute_D5_025_forte_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_D5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D5_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_D5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D5_025_mezzo-piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_D5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_D5_025_pianissimo_normal.mp3",
+        "size": 4911,
+        "path_in_zip": "flute_D5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D5_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_D5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D5_05_forte_normal.mp3",
+        "size": 12121,
+        "path_in_zip": "flute_D5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D5_05_mezzo-forte_normal.mp3",
+        "size": 12435,
+        "path_in_zip": "flute_D5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D5_05_mezzo-piano_normal.mp3",
+        "size": 9927,
+        "path_in_zip": "flute_D5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_D5_05_pianissimo_normal.mp3",
+        "size": 11808,
+        "path_in_zip": "flute_D5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D5_05_piano_normal.mp3",
+        "size": 11495,
+        "path_in_zip": "flute_D5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D5_15_forte_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_D5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D5_15_mezzo-forte_normal.mp3",
+        "size": 19332,
+        "path_in_zip": "flute_D5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D5_15_mezzo-piano_normal.mp3",
+        "size": 17450,
+        "path_in_zip": "flute_D5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_D5_15_piano_normal.mp3",
+        "size": 20899,
+        "path_in_zip": "flute_D5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D5_1_forte_normal.mp3",
+        "size": 14000,
+        "path_in_zip": "flute_D5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D5_1_mezzo-forte_normal.mp3",
+        "size": 15568,
+        "path_in_zip": "flute_D5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D5_1_mezzo-piano_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_D5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_D5_1_pianissimo_normal.mp3",
+        "size": 13688,
+        "path_in_zip": "flute_D5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D5_1_piano_normal.mp3",
+        "size": 14942,
+        "path_in_zip": "flute_D5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D5_long_piano_normal.mp3",
+        "size": 48797,
+        "path_in_zip": "flute_D5_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D5_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 98010,
+        "path_in_zip": "flute_D5_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "flute_D5_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 137820,
+        "path_in_zip": "flute_D5_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "flute_D5_phrase_mezzo-forte_legato.mp3",
+        "size": 85473,
+        "path_in_zip": "flute_D5_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "flute_D5_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 89859,
+        "path_in_zip": "flute_D5_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "flute_D5_phrase_mezzo-forte_staccato.mp3",
+        "size": 101144,
+        "path_in_zip": "flute_D5_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "flute_D5_phrase_mezzo-forte_tenuto.mp3",
+        "size": 98010,
+        "path_in_zip": "flute_D5_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "flute_D5_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 103966,
+        "path_in_zip": "flute_D5_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "flute_D5_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 97383,
+        "path_in_zip": "flute_D5_phrase_mezzo-forte_triple-tonguing.mp3"
+      }
+    ],
+    "D6": [
+      {
+        "file": "flute_D6_025_forte_normal.mp3",
+        "size": 7733,
+        "path_in_zip": "flute_D6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D6_025_mezzo-forte_normal.mp3",
+        "size": 5849,
+        "path_in_zip": "flute_D6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D6_025_pianissimo_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_D6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D6_025_piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_D6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D6_05_forte_normal.mp3",
+        "size": 15570,
+        "path_in_zip": "flute_D6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D6_05_mezzo-forte_normal.mp3",
+        "size": 12122,
+        "path_in_zip": "flute_D6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D6_05_pianissimo_normal.mp3",
+        "size": 10867,
+        "path_in_zip": "flute_D6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D6_05_piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_D6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D6_15_forte_normal.mp3",
+        "size": 18388,
+        "path_in_zip": "flute_D6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D6_15_mezzo-forte_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "flute_D6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D6_15_pianissimo_normal.mp3",
+        "size": 21525,
+        "path_in_zip": "flute_D6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D6_15_piano_normal.mp3",
+        "size": 18077,
+        "path_in_zip": "flute_D6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D6_1_forte_normal.mp3",
+        "size": 15570,
+        "path_in_zip": "flute_D6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D6_1_mezzo-forte_normal.mp3",
+        "size": 13687,
+        "path_in_zip": "flute_D6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D6_1_pianissimo_normal.mp3",
+        "size": 16823,
+        "path_in_zip": "flute_D6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D6_1_piano_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_D6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D6_long_piano_normal.mp3",
+        "size": 40647,
+        "path_in_zip": "flute_D6_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D6_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 101458,
+        "path_in_zip": "flute_D6_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "flute_D6_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 144090,
+        "path_in_zip": "flute_D6_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "flute_D6_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 99577,
+        "path_in_zip": "flute_D6_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "flute_D6_phrase_mezzo-forte_staccato.mp3",
+        "size": 97696,
+        "path_in_zip": "flute_D6_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "flute_D6_phrase_mezzo-forte_tenuto.mp3",
+        "size": 95815,
+        "path_in_zip": "flute_D6_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "flute_D6_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 108043,
+        "path_in_zip": "flute_D6_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "flute_D6_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 122460,
+        "path_in_zip": "flute_D6_phrase_mezzo-forte_triple-tonguing.mp3"
+      }
+    ],
+    "D7": [
+      {
+        "file": "flute_D7_025_forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_D7_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D7_025_fortissimo_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_D7_025_fortissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D7_025_mezzo-forte_normal.mp3",
+        "size": 7418,
+        "path_in_zip": "flute_D7_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D7_025_piano_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_D7_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D7_05_forte_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_D7_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D7_05_fortissimo_normal.mp3",
+        "size": 11182,
+        "path_in_zip": "flute_D7_05_fortissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D7_05_mezzo-forte_normal.mp3",
+        "size": 11180,
+        "path_in_zip": "flute_D7_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D7_05_piano_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_D7_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D7_15_forte_normal.mp3",
+        "size": 15883,
+        "path_in_zip": "flute_D7_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D7_15_fortissimo_normal.mp3",
+        "size": 16197,
+        "path_in_zip": "flute_D7_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D7_15_mezzo-forte_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "flute_D7_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D7_15_piano_normal.mp3",
+        "size": 15569,
+        "path_in_zip": "flute_D7_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_D7_1_forte_normal.mp3",
+        "size": 11495,
+        "path_in_zip": "flute_D7_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_D7_1_fortissimo_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_D7_1_fortissimo_normal.mp3"
+      },
+      {
+        "file": "flute_D7_1_mezzo-forte_normal.mp3",
+        "size": 17449,
+        "path_in_zip": "flute_D7_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_D7_1_piano_normal.mp3",
+        "size": 12748,
+        "path_in_zip": "flute_D7_1_piano_normal.mp3"
+      }
+    ],
+    "E4": [
+      {
+        "file": "flute_E4_025_forte_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_E4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E4_025_mezzo-forte_normal.mp3",
+        "size": 7104,
+        "path_in_zip": "flute_E4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E4_025_mezzo-piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_E4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_E4_025_pianissimo_normal.mp3",
+        "size": 5536,
+        "path_in_zip": "flute_E4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E4_025_piano_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_E4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E4_05_forte_normal.mp3",
+        "size": 10552,
+        "path_in_zip": "flute_E4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E4_05_mezzo-forte_normal.mp3",
+        "size": 11180,
+        "path_in_zip": "flute_E4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E4_05_mezzo-piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_E4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_E4_05_pianissimo_normal.mp3",
+        "size": 11179,
+        "path_in_zip": "flute_E4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E4_05_piano_normal.mp3",
+        "size": 12435,
+        "path_in_zip": "flute_E4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E4_15_forte_normal.mp3",
+        "size": 19956,
+        "path_in_zip": "flute_E4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E4_15_mezzo-forte_normal.mp3",
+        "size": 20584,
+        "path_in_zip": "flute_E4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E4_15_mezzo-piano_normal.mp3",
+        "size": 18702,
+        "path_in_zip": "flute_E4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_E4_15_pianissimo_normal.mp3",
+        "size": 19015,
+        "path_in_zip": "flute_E4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E4_15_piano_normal.mp3",
+        "size": 23720,
+        "path_in_zip": "flute_E4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E4_1_forte_normal.mp3",
+        "size": 18388,
+        "path_in_zip": "flute_E4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E4_1_mezzo-forte_normal.mp3",
+        "size": 15568,
+        "path_in_zip": "flute_E4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E4_1_mezzo-piano_normal.mp3",
+        "size": 13688,
+        "path_in_zip": "flute_E4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_E4_1_pianissimo_normal.mp3",
+        "size": 14313,
+        "path_in_zip": "flute_E4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E4_1_piano_normal.mp3",
+        "size": 15253,
+        "path_in_zip": "flute_E4_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E4_very-long_cresc-decresc_normal.mp3",
+        "size": 124656,
+        "path_in_zip": "flute_E4_very-long_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "flute_E4_very-long_forte_normal.mp3",
+        "size": 147226,
+        "path_in_zip": "flute_E4_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E4_very-long_pianissimo_normal.mp3",
+        "size": 499566,
+        "path_in_zip": "flute_E4_very-long_pianissimo_normal.mp3"
+      }
+    ],
+    "E5": [
+      {
+        "file": "flute_E5_025_forte_normal.mp3",
+        "size": 7419,
+        "path_in_zip": "flute_E5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E5_025_mezzo-forte_normal.mp3",
+        "size": 6791,
+        "path_in_zip": "flute_E5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E5_025_mezzo-piano_normal.mp3",
+        "size": 7419,
+        "path_in_zip": "flute_E5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_E5_025_pianissimo_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_E5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E5_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_E5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E5_05_forte_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_E5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E5_05_mezzo-forte_normal.mp3",
+        "size": 12122,
+        "path_in_zip": "flute_E5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E5_05_mezzo-piano_normal.mp3",
+        "size": 11494,
+        "path_in_zip": "flute_E5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_E5_05_pianissimo_normal.mp3",
+        "size": 12748,
+        "path_in_zip": "flute_E5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E5_05_piano_normal.mp3",
+        "size": 12122,
+        "path_in_zip": "flute_E5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E5_15_forte_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_E5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E5_15_mezzo-forte_normal.mp3",
+        "size": 19018,
+        "path_in_zip": "flute_E5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E5_15_mezzo-piano_normal.mp3",
+        "size": 17137,
+        "path_in_zip": "flute_E5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_E5_15_piano_normal.mp3",
+        "size": 24345,
+        "path_in_zip": "flute_E5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E5_1_forte_normal.mp3",
+        "size": 14627,
+        "path_in_zip": "flute_E5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E5_1_mezzo-forte_normal.mp3",
+        "size": 15255,
+        "path_in_zip": "flute_E5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E5_1_mezzo-piano_normal.mp3",
+        "size": 16192,
+        "path_in_zip": "flute_E5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_E5_1_pianissimo_normal.mp3",
+        "size": 17137,
+        "path_in_zip": "flute_E5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E5_1_piano_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_E5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E5_long_piano_normal.mp3",
+        "size": 31556,
+        "path_in_zip": "flute_E5_long_piano_normal.mp3"
+      }
+    ],
+    "E6": [
+      {
+        "file": "flute_E6_025_forte_normal.mp3",
+        "size": 7733,
+        "path_in_zip": "flute_E6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E6_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_E6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E6_025_pianissimo_normal.mp3",
+        "size": 6477,
+        "path_in_zip": "flute_E6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E6_025_piano_normal.mp3",
+        "size": 7105,
+        "path_in_zip": "flute_E6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E6_05_forte_normal.mp3",
+        "size": 16195,
+        "path_in_zip": "flute_E6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E6_05_mezzo-forte_normal.mp3",
+        "size": 11805,
+        "path_in_zip": "flute_E6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E6_05_pianissimo_normal.mp3",
+        "size": 12748,
+        "path_in_zip": "flute_E6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E6_05_piano_normal.mp3",
+        "size": 10867,
+        "path_in_zip": "flute_E6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E6_15_forte_normal.mp3",
+        "size": 18702,
+        "path_in_zip": "flute_E6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E6_15_mezzo-forte_normal.mp3",
+        "size": 22149,
+        "path_in_zip": "flute_E6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E6_15_pianissimo_normal.mp3",
+        "size": 19958,
+        "path_in_zip": "flute_E6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E6_15_piano_normal.mp3",
+        "size": 16196,
+        "path_in_zip": "flute_E6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E6_1_forte_normal.mp3",
+        "size": 23718,
+        "path_in_zip": "flute_E6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E6_1_mezzo-forte_normal.mp3",
+        "size": 13374,
+        "path_in_zip": "flute_E6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_E6_1_pianissimo_normal.mp3",
+        "size": 17137,
+        "path_in_zip": "flute_E6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_E6_1_piano_normal.mp3",
+        "size": 15569,
+        "path_in_zip": "flute_E6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E6_long_piano_normal.mp3",
+        "size": 64155,
+        "path_in_zip": "flute_E6_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E6_phrase_forte_normal.mp3",
+        "size": 50052,
+        "path_in_zip": "flute_E6_phrase_forte_normal.mp3"
+      }
+    ],
+    "E7": [
+      {
+        "file": "flute_E7_025_forte_normal.mp3",
+        "size": 8047,
+        "path_in_zip": "flute_E7_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E7_025_piano_normal.mp3",
+        "size": 7105,
+        "path_in_zip": "flute_E7_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E7_05_forte_normal.mp3",
+        "size": 8673,
+        "path_in_zip": "flute_E7_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E7_05_piano_normal.mp3",
+        "size": 7419,
+        "path_in_zip": "flute_E7_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E7_15_forte_normal.mp3",
+        "size": 14315,
+        "path_in_zip": "flute_E7_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E7_15_piano_normal.mp3",
+        "size": 16510,
+        "path_in_zip": "flute_E7_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_E7_1_forte_normal.mp3",
+        "size": 11808,
+        "path_in_zip": "flute_E7_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_E7_1_piano_normal.mp3",
+        "size": 12748,
+        "path_in_zip": "flute_E7_1_piano_normal.mp3"
+      }
+    ],
+    "F#4": [
+      {
+        "file": "flute_Fs4_025_forte_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_Fs4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_025_mezzo-forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_Fs4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_025_mezzo-piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_Fs4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_025_pianissimo_normal.mp3",
+        "size": 7419,
+        "path_in_zip": "flute_Fs4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_025_piano_normal.mp3",
+        "size": 7418,
+        "path_in_zip": "flute_Fs4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_05_forte_normal.mp3",
+        "size": 9925,
+        "path_in_zip": "flute_Fs4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_05_mezzo-forte_normal.mp3",
+        "size": 11495,
+        "path_in_zip": "flute_Fs4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_05_mezzo-piano_normal.mp3",
+        "size": 12430,
+        "path_in_zip": "flute_Fs4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_05_pianissimo_normal.mp3",
+        "size": 15254,
+        "path_in_zip": "flute_Fs4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_05_piano_normal.mp3",
+        "size": 15257,
+        "path_in_zip": "flute_Fs4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_15_forte_normal.mp3",
+        "size": 19015,
+        "path_in_zip": "flute_Fs4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_15_mezzo-forte_normal.mp3",
+        "size": 18705,
+        "path_in_zip": "flute_Fs4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_15_mezzo-piano_normal.mp3",
+        "size": 19015,
+        "path_in_zip": "flute_Fs4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_15_piano_normal.mp3",
+        "size": 20582,
+        "path_in_zip": "flute_Fs4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_1_forte_normal.mp3",
+        "size": 15254,
+        "path_in_zip": "flute_Fs4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_1_mezzo-forte_normal.mp3",
+        "size": 14943,
+        "path_in_zip": "flute_Fs4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_1_mezzo-piano_normal.mp3",
+        "size": 14942,
+        "path_in_zip": "flute_Fs4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_1_pianissimo_normal.mp3",
+        "size": 17450,
+        "path_in_zip": "flute_Fs4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_1_piano_normal.mp3",
+        "size": 21524,
+        "path_in_zip": "flute_Fs4_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs4_long_mezzo-forte_major-trill.mp3",
+        "size": 40331,
+        "path_in_zip": "flute_Fs4_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_Fs4_long_mezzo-forte_minor-trill.mp3",
+        "size": 37512,
+        "path_in_zip": "flute_Fs4_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_Fs4_very-long_cresc-decresc_normal.mp3",
+        "size": 178574,
+        "path_in_zip": "flute_Fs4_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "F#5": [
+      {
+        "file": "flute_Fs5_025_forte_normal.mp3",
+        "size": 6792,
+        "path_in_zip": "flute_Fs5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_025_mezzo-forte_normal.mp3",
+        "size": 7418,
+        "path_in_zip": "flute_Fs5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_025_mezzo-piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_Fs5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_025_pianissimo_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_Fs5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_025_piano_normal.mp3",
+        "size": 7733,
+        "path_in_zip": "flute_Fs5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_05_forte_normal.mp3",
+        "size": 10552,
+        "path_in_zip": "flute_Fs5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_05_mezzo-forte_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_Fs5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_05_mezzo-piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_Fs5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_05_pianissimo_normal.mp3",
+        "size": 15883,
+        "path_in_zip": "flute_Fs5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_05_piano_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "flute_Fs5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_15_forte_normal.mp3",
+        "size": 18390,
+        "path_in_zip": "flute_Fs5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_15_mezzo-forte_normal.mp3",
+        "size": 20272,
+        "path_in_zip": "flute_Fs5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_15_mezzo-piano_normal.mp3",
+        "size": 19958,
+        "path_in_zip": "flute_Fs5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_15_pianissimo_normal.mp3",
+        "size": 18077,
+        "path_in_zip": "flute_Fs5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_15_piano_normal.mp3",
+        "size": 18077,
+        "path_in_zip": "flute_Fs5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_1_forte_normal.mp3",
+        "size": 13061,
+        "path_in_zip": "flute_Fs5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_1_mezzo-forte_normal.mp3",
+        "size": 15257,
+        "path_in_zip": "flute_Fs5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_1_mezzo-piano_normal.mp3",
+        "size": 14942,
+        "path_in_zip": "flute_Fs5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_1_pianissimo_normal.mp3",
+        "size": 17137,
+        "path_in_zip": "flute_Fs5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_1_piano_normal.mp3",
+        "size": 15570,
+        "path_in_zip": "flute_Fs5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_long_mezzo-forte_major-trill.mp3",
+        "size": 37512,
+        "path_in_zip": "flute_Fs5_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_Fs5_long_mezzo-forte_minor-trill.mp3",
+        "size": 38137,
+        "path_in_zip": "flute_Fs5_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_Fs5_very-long_cresc-decresc_normal.mp3",
+        "size": 133746,
+        "path_in_zip": "flute_Fs5_very-long_cresc-decresc_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_very-long_forte_normal.mp3",
+        "size": 139388,
+        "path_in_zip": "flute_Fs5_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs5_very-long_pianissimo_normal.mp3",
+        "size": 487027,
+        "path_in_zip": "flute_Fs5_very-long_pianissimo_normal.mp3"
+      }
+    ],
+    "F#6": [
+      {
+        "file": "flute_Fs6_025_forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_Fs6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_025_mezzo-forte_normal.mp3",
+        "size": 6478,
+        "path_in_zip": "flute_Fs6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_025_pianissimo_normal.mp3",
+        "size": 6477,
+        "path_in_zip": "flute_Fs6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_025_piano_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_Fs6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_05_forte_normal.mp3",
+        "size": 12749,
+        "path_in_zip": "flute_Fs6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_05_mezzo-forte_normal.mp3",
+        "size": 12435,
+        "path_in_zip": "flute_Fs6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_05_pianissimo_normal.mp3",
+        "size": 11494,
+        "path_in_zip": "flute_Fs6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_05_piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_Fs6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_15_forte_normal.mp3",
+        "size": 17450,
+        "path_in_zip": "flute_Fs6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_15_mezzo-forte_normal.mp3",
+        "size": 19959,
+        "path_in_zip": "flute_Fs6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_15_pianissimo_normal.mp3",
+        "size": 19644,
+        "path_in_zip": "flute_Fs6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_15_piano_normal.mp3",
+        "size": 18390,
+        "path_in_zip": "flute_Fs6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_1_forte_normal.mp3",
+        "size": 14941,
+        "path_in_zip": "flute_Fs6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_1_mezzo-forte_normal.mp3",
+        "size": 14941,
+        "path_in_zip": "flute_Fs6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_1_mezzo-piano_normal.mp3",
+        "size": 22152,
+        "path_in_zip": "flute_Fs6_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_1_pianissimo_normal.mp3",
+        "size": 16196,
+        "path_in_zip": "flute_Fs6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_1_piano_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_Fs6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_long_mezzo-forte_major-trill.mp3",
+        "size": 42841,
+        "path_in_zip": "flute_Fs6_long_mezzo-forte_major-trill.mp3"
+      },
+      {
+        "file": "flute_Fs6_long_mezzo-forte_minor-trill.mp3",
+        "size": 54126,
+        "path_in_zip": "flute_Fs6_long_mezzo-forte_minor-trill.mp3"
+      },
+      {
+        "file": "flute_Fs6_long_piano_normal.mp3",
+        "size": 59768,
+        "path_in_zip": "flute_Fs6_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Fs6_very-long_cresc-decresc_normal.mp3",
+        "size": 147854,
+        "path_in_zip": "flute_Fs6_very-long_cresc-decresc_normal.mp3"
+      }
+    ],
+    "F4": [
+      {
+        "file": "flute_F4_025_forte_normal.mp3",
+        "size": 6477,
+        "path_in_zip": "flute_F4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F4_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_F4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F4_025_mezzo-piano_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_F4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_F4_025_pianissimo_normal.mp3",
+        "size": 6790,
+        "path_in_zip": "flute_F4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F4_025_piano_normal.mp3",
+        "size": 5537,
+        "path_in_zip": "flute_F4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F4_05_forte_normal.mp3",
+        "size": 11492,
+        "path_in_zip": "flute_F4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F4_05_mezzo-forte_normal.mp3",
+        "size": 11182,
+        "path_in_zip": "flute_F4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F4_05_mezzo-piano_normal.mp3",
+        "size": 10867,
+        "path_in_zip": "flute_F4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_F4_05_pianissimo_normal.mp3",
+        "size": 9611,
+        "path_in_zip": "flute_F4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F4_05_piano_normal.mp3",
+        "size": 10866,
+        "path_in_zip": "flute_F4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F4_15_forte_normal.mp3",
+        "size": 19015,
+        "path_in_zip": "flute_F4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F4_15_mezzo-forte_normal.mp3",
+        "size": 18705,
+        "path_in_zip": "flute_F4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F4_15_mezzo-piano_normal.mp3",
+        "size": 18077,
+        "path_in_zip": "flute_F4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_F4_15_pianissimo_normal.mp3",
+        "size": 11808,
+        "path_in_zip": "flute_F4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F4_15_piano_normal.mp3",
+        "size": 19641,
+        "path_in_zip": "flute_F4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F4_1_forte_normal.mp3",
+        "size": 15567,
+        "path_in_zip": "flute_F4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F4_1_mezzo-forte_normal.mp3",
+        "size": 15570,
+        "path_in_zip": "flute_F4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F4_1_mezzo-piano_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_F4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_F4_1_pianissimo_normal.mp3",
+        "size": 14940,
+        "path_in_zip": "flute_F4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F4_1_piano_normal.mp3",
+        "size": 15568,
+        "path_in_zip": "flute_F4_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F4_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 98012,
+        "path_in_zip": "flute_F4_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "flute_F4_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 152240,
+        "path_in_zip": "flute_F4_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "flute_F4_phrase_mezzo-forte_legato.mp3",
+        "size": 98637,
+        "path_in_zip": "flute_F4_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "flute_F4_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 104908,
+        "path_in_zip": "flute_F4_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "flute_F4_phrase_mezzo-forte_normal.mp3",
+        "size": 112430,
+        "path_in_zip": "flute_F4_phrase_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F4_phrase_mezzo-forte_staccato.mp3",
+        "size": 100517,
+        "path_in_zip": "flute_F4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "flute_F4_phrase_mezzo-forte_tenuto.mp3",
+        "size": 103025,
+        "path_in_zip": "flute_F4_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "flute_F4_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 119014,
+        "path_in_zip": "flute_F4_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "flute_F4_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 95502,
+        "path_in_zip": "flute_F4_phrase_mezzo-forte_triple-tonguing.mp3"
+      }
+    ],
+    "F5": [
+      {
+        "file": "flute_F5_025_forte_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_F5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F5_025_mezzo-forte_normal.mp3",
+        "size": 7104,
+        "path_in_zip": "flute_F5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F5_025_mezzo-piano_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_F5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_F5_025_pianissimo_normal.mp3",
+        "size": 12434,
+        "path_in_zip": "flute_F5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F5_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_F5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F5_05_forte_normal.mp3",
+        "size": 10238,
+        "path_in_zip": "flute_F5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F5_05_mezzo-forte_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_F5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F5_05_mezzo-piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_F5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_F5_05_pianissimo_normal.mp3",
+        "size": 17450,
+        "path_in_zip": "flute_F5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F5_05_piano_normal.mp3",
+        "size": 10238,
+        "path_in_zip": "flute_F5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F5_15_forte_normal.mp3",
+        "size": 15567,
+        "path_in_zip": "flute_F5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F5_15_mezzo-forte_normal.mp3",
+        "size": 18705,
+        "path_in_zip": "flute_F5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F5_15_mezzo-piano_normal.mp3",
+        "size": 20585,
+        "path_in_zip": "flute_F5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_F5_15_pianissimo_normal.mp3",
+        "size": 20585,
+        "path_in_zip": "flute_F5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F5_15_piano_normal.mp3",
+        "size": 19330,
+        "path_in_zip": "flute_F5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F5_1_forte_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_F5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F5_1_mezzo-forte_normal.mp3",
+        "size": 15570,
+        "path_in_zip": "flute_F5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F5_1_mezzo-piano_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_F5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_F5_1_pianissimo_normal.mp3",
+        "size": 14316,
+        "path_in_zip": "flute_F5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F5_1_piano_normal.mp3",
+        "size": 15255,
+        "path_in_zip": "flute_F5_1_piano_normal.mp3"
+      }
+    ],
+    "F6": [
+      {
+        "file": "flute_F6_025_forte_normal.mp3",
+        "size": 6477,
+        "path_in_zip": "flute_F6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F6_025_mezzo-forte_normal.mp3",
+        "size": 6164,
+        "path_in_zip": "flute_F6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F6_025_pianissimo_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_F6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F6_025_piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_F6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F6_05_forte_normal.mp3",
+        "size": 15570,
+        "path_in_zip": "flute_F6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F6_05_mezzo-forte_normal.mp3",
+        "size": 12120,
+        "path_in_zip": "flute_F6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F6_05_pianissimo_normal.mp3",
+        "size": 12434,
+        "path_in_zip": "flute_F6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F6_05_piano_normal.mp3",
+        "size": 12121,
+        "path_in_zip": "flute_F6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F6_15_forte_normal.mp3",
+        "size": 19018,
+        "path_in_zip": "flute_F6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F6_15_mezzo-forte_normal.mp3",
+        "size": 22462,
+        "path_in_zip": "flute_F6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F6_15_pianissimo_normal.mp3",
+        "size": 18077,
+        "path_in_zip": "flute_F6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F6_15_piano_normal.mp3",
+        "size": 18075,
+        "path_in_zip": "flute_F6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F6_1_forte_normal.mp3",
+        "size": 14313,
+        "path_in_zip": "flute_F6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F6_1_mezzo-forte_normal.mp3",
+        "size": 20899,
+        "path_in_zip": "flute_F6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_F6_1_pianissimo_normal.mp3",
+        "size": 15883,
+        "path_in_zip": "flute_F6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_F6_1_piano_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_F6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_F6_long_piano_normal.mp3",
+        "size": 52870,
+        "path_in_zip": "flute_F6_long_piano_normal.mp3"
+      }
+    ],
+    "F7": [
+      {
+        "file": "flute_F7_025_forte_normal.mp3",
+        "size": 7105,
+        "path_in_zip": "flute_F7_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F7_05_forte_normal.mp3",
+        "size": 9611,
+        "path_in_zip": "flute_F7_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F7_15_forte_normal.mp3",
+        "size": 12119,
+        "path_in_zip": "flute_F7_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_F7_1_forte_normal.mp3",
+        "size": 10238,
+        "path_in_zip": "flute_F7_1_forte_normal.mp3"
+      }
+    ],
+    "G#4": [
+      {
+        "file": "flute_Gs4_025_forte_normal.mp3",
+        "size": 6477,
+        "path_in_zip": "flute_Gs4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_025_mezzo-forte_normal.mp3",
+        "size": 7104,
+        "path_in_zip": "flute_Gs4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_025_mezzo-piano_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_Gs4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_025_pianissimo_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_Gs4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_025_piano_normal.mp3",
+        "size": 6164,
+        "path_in_zip": "flute_Gs4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_05_forte_normal.mp3",
+        "size": 11806,
+        "path_in_zip": "flute_Gs4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_05_mezzo-forte_normal.mp3",
+        "size": 11495,
+        "path_in_zip": "flute_Gs4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_05_mezzo-piano_normal.mp3",
+        "size": 12121,
+        "path_in_zip": "flute_Gs4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_05_pianissimo_normal.mp3",
+        "size": 10552,
+        "path_in_zip": "flute_Gs4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_05_piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_Gs4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_15_forte_normal.mp3",
+        "size": 19015,
+        "path_in_zip": "flute_Gs4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_15_mezzo-forte_normal.mp3",
+        "size": 19959,
+        "path_in_zip": "flute_Gs4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_15_mezzo-piano_normal.mp3",
+        "size": 17763,
+        "path_in_zip": "flute_Gs4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_15_pianissimo_normal.mp3",
+        "size": 20583,
+        "path_in_zip": "flute_Gs4_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_15_piano_normal.mp3",
+        "size": 17763,
+        "path_in_zip": "flute_Gs4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_1_forte_normal.mp3",
+        "size": 14627,
+        "path_in_zip": "flute_Gs4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_1_mezzo-forte_normal.mp3",
+        "size": 15257,
+        "path_in_zip": "flute_Gs4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_1_mezzo-piano_normal.mp3",
+        "size": 14000,
+        "path_in_zip": "flute_Gs4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_1_pianissimo_normal.mp3",
+        "size": 16194,
+        "path_in_zip": "flute_Gs4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs4_1_piano_normal.mp3",
+        "size": 16510,
+        "path_in_zip": "flute_Gs4_1_piano_normal.mp3"
+      }
+    ],
+    "G#5": [
+      {
+        "file": "flute_Gs5_025_forte_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_Gs5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_025_mezzo-forte_normal.mp3",
+        "size": 7106,
+        "path_in_zip": "flute_Gs5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_025_mezzo-piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Gs5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_025_pianissimo_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_Gs5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_025_piano_normal.mp3",
+        "size": 5538,
+        "path_in_zip": "flute_Gs5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_05_forte_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_Gs5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_05_mezzo-forte_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_Gs5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_05_mezzo-piano_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_Gs5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_05_pianissimo_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_Gs5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_05_piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_Gs5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_15_forte_normal.mp3",
+        "size": 17448,
+        "path_in_zip": "flute_Gs5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_15_mezzo-forte_normal.mp3",
+        "size": 18705,
+        "path_in_zip": "flute_Gs5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_15_mezzo-piano_normal.mp3",
+        "size": 19644,
+        "path_in_zip": "flute_Gs5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_15_piano_normal.mp3",
+        "size": 18390,
+        "path_in_zip": "flute_Gs5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_1_forte_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_Gs5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_1_mezzo-forte_normal.mp3",
+        "size": 15257,
+        "path_in_zip": "flute_Gs5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_1_mezzo-piano_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_Gs5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_1_pianissimo_normal.mp3",
+        "size": 19956,
+        "path_in_zip": "flute_Gs5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_1_piano_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_Gs5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs5_long_mezzo-forte_tremolo.mp3",
+        "size": 55380,
+        "path_in_zip": "flute_Gs5_long_mezzo-forte_tremolo.mp3"
+      },
+      {
+        "file": "flute_Gs5_long_piano_normal.mp3",
+        "size": 57572,
+        "path_in_zip": "flute_Gs5_long_piano_normal.mp3"
+      }
+    ],
+    "G#6": [
+      {
+        "file": "flute_Gs6_025_forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_Gs6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_025_mezzo-forte_normal.mp3",
+        "size": 6164,
+        "path_in_zip": "flute_Gs6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_025_pianissimo_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Gs6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_025_piano_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_Gs6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_05_forte_normal.mp3",
+        "size": 12435,
+        "path_in_zip": "flute_Gs6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_05_mezzo-forte_normal.mp3",
+        "size": 11493,
+        "path_in_zip": "flute_Gs6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_05_pianissimo_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_Gs6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_05_piano_normal.mp3",
+        "size": 11494,
+        "path_in_zip": "flute_Gs6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_15_forte_normal.mp3",
+        "size": 17135,
+        "path_in_zip": "flute_Gs6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_15_mezzo-forte_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "flute_Gs6_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_15_pianissimo_normal.mp3",
+        "size": 18390,
+        "path_in_zip": "flute_Gs6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_15_piano_normal.mp3",
+        "size": 17763,
+        "path_in_zip": "flute_Gs6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_1_forte_normal.mp3",
+        "size": 15570,
+        "path_in_zip": "flute_Gs6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_1_mezzo-forte_normal.mp3",
+        "size": 14941,
+        "path_in_zip": "flute_Gs6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_1_pianissimo_normal.mp3",
+        "size": 15569,
+        "path_in_zip": "flute_Gs6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_1_piano_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_Gs6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_long_piano_normal.mp3",
+        "size": 41901,
+        "path_in_zip": "flute_Gs6_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_very-long_forte_normal.mp3",
+        "size": 117760,
+        "path_in_zip": "flute_Gs6_very-long_forte_normal.mp3"
+      },
+      {
+        "file": "flute_Gs6_very-long_pianissimo_normal.mp3",
+        "size": 529343,
+        "path_in_zip": "flute_Gs6_very-long_pianissimo_normal.mp3"
+      }
+    ],
+    "G4": [
+      {
+        "file": "flute_G4_025_forte_normal.mp3",
+        "size": 6163,
+        "path_in_zip": "flute_G4_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G4_025_mezzo-forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_G4_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G4_025_mezzo-piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_G4_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_G4_025_pianissimo_normal.mp3",
+        "size": 5223,
+        "path_in_zip": "flute_G4_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G4_025_piano_normal.mp3",
+        "size": 6793,
+        "path_in_zip": "flute_G4_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G4_05_forte_normal.mp3",
+        "size": 11492,
+        "path_in_zip": "flute_G4_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G4_05_mezzo-forte_normal.mp3",
+        "size": 11182,
+        "path_in_zip": "flute_G4_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G4_05_mezzo-piano_normal.mp3",
+        "size": 10240,
+        "path_in_zip": "flute_G4_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_G4_05_pianissimo_normal.mp3",
+        "size": 9611,
+        "path_in_zip": "flute_G4_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G4_05_piano_normal.mp3",
+        "size": 13060,
+        "path_in_zip": "flute_G4_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G4_15_forte_normal.mp3",
+        "size": 19642,
+        "path_in_zip": "flute_G4_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G4_15_mezzo-forte_normal.mp3",
+        "size": 20272,
+        "path_in_zip": "flute_G4_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G4_15_mezzo-piano_normal.mp3",
+        "size": 19331,
+        "path_in_zip": "flute_G4_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_G4_15_piano_normal.mp3",
+        "size": 20270,
+        "path_in_zip": "flute_G4_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G4_1_forte_normal.mp3",
+        "size": 14940,
+        "path_in_zip": "flute_G4_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G4_1_mezzo-forte_normal.mp3",
+        "size": 15884,
+        "path_in_zip": "flute_G4_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G4_1_mezzo-piano_normal.mp3",
+        "size": 14940,
+        "path_in_zip": "flute_G4_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_G4_1_pianissimo_normal.mp3",
+        "size": 17448,
+        "path_in_zip": "flute_G4_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G4_1_piano_normal.mp3",
+        "size": 14628,
+        "path_in_zip": "flute_G4_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G4_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 78575,
+        "path_in_zip": "flute_G4_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "flute_G4_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 145657,
+        "path_in_zip": "flute_G4_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "flute_G4_phrase_mezzo-forte_legato.mp3",
+        "size": 85784,
+        "path_in_zip": "flute_G4_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "flute_G4_phrase_mezzo-forte_nonlegato.mp3",
+        "size": 99263,
+        "path_in_zip": "flute_G4_phrase_mezzo-forte_nonlegato.mp3"
+      },
+      {
+        "file": "flute_G4_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 90173,
+        "path_in_zip": "flute_G4_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "flute_G4_phrase_mezzo-forte_staccato.mp3",
+        "size": 93621,
+        "path_in_zip": "flute_G4_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "flute_G4_phrase_mezzo-forte_tenuto.mp3",
+        "size": 100517,
+        "path_in_zip": "flute_G4_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "flute_G4_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 98012,
+        "path_in_zip": "flute_G4_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "flute_G4_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 96442,
+        "path_in_zip": "flute_G4_phrase_mezzo-forte_triple-tonguing.mp3"
+      }
+    ],
+    "G5": [
+      {
+        "file": "flute_G5_025_forte_normal.mp3",
+        "size": 6479,
+        "path_in_zip": "flute_G5_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G5_025_mezzo-forte_normal.mp3",
+        "size": 7420,
+        "path_in_zip": "flute_G5_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G5_025_mezzo-piano_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_G5_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_G5_025_pianissimo_normal.mp3",
+        "size": 5852,
+        "path_in_zip": "flute_G5_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G5_025_piano_normal.mp3",
+        "size": 6793,
+        "path_in_zip": "flute_G5_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G5_05_forte_normal.mp3",
+        "size": 10867,
+        "path_in_zip": "flute_G5_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G5_05_mezzo-forte_normal.mp3",
+        "size": 11809,
+        "path_in_zip": "flute_G5_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G5_05_mezzo-piano_normal.mp3",
+        "size": 11808,
+        "path_in_zip": "flute_G5_05_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_G5_05_pianissimo_normal.mp3",
+        "size": 17137,
+        "path_in_zip": "flute_G5_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G5_05_piano_normal.mp3",
+        "size": 11181,
+        "path_in_zip": "flute_G5_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G5_15_forte_normal.mp3",
+        "size": 18077,
+        "path_in_zip": "flute_G5_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G5_15_mezzo-forte_normal.mp3",
+        "size": 19959,
+        "path_in_zip": "flute_G5_15_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G5_15_mezzo-piano_normal.mp3",
+        "size": 19017,
+        "path_in_zip": "flute_G5_15_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_G5_15_pianissimo_normal.mp3",
+        "size": 16823,
+        "path_in_zip": "flute_G5_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G5_15_piano_normal.mp3",
+        "size": 18705,
+        "path_in_zip": "flute_G5_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G5_1_forte_normal.mp3",
+        "size": 14315,
+        "path_in_zip": "flute_G5_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G5_1_mezzo-forte_normal.mp3",
+        "size": 16197,
+        "path_in_zip": "flute_G5_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G5_1_mezzo-piano_normal.mp3",
+        "size": 14315,
+        "path_in_zip": "flute_G5_1_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_G5_1_pianissimo_normal.mp3",
+        "size": 16196,
+        "path_in_zip": "flute_G5_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G5_1_piano_normal.mp3",
+        "size": 15255,
+        "path_in_zip": "flute_G5_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G5_long_piano_normal.mp3",
+        "size": 55380,
+        "path_in_zip": "flute_G5_long_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G5_phrase_mezzo-forte_double-tonguing.mp3",
+        "size": 94875,
+        "path_in_zip": "flute_G5_phrase_mezzo-forte_double-tonguing.mp3"
+      },
+      {
+        "file": "flute_G5_phrase_mezzo-forte_fluttertonguing.mp3",
+        "size": 146597,
+        "path_in_zip": "flute_G5_phrase_mezzo-forte_fluttertonguing.mp3"
+      },
+      {
+        "file": "flute_G5_phrase_mezzo-forte_legato.mp3",
+        "size": 91742,
+        "path_in_zip": "flute_G5_phrase_mezzo-forte_legato.mp3"
+      },
+      {
+        "file": "flute_G5_phrase_mezzo-forte_staccatissimo.mp3",
+        "size": 88606,
+        "path_in_zip": "flute_G5_phrase_mezzo-forte_staccatissimo.mp3"
+      },
+      {
+        "file": "flute_G5_phrase_mezzo-forte_staccato.mp3",
+        "size": 91113,
+        "path_in_zip": "flute_G5_phrase_mezzo-forte_staccato.mp3"
+      },
+      {
+        "file": "flute_G5_phrase_mezzo-forte_tenuto.mp3",
+        "size": 97069,
+        "path_in_zip": "flute_G5_phrase_mezzo-forte_tenuto.mp3"
+      },
+      {
+        "file": "flute_G5_phrase_mezzo-forte_tongued-slur.mp3",
+        "size": 92683,
+        "path_in_zip": "flute_G5_phrase_mezzo-forte_tongued-slur.mp3"
+      },
+      {
+        "file": "flute_G5_phrase_mezzo-forte_triple-tonguing.mp3",
+        "size": 99577,
+        "path_in_zip": "flute_G5_phrase_mezzo-forte_triple-tonguing.mp3"
+      }
+    ],
+    "G6": [
+      {
+        "file": "flute_G6_025_forte_normal.mp3",
+        "size": 7733,
+        "path_in_zip": "flute_G6_025_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G6_025_mezzo-forte_normal.mp3",
+        "size": 12120,
+        "path_in_zip": "flute_G6_025_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G6_025_mezzo-piano_normal.mp3",
+        "size": 5850,
+        "path_in_zip": "flute_G6_025_mezzo-piano_normal.mp3"
+      },
+      {
+        "file": "flute_G6_025_pianissimo_normal.mp3",
+        "size": 6477,
+        "path_in_zip": "flute_G6_025_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G6_025_piano_normal.mp3",
+        "size": 6165,
+        "path_in_zip": "flute_G6_025_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G6_05_forte_normal.mp3",
+        "size": 12121,
+        "path_in_zip": "flute_G6_05_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G6_05_mezzo-forte_normal.mp3",
+        "size": 15568,
+        "path_in_zip": "flute_G6_05_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G6_05_pianissimo_normal.mp3",
+        "size": 10554,
+        "path_in_zip": "flute_G6_05_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G6_05_piano_normal.mp3",
+        "size": 11494,
+        "path_in_zip": "flute_G6_05_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G6_15_forte_normal.mp3",
+        "size": 18704,
+        "path_in_zip": "flute_G6_15_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G6_15_fortissimo_normal.mp3",
+        "size": 25286,
+        "path_in_zip": "flute_G6_15_fortissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G6_15_pianissimo_normal.mp3",
+        "size": 17450,
+        "path_in_zip": "flute_G6_15_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G6_15_piano_normal.mp3",
+        "size": 19329,
+        "path_in_zip": "flute_G6_15_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G6_1_forte_normal.mp3",
+        "size": 14629,
+        "path_in_zip": "flute_G6_1_forte_normal.mp3"
+      },
+      {
+        "file": "flute_G6_1_mezzo-forte_normal.mp3",
+        "size": 20272,
+        "path_in_zip": "flute_G6_1_mezzo-forte_normal.mp3"
+      },
+      {
+        "file": "flute_G6_1_pianissimo_normal.mp3",
+        "size": 15256,
+        "path_in_zip": "flute_G6_1_pianissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G6_1_piano_normal.mp3",
+        "size": 14002,
+        "path_in_zip": "flute_G6_1_piano_normal.mp3"
+      },
+      {
+        "file": "flute_G6_long_fortissimo_normal.mp3",
+        "size": 38765,
+        "path_in_zip": "flute_G6_long_fortissimo_normal.mp3"
+      },
+      {
+        "file": "flute_G6_long_piano_normal.mp3",
+        "size": 50678,
+        "path_in_zip": "flute_G6_long_piano_normal.mp3"
+      }
+    ]
+  }
+}

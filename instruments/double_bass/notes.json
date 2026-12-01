@@ -1,0 +1,4356 @@
+{
+  "instrument": "double_bass",
+  "name": "double bass",
+  "zip": "double_bass.zip",
+  "total_samples": 852,
+  "notes": {
+    "A#1": [
+      {
+        "file": "double-bass_As1_1_forte_arco-normal.mp3",
+        "size": 13803,
+        "path_in_zip": "double-bass_As1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_1_fortissimo_arco-normal.mp3",
+        "size": 14431,
+        "path_in_zip": "double-bass_As1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_1_mezzo-forte_arco-normal.mp3",
+        "size": 10878,
+        "path_in_zip": "double-bass_As1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_1_mezzo-piano_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_As1_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_1_molto-pianissimo_arco-normal.mp3",
+        "size": 12966,
+        "path_in_zip": "double-bass_As1_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_1_piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_As1_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_05_forte_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_As1_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_05_fortissimo_arco-normal.mp3",
+        "size": 10252,
+        "path_in_zip": "double-bass_As1_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_05_molto-pianissimo_arco-normal.mp3",
+        "size": 9832,
+        "path_in_zip": "double-bass_As1_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_05_piano_arco-normal.mp3",
+        "size": 7325,
+        "path_in_zip": "double-bass_As1_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_15_forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_As1_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_15_fortissimo_arco-normal.mp3",
+        "size": 17357,
+        "path_in_zip": "double-bass_As1_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_15_mezzo-forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_As1_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_15_mezzo-piano_arco-normal.mp3",
+        "size": 18401,
+        "path_in_zip": "double-bass_As1_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_15_pianissimo_arco-normal.mp3",
+        "size": 17565,
+        "path_in_zip": "double-bass_As1_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_025_forte_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_As1_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_025_fortissimo_arco-normal.mp3",
+        "size": 6908,
+        "path_in_zip": "double-bass_As1_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 10043,
+        "path_in_zip": "double-bass_As1_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_As1_025_mezzo-forte_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_As1_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6488,
+        "path_in_zip": "double-bass_As1_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As1_025_piano_pizz-normal.mp3",
+        "size": 10879,
+        "path_in_zip": "double-bass_As1_025_piano_pizz-normal.mp3"
+      }
+    ],
+    "A#2": [
+      {
+        "file": "double-bass_As2_1_forte_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_As2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_1_fortissimo_arco-normal.mp3",
+        "size": 14222,
+        "path_in_zip": "double-bass_As2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_1_mezzo-forte_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_As2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_1_mezzo-piano_arco-normal.mp3",
+        "size": 14012,
+        "path_in_zip": "double-bass_As2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_1_molto-pianissimo_arco-normal.mp3",
+        "size": 11295,
+        "path_in_zip": "double-bass_As2_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_05_forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_As2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_05_fortissimo_arco-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_As2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_As2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_05_mezzo-piano_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_As2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_05_molto-pianissimo_arco-normal.mp3",
+        "size": 10041,
+        "path_in_zip": "double-bass_As2_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_15_forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_As2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_15_fortissimo_arco-normal.mp3",
+        "size": 17566,
+        "path_in_zip": "double-bass_As2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_15_molto-pianissimo_arco-normal.mp3",
+        "size": 17146,
+        "path_in_zip": "double-bass_As2_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_025_forte_arco-normal.mp3",
+        "size": 5653,
+        "path_in_zip": "double-bass_As2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_025_fortissimo_arco-normal.mp3",
+        "size": 6699,
+        "path_in_zip": "double-bass_As2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 10252,
+        "path_in_zip": "double-bass_As2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_As2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_As2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6697,
+        "path_in_zip": "double-bass_As2_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_025_piano_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_As2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As2_025_piano_pizz-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_As2_025_piano_pizz-normal.mp3"
+      }
+    ],
+    "A#3": [
+      {
+        "file": "double-bass_As3_1_forte_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_As3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_1_fortissimo_arco-normal.mp3",
+        "size": 15058,
+        "path_in_zip": "double-bass_As3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_1_mezzo-forte_arco-normal.mp3",
+        "size": 17983,
+        "path_in_zip": "double-bass_As3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_1_mezzo-piano_arco-normal.mp3",
+        "size": 12340,
+        "path_in_zip": "double-bass_As3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_1_pianissimo_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_As3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_05_forte_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_As3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_As3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_05_mezzo-forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_As3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_05_mezzo-piano_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_As3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_05_pianissimo_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_As3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_15_forte_arco-normal.mp3",
+        "size": 16102,
+        "path_in_zip": "double-bass_As3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_15_fortissimo_arco-normal.mp3",
+        "size": 16730,
+        "path_in_zip": "double-bass_As3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_15_mezzo-piano_arco-normal.mp3",
+        "size": 17356,
+        "path_in_zip": "double-bass_As3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_15_molto-pianissimo_arco-normal.mp3",
+        "size": 17774,
+        "path_in_zip": "double-bass_As3_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_As3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_025_fortissimo_arco-normal.mp3",
+        "size": 7326,
+        "path_in_zip": "double-bass_As3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_As3_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_025_mezzo-piano_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_As3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_As3_025_pianissimo_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_As3_025_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "A1": [
+      {
+        "file": "double-bass_A1_1_forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_A1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_1_fortissimo_arco-normal.mp3",
+        "size": 15267,
+        "path_in_zip": "double-bass_A1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_1_mezzo-forte_arco-normal.mp3",
+        "size": 12340,
+        "path_in_zip": "double-bass_A1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_1_molto-pianissimo_arco-normal.mp3",
+        "size": 17564,
+        "path_in_zip": "double-bass_A1_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_1_pianissimo_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_A1_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_1_piano_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_A1_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_05_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_A1_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_05_fortissimo_arco-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_A1_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_05_mezzo-forte_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_A1_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_05_mezzo-piano_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_A1_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_05_molto-pianissimo_arco-normal.mp3",
+        "size": 10250,
+        "path_in_zip": "double-bass_A1_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_15_forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_A1_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_15_mezzo-forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_A1_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_15_piano_arco-normal.mp3",
+        "size": 17774,
+        "path_in_zip": "double-bass_A1_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_025_forte_arco-normal.mp3",
+        "size": 5862,
+        "path_in_zip": "double-bass_A1_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_025_fortissimo_arco-normal.mp3",
+        "size": 6281,
+        "path_in_zip": "double-bass_A1_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_A1_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_025_mezzo-piano_arco-normal.mp3",
+        "size": 5235,
+        "path_in_zip": "double-bass_A1_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6279,
+        "path_in_zip": "double-bass_A1_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_025_piano_pizz-normal.mp3",
+        "size": 20074,
+        "path_in_zip": "double-bass_A1_025_piano_pizz-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 47032,
+        "path_in_zip": "double-bass_A1_phrase_cresc-decresc_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 89664,
+        "path_in_zip": "double-bass_A1_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 99068,
+        "path_in_zip": "double-bass_A1_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_mezzo-forte_arco-martele.mp3",
+        "size": 81096,
+        "path_in_zip": "double-bass_A1_phrase_mezzo-forte_arco-martele.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_mezzo-forte_arco-portato.mp3",
+        "size": 75871,
+        "path_in_zip": "double-bass_A1_phrase_mezzo-forte_arco-portato.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 72319,
+        "path_in_zip": "double-bass_A1_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 76498,
+        "path_in_zip": "double-bass_A1_phrase_mezzo-forte_arco-staccato.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_mezzo-forte_arco-tenuto.mp3",
+        "size": 72319,
+        "path_in_zip": "double-bass_A1_phrase_mezzo-forte_arco-tenuto.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_mezzo-forte_arco-tremolo.mp3",
+        "size": 68139,
+        "path_in_zip": "double-bass_A1_phrase_mezzo-forte_arco-tremolo.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_piano_arco-normal.mp3",
+        "size": 238457,
+        "path_in_zip": "double-bass_A1_phrase_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A1_phrase_piano_natural-harmonic.mp3",
+        "size": 154239,
+        "path_in_zip": "double-bass_A1_phrase_piano_natural-harmonic.mp3"
+      }
+    ],
+    "A2": [
+      {
+        "file": "double-bass_A2_1_forte_arco-normal.mp3",
+        "size": 12131,
+        "path_in_zip": "double-bass_A2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_1_fortissimo_arco-normal.mp3",
+        "size": 17566,
+        "path_in_zip": "double-bass_A2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_1_mezzo-forte_arco-normal.mp3",
+        "size": 17565,
+        "path_in_zip": "double-bass_A2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_1_mezzo-piano_arco-normal.mp3",
+        "size": 12340,
+        "path_in_zip": "double-bass_A2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_1_molto-pianissimo_arco-normal.mp3",
+        "size": 12548,
+        "path_in_zip": "double-bass_A2_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_05_forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_A2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_05_fortissimo_arco-normal.mp3",
+        "size": 10043,
+        "path_in_zip": "double-bass_A2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_A2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_05_molto-pianissimo_arco-normal.mp3",
+        "size": 10250,
+        "path_in_zip": "double-bass_A2_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_05_piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_A2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_15_forte_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_A2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_15_mezzo-piano_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_A2_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_15_molto-pianissimo_arco-normal.mp3",
+        "size": 19027,
+        "path_in_zip": "double-bass_A2_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_A2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_025_fortissimo_arco-normal.mp3",
+        "size": 6699,
+        "path_in_zip": "double-bass_A2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_025_molto-pianissimo_arco-normal.mp3",
+        "size": 7115,
+        "path_in_zip": "double-bass_A2_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_025_piano_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_A2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_025_piano_pizz-normal.mp3",
+        "size": 11297,
+        "path_in_zip": "double-bass_A2_025_piano_pizz-normal.mp3"
+      },
+      {
+        "file": "double-bass_A2_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 53301,
+        "path_in_zip": "double-bass_A2_phrase_cresc-decresc_arco-normal.mp3"
+      }
+    ],
+    "A3": [
+      {
+        "file": "double-bass_A3_1_forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_A3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_1_fortissimo_arco-normal.mp3",
+        "size": 15476,
+        "path_in_zip": "double-bass_A3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_1_mezzo-forte_arco-normal.mp3",
+        "size": 12131,
+        "path_in_zip": "double-bass_A3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_1_mezzo-piano_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_A3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_1_molto-pianissimo_arco-normal.mp3",
+        "size": 12131,
+        "path_in_zip": "double-bass_A3_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_1_pianissimo_arco-normal.mp3",
+        "size": 11296,
+        "path_in_zip": "double-bass_A3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_05_forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_A3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_05_fortissimo_arco-normal.mp3",
+        "size": 10043,
+        "path_in_zip": "double-bass_A3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_05_mezzo-forte_arco-normal.mp3",
+        "size": 8788,
+        "path_in_zip": "double-bass_A3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_05_mezzo-piano_arco-normal.mp3",
+        "size": 13803,
+        "path_in_zip": "double-bass_A3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_15_forte_arco-normal.mp3",
+        "size": 15475,
+        "path_in_zip": "double-bass_A3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_15_fortissimo_arco-normal.mp3",
+        "size": 16730,
+        "path_in_zip": "double-bass_A3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_15_mezzo-forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_A3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_A3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_025_fortissimo_arco-normal.mp3",
+        "size": 7326,
+        "path_in_zip": "double-bass_A3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_A3_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_025_mezzo-piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_A3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_025_pianissimo_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_A3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_A3_025_piano_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_A3_025_piano_arco-normal.mp3"
+      }
+    ],
+    "B1": [
+      {
+        "file": "double-bass_B1_1_forte_arco-normal.mp3",
+        "size": 15684,
+        "path_in_zip": "double-bass_B1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_1_fortissimo_arco-normal.mp3",
+        "size": 14431,
+        "path_in_zip": "double-bass_B1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_1_mezzo-forte_arco-normal.mp3",
+        "size": 11714,
+        "path_in_zip": "double-bass_B1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_1_molto-pianissimo_arco-normal.mp3",
+        "size": 14847,
+        "path_in_zip": "double-bass_B1_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_1_piano_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_B1_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_05_forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_B1_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_B1_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_05_mezzo-forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_B1_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_05_molto-pianissimo_arco-normal.mp3",
+        "size": 9414,
+        "path_in_zip": "double-bass_B1_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_05_pianissimo_arco-normal.mp3",
+        "size": 5653,
+        "path_in_zip": "double-bass_B1_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_05_piano_arco-normal.mp3",
+        "size": 7325,
+        "path_in_zip": "double-bass_B1_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_15_mezzo-forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_B1_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_025_forte_arco-normal.mp3",
+        "size": 5862,
+        "path_in_zip": "double-bass_B1_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_025_fortissimo_arco-normal.mp3",
+        "size": 6281,
+        "path_in_zip": "double-bass_B1_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_B1_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_025_mezzo-piano_arco-normal.mp3",
+        "size": 9415,
+        "path_in_zip": "double-bass_B1_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_025_molto-pianissimo_arco-normal.mp3",
+        "size": 8996,
+        "path_in_zip": "double-bass_B1_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B1_phrase_mezzo-forte_arco-au-talon.mp3",
+        "size": 72319,
+        "path_in_zip": "double-bass_B1_phrase_mezzo-forte_arco-au-talon.mp3"
+      },
+      {
+        "file": "double-bass_B1_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 88619,
+        "path_in_zip": "double-bass_B1_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "double-bass_B1_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 97396,
+        "path_in_zip": "double-bass_B1_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "double-bass_B1_phrase_mezzo-forte_arco-martele.mp3",
+        "size": 78588,
+        "path_in_zip": "double-bass_B1_phrase_mezzo-forte_arco-martele.mp3"
+      },
+      {
+        "file": "double-bass_B1_phrase_mezzo-forte_arco-portato.mp3",
+        "size": 70647,
+        "path_in_zip": "double-bass_B1_phrase_mezzo-forte_arco-portato.mp3"
+      },
+      {
+        "file": "double-bass_B1_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 70020,
+        "path_in_zip": "double-bass_B1_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "double-bass_B1_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 76080,
+        "path_in_zip": "double-bass_B1_phrase_mezzo-forte_arco-staccato.mp3"
+      },
+      {
+        "file": "double-bass_B1_phrase_mezzo-forte_arco-tenuto.mp3",
+        "size": 70229,
+        "path_in_zip": "double-bass_B1_phrase_mezzo-forte_arco-tenuto.mp3"
+      }
+    ],
+    "B2": [
+      {
+        "file": "double-bass_B2_1_forte_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_B2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_1_fortissimo_arco-normal.mp3",
+        "size": 11088,
+        "path_in_zip": "double-bass_B2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_1_mezzo-forte_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_B2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_1_mezzo-piano_arco-normal.mp3",
+        "size": 15684,
+        "path_in_zip": "double-bass_B2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_1_pianissimo_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_B2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_05_forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_B2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_05_fortissimo_arco-normal.mp3",
+        "size": 14222,
+        "path_in_zip": "double-bass_B2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_B2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_05_molto-pianissimo_arco-normal.mp3",
+        "size": 14011,
+        "path_in_zip": "double-bass_B2_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_05_pianissimo_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_B2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_15_forte_arco-normal.mp3",
+        "size": 15893,
+        "path_in_zip": "double-bass_B2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_15_fortissimo_arco-normal.mp3",
+        "size": 16939,
+        "path_in_zip": "double-bass_B2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_15_mezzo-forte_arco-normal.mp3",
+        "size": 17983,
+        "path_in_zip": "double-bass_B2_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_025_forte_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_B2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_B2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_025_mezzo-piano_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_B2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_025_pianissimo_arco-normal.mp3",
+        "size": 4608,
+        "path_in_zip": "double-bass_B2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B2_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 85693,
+        "path_in_zip": "double-bass_B2_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "double-bass_B2_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 98441,
+        "path_in_zip": "double-bass_B2_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "double-bass_B2_phrase_mezzo-forte_arco-martele.mp3",
+        "size": 75871,
+        "path_in_zip": "double-bass_B2_phrase_mezzo-forte_arco-martele.mp3"
+      },
+      {
+        "file": "double-bass_B2_phrase_mezzo-forte_arco-portato.mp3",
+        "size": 72946,
+        "path_in_zip": "double-bass_B2_phrase_mezzo-forte_arco-portato.mp3"
+      },
+      {
+        "file": "double-bass_B2_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 76916,
+        "path_in_zip": "double-bass_B2_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "double-bass_B2_phrase_mezzo-forte_arco-tenuto.mp3",
+        "size": 71692,
+        "path_in_zip": "double-bass_B2_phrase_mezzo-forte_arco-tenuto.mp3"
+      },
+      {
+        "file": "double-bass_B2_phrase_mezzo-forte_arco-tremolo.mp3",
+        "size": 67303,
+        "path_in_zip": "double-bass_B2_phrase_mezzo-forte_arco-tremolo.mp3"
+      }
+    ],
+    "B3": [
+      {
+        "file": "double-bass_B3_1_forte_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_B3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_1_fortissimo_arco-normal.mp3",
+        "size": 14640,
+        "path_in_zip": "double-bass_B3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_1_mezzo-piano_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_B3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_1_pianissimo_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_B3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_05_forte_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_B3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_05_fortissimo_arco-normal.mp3",
+        "size": 11088,
+        "path_in_zip": "double-bass_B3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_05_mezzo-piano_arco-normal.mp3",
+        "size": 9624,
+        "path_in_zip": "double-bass_B3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_05_pianissimo_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_B3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_15_forte_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_B3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_15_mezzo-forte_arco-normal.mp3",
+        "size": 18610,
+        "path_in_zip": "double-bass_B3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_15_mezzo-piano_arco-normal.mp3",
+        "size": 17774,
+        "path_in_zip": "double-bass_B3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_15_pianissimo_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_B3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_B3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_025_fortissimo_arco-normal.mp3",
+        "size": 6908,
+        "path_in_zip": "double-bass_B3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_025_mezzo-piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_B3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_025_pianissimo_arco-normal.mp3",
+        "size": 19446,
+        "path_in_zip": "double-bass_B3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_B3_phrase_mezzo-forte_arco-normal.mp3",
+        "size": 22163,
+        "path_in_zip": "double-bass_B3_phrase_mezzo-forte_arco-normal.mp3"
+      }
+    ],
+    "C#1": [
+      {
+        "file": "double-bass_Cs1_1_forte_arco-normal.mp3",
+        "size": 20283,
+        "path_in_zip": "double-bass_Cs1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs1_1_fortissimo_arco-normal.mp3",
+        "size": 21328,
+        "path_in_zip": "double-bass_Cs1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs1_1_mezzo-forte_arco-normal.mp3",
+        "size": 20701,
+        "path_in_zip": "double-bass_Cs1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs1_1_mezzo-piano_arco-normal.mp3",
+        "size": 20283,
+        "path_in_zip": "double-bass_Cs1_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs1_1_piano_arco-normal.mp3",
+        "size": 14849,
+        "path_in_zip": "double-bass_Cs1_1_piano_arco-normal.mp3"
+      }
+    ],
+    "C#2": [
+      {
+        "file": "double-bass_Cs2_1_forte_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_Cs2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_1_fortissimo_arco-normal.mp3",
+        "size": 17148,
+        "path_in_zip": "double-bass_Cs2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_1_mezzo-forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_Cs2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_1_mezzo-piano_arco-normal.mp3",
+        "size": 14221,
+        "path_in_zip": "double-bass_Cs2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_1_pianissimo_arco-normal.mp3",
+        "size": 14012,
+        "path_in_zip": "double-bass_Cs2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_1_piano_arco-normal.mp3",
+        "size": 17147,
+        "path_in_zip": "double-bass_Cs2_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_05_forte_arco-normal.mp3",
+        "size": 9415,
+        "path_in_zip": "double-bass_Cs2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_05_fortissimo_arco-normal.mp3",
+        "size": 14640,
+        "path_in_zip": "double-bass_Cs2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Cs2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_05_mezzo-piano_arco-normal.mp3",
+        "size": 9624,
+        "path_in_zip": "double-bass_Cs2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_05_molto-pianissimo_arco-normal.mp3",
+        "size": 17982,
+        "path_in_zip": "double-bass_Cs2_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_05_pianissimo_arco-normal.mp3",
+        "size": 10878,
+        "path_in_zip": "double-bass_Cs2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_05_piano_arco-normal.mp3",
+        "size": 7116,
+        "path_in_zip": "double-bass_Cs2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_15_forte_arco-normal.mp3",
+        "size": 16102,
+        "path_in_zip": "double-bass_Cs2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_025_forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Cs2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_025_fortissimo_arco-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_Cs2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Cs2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs2_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6279,
+        "path_in_zip": "double-bass_Cs2_025_molto-pianissimo_arco-normal.mp3"
+      }
+    ],
+    "C#3": [
+      {
+        "file": "double-bass_Cs3_1_forte_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_Cs3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_1_fortissimo_arco-normal.mp3",
+        "size": 13386,
+        "path_in_zip": "double-bass_Cs3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_1_mezzo-forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_Cs3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_1_mezzo-piano_arco-normal.mp3",
+        "size": 11923,
+        "path_in_zip": "double-bass_Cs3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_1_molto-pianissimo_arco-normal.mp3",
+        "size": 16102,
+        "path_in_zip": "double-bass_Cs3_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_1_pianissimo_arco-normal.mp3",
+        "size": 9415,
+        "path_in_zip": "double-bass_Cs3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_05_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Cs3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_05_fortissimo_arco-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_Cs3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_05_mezzo-forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_Cs3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_05_mezzo-piano_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_Cs3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_05_pianissimo_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_Cs3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_15_forte_arco-normal.mp3",
+        "size": 17147,
+        "path_in_zip": "double-bass_Cs3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_15_mezzo-forte_arco-normal.mp3",
+        "size": 17565,
+        "path_in_zip": "double-bass_Cs3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_025_forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Cs3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_025_fortissimo_arco-normal.mp3",
+        "size": 6908,
+        "path_in_zip": "double-bass_Cs3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 9416,
+        "path_in_zip": "double-bass_Cs3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Cs3_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_025_mezzo-piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Cs3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_025_pianissimo_arco-normal.mp3",
+        "size": 13803,
+        "path_in_zip": "double-bass_Cs3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs3_025_piano_pizz-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_Cs3_025_piano_pizz-normal.mp3"
+      }
+    ],
+    "C#4": [
+      {
+        "file": "double-bass_Cs4_1_forte_arco-normal.mp3",
+        "size": 14221,
+        "path_in_zip": "double-bass_Cs4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_1_fortissimo_arco-normal.mp3",
+        "size": 15476,
+        "path_in_zip": "double-bass_Cs4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_1_mezzo-forte_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_Cs4_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_1_mezzo-piano_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_Cs4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_1_pianissimo_arco-normal.mp3",
+        "size": 11923,
+        "path_in_zip": "double-bass_Cs4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_05_forte_arco-normal.mp3",
+        "size": 7116,
+        "path_in_zip": "double-bass_Cs4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_05_fortissimo_arco-normal.mp3",
+        "size": 11088,
+        "path_in_zip": "double-bass_Cs4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_05_mezzo-forte_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Cs4_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_05_mezzo-piano_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_Cs4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_05_pianissimo_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_Cs4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_15_forte_arco-normal.mp3",
+        "size": 15684,
+        "path_in_zip": "double-bass_Cs4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_15_fortissimo_arco-normal.mp3",
+        "size": 17148,
+        "path_in_zip": "double-bass_Cs4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_15_mezzo-forte_arco-normal.mp3",
+        "size": 18401,
+        "path_in_zip": "double-bass_Cs4_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_15_mezzo-piano_arco-normal.mp3",
+        "size": 17356,
+        "path_in_zip": "double-bass_Cs4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_025_fortissimo_arco-normal.mp3",
+        "size": 7117,
+        "path_in_zip": "double-bass_Cs4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Cs4_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_025_mezzo-piano_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_Cs4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Cs4_025_pianissimo_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_Cs4_025_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "C1": [
+      {
+        "file": "double-bass_C1_1_forte_arco-normal.mp3",
+        "size": 28642,
+        "path_in_zip": "double-bass_C1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C1_1_mezzo-forte_arco-normal.mp3",
+        "size": 18820,
+        "path_in_zip": "double-bass_C1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C1_1_mezzo-piano_arco-normal.mp3",
+        "size": 16521,
+        "path_in_zip": "double-bass_C1_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C1_15_pianissimo_arco-normal.mp3",
+        "size": 17984,
+        "path_in_zip": "double-bass_C1_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C1_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 63541,
+        "path_in_zip": "double-bass_C1_phrase_cresc-decresc_arco-normal.mp3"
+      }
+    ],
+    "C2": [
+      {
+        "file": "double-bass_C2_1_forte_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_C2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_1_fortissimo_arco-normal.mp3",
+        "size": 18193,
+        "path_in_zip": "double-bass_C2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_1_mezzo-forte_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_C2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_1_mezzo-piano_arco-normal.mp3",
+        "size": 14430,
+        "path_in_zip": "double-bass_C2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_1_pianissimo_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_C2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_1_piano_arco-normal.mp3",
+        "size": 17774,
+        "path_in_zip": "double-bass_C2_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_05_forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_C2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_05_fortissimo_arco-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_C2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_C2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_05_mezzo-piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_C2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_05_piano_arco-normal.mp3",
+        "size": 7116,
+        "path_in_zip": "double-bass_C2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_15_mezzo-forte_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_C2_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_15_pianissimo_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_C2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_025_forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_C2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_C2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C2_long_pianissimo_arco-normal.mp3",
+        "size": 19237,
+        "path_in_zip": "double-bass_C2_long_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "C3": [
+      {
+        "file": "double-bass_C3_1_forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_C3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_1_fortissimo_arco-normal.mp3",
+        "size": 12132,
+        "path_in_zip": "double-bass_C3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_1_mezzo-forte_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_C3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_1_mezzo-piano_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_C3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_1_molto-pianissimo_arco-normal.mp3",
+        "size": 14220,
+        "path_in_zip": "double-bass_C3_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_1_pianissimo_arco-normal.mp3",
+        "size": 9624,
+        "path_in_zip": "double-bass_C3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_1_piano_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_C3_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_05_forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_C3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_05_fortissimo_arco-normal.mp3",
+        "size": 10252,
+        "path_in_zip": "double-bass_C3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_05_mezzo-forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_C3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_05_mezzo-piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_C3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_05_pianissimo_arco-normal.mp3",
+        "size": 5444,
+        "path_in_zip": "double-bass_C3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_15_mezzo-forte_arco-normal.mp3",
+        "size": 17147,
+        "path_in_zip": "double-bass_C3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_15_piano_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_C3_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_025_forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_C3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_025_fortissimo_arco-normal.mp3",
+        "size": 6490,
+        "path_in_zip": "double-bass_C3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_025_mezzo-piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_C3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C3_025_pianissimo_arco-normal.mp3",
+        "size": 2727,
+        "path_in_zip": "double-bass_C3_025_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "C4": [
+      {
+        "file": "double-bass_C4_1_forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_C4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_1_fortissimo_arco-normal.mp3",
+        "size": 15476,
+        "path_in_zip": "double-bass_C4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_1_mezzo-forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_C4_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_1_mezzo-piano_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_C4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_1_pianissimo_arco-normal.mp3",
+        "size": 11087,
+        "path_in_zip": "double-bass_C4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_05_forte_arco-normal.mp3",
+        "size": 16102,
+        "path_in_zip": "double-bass_C4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_05_fortissimo_arco-normal.mp3",
+        "size": 10879,
+        "path_in_zip": "double-bass_C4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_05_mezzo-forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_C4_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_05_mezzo-piano_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_C4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_05_molto-pianissimo_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_C4_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_05_pianissimo_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_C4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_15_mezzo-forte_arco-normal.mp3",
+        "size": 18192,
+        "path_in_zip": "double-bass_C4_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_15_mezzo-piano_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_C4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_15_pianissimo_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_C4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_C4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_025_fortissimo_arco-normal.mp3",
+        "size": 6908,
+        "path_in_zip": "double-bass_C4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_025_mezzo-forte_arco-normal.mp3",
+        "size": 7743,
+        "path_in_zip": "double-bass_C4_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_025_mezzo-piano_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_C4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_C4_025_pianissimo_arco-normal.mp3",
+        "size": 17983,
+        "path_in_zip": "double-bass_C4_025_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "D#1": [
+      {
+        "file": "double-bass_Ds1_1_fortissimo_arco-normal.mp3",
+        "size": 19865,
+        "path_in_zip": "double-bass_Ds1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds1_1_mezzo-forte_arco-normal.mp3",
+        "size": 19447,
+        "path_in_zip": "double-bass_Ds1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds1_1_piano_arco-normal.mp3",
+        "size": 19656,
+        "path_in_zip": "double-bass_Ds1_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds1_15_pianissimo_arco-normal.mp3",
+        "size": 14849,
+        "path_in_zip": "double-bass_Ds1_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds1_15_piano_arco-normal.mp3",
+        "size": 15685,
+        "path_in_zip": "double-bass_Ds1_15_piano_arco-normal.mp3"
+      }
+    ],
+    "D#2": [
+      {
+        "file": "double-bass_Ds2_1_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Ds2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_1_fortissimo_arco-normal.mp3",
+        "size": 15476,
+        "path_in_zip": "double-bass_Ds2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_1_mezzo-forte_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_Ds2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_1_mezzo-piano_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_Ds2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_1_molto-pianissimo_arco-normal.mp3",
+        "size": 12757,
+        "path_in_zip": "double-bass_Ds2_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_1_piano_arco-normal.mp3",
+        "size": 17565,
+        "path_in_zip": "double-bass_Ds2_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_05_fortissimo_arco-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_Ds2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Ds2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_05_mezzo-piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Ds2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_05_molto-pianissimo_arco-normal.mp3",
+        "size": 9832,
+        "path_in_zip": "double-bass_Ds2_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_05_piano_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_Ds2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_15_mezzo-forte_arco-normal.mp3",
+        "size": 17356,
+        "path_in_zip": "double-bass_Ds2_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_15_molto-pianissimo_arco-normal.mp3",
+        "size": 18609,
+        "path_in_zip": "double-bass_Ds2_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_025_forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Ds2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_025_fortissimo_arco-normal.mp3",
+        "size": 6908,
+        "path_in_zip": "double-bass_Ds2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Ds2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds2_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6906,
+        "path_in_zip": "double-bass_Ds2_025_molto-pianissimo_arco-normal.mp3"
+      }
+    ],
+    "D#3": [
+      {
+        "file": "double-bass_Ds3_1_forte_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_Ds3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_1_fortissimo_arco-normal.mp3",
+        "size": 13595,
+        "path_in_zip": "double-bass_Ds3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_1_mezzo-piano_arco-normal.mp3",
+        "size": 17147,
+        "path_in_zip": "double-bass_Ds3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_1_molto-pianissimo_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_Ds3_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_05_forte_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Ds3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_05_fortissimo_arco-normal.mp3",
+        "size": 10879,
+        "path_in_zip": "double-bass_Ds3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_05_mezzo-forte_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_Ds3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_05_mezzo-piano_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_Ds3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_05_molto-pianissimo_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_Ds3_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_15_forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_Ds3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_15_fortissimo_arco-normal.mp3",
+        "size": 15894,
+        "path_in_zip": "double-bass_Ds3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_15_mezzo-forte_arco-normal.mp3",
+        "size": 17147,
+        "path_in_zip": "double-bass_Ds3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_15_molto-pianissimo_arco-normal.mp3",
+        "size": 17983,
+        "path_in_zip": "double-bass_Ds3_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_Ds3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_025_fortissimo_arco-normal.mp3",
+        "size": 7326,
+        "path_in_zip": "double-bass_Ds3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Ds3_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_025_mezzo-piano_arco-normal.mp3",
+        "size": 5862,
+        "path_in_zip": "double-bass_Ds3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds3_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_Ds3_025_molto-pianissimo_arco-normal.mp3"
+      }
+    ],
+    "D#4": [
+      {
+        "file": "double-bass_Ds4_1_forte_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_Ds4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_1_fortissimo_arco-normal.mp3",
+        "size": 14849,
+        "path_in_zip": "double-bass_Ds4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_1_mezzo-forte_arco-normal.mp3",
+        "size": 13803,
+        "path_in_zip": "double-bass_Ds4_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_1_mezzo-piano_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_Ds4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_1_pianissimo_arco-normal.mp3",
+        "size": 2727,
+        "path_in_zip": "double-bass_Ds4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_05_forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_Ds4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_05_fortissimo_arco-normal.mp3",
+        "size": 11088,
+        "path_in_zip": "double-bass_Ds4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_05_mezzo-forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_Ds4_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_05_mezzo-piano_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Ds4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_05_pianissimo_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Ds4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_15_forte_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_Ds4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_15_fortissimo_arco-normal.mp3",
+        "size": 16103,
+        "path_in_zip": "double-bass_Ds4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_15_mezzo-forte_arco-normal.mp3",
+        "size": 17774,
+        "path_in_zip": "double-bass_Ds4_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_15_mezzo-piano_arco-normal.mp3",
+        "size": 14430,
+        "path_in_zip": "double-bass_Ds4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_15_molto-pianissimo_arco-normal.mp3",
+        "size": 17983,
+        "path_in_zip": "double-bass_Ds4_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_Ds4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_025_fortissimo_arco-normal.mp3",
+        "size": 7117,
+        "path_in_zip": "double-bass_Ds4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_025_mezzo-forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_Ds4_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_025_mezzo-piano_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_Ds4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Ds4_025_pianissimo_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_Ds4_025_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "D1": [
+      {
+        "file": "double-bass_D1_1_forte_arco-normal.mp3",
+        "size": 22372,
+        "path_in_zip": "double-bass_D1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D1_1_fortissimo_arco-normal.mp3",
+        "size": 20074,
+        "path_in_zip": "double-bass_D1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D1_1_mezzo-forte_arco-normal.mp3",
+        "size": 20283,
+        "path_in_zip": "double-bass_D1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D1_1_piano_arco-normal.mp3",
+        "size": 20701,
+        "path_in_zip": "double-bass_D1_1_piano_arco-normal.mp3"
+      }
+    ],
+    "D2": [
+      {
+        "file": "double-bass_D2_1_forte_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_D2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_1_fortissimo_arco-normal.mp3",
+        "size": 16521,
+        "path_in_zip": "double-bass_D2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_1_mezzo-forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_D2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_1_pianissimo_arco-normal.mp3",
+        "size": 12340,
+        "path_in_zip": "double-bass_D2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_1_piano_arco-normal.mp3",
+        "size": 14430,
+        "path_in_zip": "double-bass_D2_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_05_forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_D2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_05_fortissimo_arco-normal.mp3",
+        "size": 10043,
+        "path_in_zip": "double-bass_D2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_D2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_05_molto-pianissimo_arco-normal.mp3",
+        "size": 19445,
+        "path_in_zip": "double-bass_D2_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_05_pianissimo_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_D2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_05_piano_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_D2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_15_forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_D2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_15_mezzo-forte_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_D2_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_15_piano_arco-normal.mp3",
+        "size": 17565,
+        "path_in_zip": "double-bass_D2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_025_forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_D2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_025_fortissimo_arco-normal.mp3",
+        "size": 6699,
+        "path_in_zip": "double-bass_D2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 10043,
+        "path_in_zip": "double-bass_D2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_D2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_D2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_025_molto-pianissimo_arco-normal.mp3",
+        "size": 7115,
+        "path_in_zip": "double-bass_D2_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_025_piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_D2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_025_piano_pizz-normal.mp3",
+        "size": 10879,
+        "path_in_zip": "double-bass_D2_025_piano_pizz-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 57272,
+        "path_in_zip": "double-bass_D2_phrase_cresc-decresc_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D2_phrase_piano_natural-harmonic.mp3",
+        "size": 157582,
+        "path_in_zip": "double-bass_D2_phrase_piano_natural-harmonic.mp3"
+      }
+    ],
+    "D3": [
+      {
+        "file": "double-bass_D3_1_forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_D3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_1_fortissimo_arco-normal.mp3",
+        "size": 14431,
+        "path_in_zip": "double-bass_D3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_1_mezzo-forte_arco-normal.mp3",
+        "size": 14012,
+        "path_in_zip": "double-bass_D3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_1_mezzo-piano_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_D3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_1_pianissimo_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_D3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_05_forte_arco-normal.mp3",
+        "size": 9624,
+        "path_in_zip": "double-bass_D3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_05_fortissimo_arco-normal.mp3",
+        "size": 9834,
+        "path_in_zip": "double-bass_D3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_05_mezzo-forte_arco-normal.mp3",
+        "size": 9206,
+        "path_in_zip": "double-bass_D3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_05_pianissimo_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_D3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_15_forte_arco-normal.mp3",
+        "size": 17774,
+        "path_in_zip": "double-bass_D3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_15_fortissimo_arco-normal.mp3",
+        "size": 16521,
+        "path_in_zip": "double-bass_D3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_15_mezzo-piano_arco-normal.mp3",
+        "size": 17356,
+        "path_in_zip": "double-bass_D3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_15_pianissimo_arco-normal.mp3",
+        "size": 19028,
+        "path_in_zip": "double-bass_D3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_025_forte_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_D3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_025_fortissimo_arco-normal.mp3",
+        "size": 6699,
+        "path_in_zip": "double-bass_D3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 9207,
+        "path_in_zip": "double-bass_D3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_D3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_D3_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_025_mezzo-piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_D3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_025_pianissimo_arco-normal.mp3",
+        "size": 5862,
+        "path_in_zip": "double-bass_D3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D3_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 46405,
+        "path_in_zip": "double-bass_D3_phrase_cresc-decresc_arco-normal.mp3"
+      }
+    ],
+    "D4": [
+      {
+        "file": "double-bass_D4_1_forte_arco-normal.mp3",
+        "size": 14430,
+        "path_in_zip": "double-bass_D4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_1_fortissimo_arco-normal.mp3",
+        "size": 15476,
+        "path_in_zip": "double-bass_D4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_1_mezzo-forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_D4_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_1_mezzo-piano_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_D4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_05_forte_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_D4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_D4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_05_mezzo-forte_arco-normal.mp3",
+        "size": 7952,
+        "path_in_zip": "double-bass_D4_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_05_mezzo-piano_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_D4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_05_pianissimo_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_D4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_15_forte_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_D4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_15_fortissimo_arco-normal.mp3",
+        "size": 16939,
+        "path_in_zip": "double-bass_D4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_15_mezzo-forte_arco-normal.mp3",
+        "size": 15684,
+        "path_in_zip": "double-bass_D4_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_15_mezzo-piano_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_D4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_15_molto-pianissimo_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_D4_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_D4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_025_fortissimo_arco-normal.mp3",
+        "size": 6908,
+        "path_in_zip": "double-bass_D4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_025_mezzo-forte_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_D4_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_025_pianissimo_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_D4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_D4_025_piano_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_D4_025_piano_arco-normal.mp3"
+      }
+    ],
+    "E1": [
+      {
+        "file": "double-bass_E1_1_forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_E1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_1_fortissimo_arco-normal.mp3",
+        "size": 14431,
+        "path_in_zip": "double-bass_E1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_1_mezzo-forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_E1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_1_molto-pianissimo_arco-normal.mp3",
+        "size": 20072,
+        "path_in_zip": "double-bass_E1_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_1_piano_arco-normal.mp3",
+        "size": 18610,
+        "path_in_zip": "double-bass_E1_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_05_forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_E1_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_05_fortissimo_arco-normal.mp3",
+        "size": 11506,
+        "path_in_zip": "double-bass_E1_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_05_mezzo-forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_E1_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_05_molto-pianissimo_arco-normal.mp3",
+        "size": 14429,
+        "path_in_zip": "double-bass_E1_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_05_piano_arco-normal.mp3",
+        "size": 11087,
+        "path_in_zip": "double-bass_E1_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_15_forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_E1_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_15_fortissimo_arco-normal.mp3",
+        "size": 19447,
+        "path_in_zip": "double-bass_E1_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_15_mezzo-forte_arco-normal.mp3",
+        "size": 17774,
+        "path_in_zip": "double-bass_E1_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_025_forte_arco-normal.mp3",
+        "size": 7116,
+        "path_in_zip": "double-bass_E1_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_025_fortissimo_arco-normal.mp3",
+        "size": 7325,
+        "path_in_zip": "double-bass_E1_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 10252,
+        "path_in_zip": "double-bass_E1_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_E1_025_mezzo-forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_E1_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_025_pianissimo_arco-normal.mp3",
+        "size": 7325,
+        "path_in_zip": "double-bass_E1_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_025_piano_arco-normal.mp3",
+        "size": 7116,
+        "path_in_zip": "double-bass_E1_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_025_piano_pizz-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_E1_025_piano_pizz-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_forte_con-sord.mp3",
+        "size": 121220,
+        "path_in_zip": "double-bass_E1_phrase_forte_con-sord.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_forte_pizz-normal.mp3",
+        "size": 97396,
+        "path_in_zip": "double-bass_E1_phrase_forte_pizz-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_forte_pizz-tremolo.mp3",
+        "size": 93635,
+        "path_in_zip": "double-bass_E1_phrase_forte_pizz-tremolo.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_fortissimo_snap-pizz.mp3",
+        "size": 95515,
+        "path_in_zip": "double-bass_E1_phrase_fortissimo_snap-pizz.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-au-talon.mp3",
+        "size": 70438,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-au-talon.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-col-legno-tratto.mp3",
+        "size": 97396,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-col-legno-tratto.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 90709,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 100740,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-martele.mp3",
+        "size": 77752,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-martele.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-portato.mp3",
+        "size": 77334,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-portato.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 74408,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-sul-ponticello.mp3",
+        "size": 96978,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-sul-ponticello.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-sul-tasto.mp3",
+        "size": 96769,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-sul-tasto.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_arco-tenuto.mp3",
+        "size": 74408,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_arco-tenuto.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_con-sord.mp3",
+        "size": 111398,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_con-sord.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-forte_pizz-normal.mp3",
+        "size": 109935,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-forte_pizz-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_mezzo-piano_pizz-glissando.mp3",
+        "size": 113697,
+        "path_in_zip": "double-bass_E1_phrase_mezzo-piano_pizz-glissando.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_piano_natural-harmonic.mp3",
+        "size": 161553,
+        "path_in_zip": "double-bass_E1_phrase_piano_natural-harmonic.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_piano_pizz-normal.mp3",
+        "size": 108472,
+        "path_in_zip": "double-bass_E1_phrase_piano_pizz-normal.mp3"
+      },
+      {
+        "file": "double-bass_E1_phrase_piano_pizz-tremolo.mp3",
+        "size": 89455,
+        "path_in_zip": "double-bass_E1_phrase_piano_pizz-tremolo.mp3"
+      }
+    ],
+    "E2": [
+      {
+        "file": "double-bass_E2_1_forte_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_E2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_1_fortissimo_arco-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_E2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_1_mezzo-forte_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_E2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_1_mezzo-piano_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_E2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_1_molto-pianissimo_arco-normal.mp3",
+        "size": 17355,
+        "path_in_zip": "double-bass_E2_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_1_pianissimo_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_E2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_05_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_E2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_05_fortissimo_arco-normal.mp3",
+        "size": 6699,
+        "path_in_zip": "double-bass_E2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_E2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_05_mezzo-piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_E2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_05_molto-pianissimo_arco-normal.mp3",
+        "size": 10041,
+        "path_in_zip": "double-bass_E2_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_15_forte_arco-normal.mp3",
+        "size": 16102,
+        "path_in_zip": "double-bass_E2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_15_mezzo-forte_arco-normal.mp3",
+        "size": 20282,
+        "path_in_zip": "double-bass_E2_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_15_piano_arco-normal.mp3",
+        "size": 17983,
+        "path_in_zip": "double-bass_E2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_025_forte_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_E2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_E2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_025_mezzo-piano_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_E2_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_025_molto-pianissimo_arco-normal.mp3",
+        "size": 7115,
+        "path_in_zip": "double-bass_E2_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E2_phrase_mezzo-forte_arco-au-talon.mp3",
+        "size": 69602,
+        "path_in_zip": "double-bass_E2_phrase_mezzo-forte_arco-au-talon.mp3"
+      },
+      {
+        "file": "double-bass_E2_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 86738,
+        "path_in_zip": "double-bass_E2_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "double-bass_E2_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 99277,
+        "path_in_zip": "double-bass_E2_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "double-bass_E2_phrase_mezzo-forte_arco-martele.mp3",
+        "size": 77752,
+        "path_in_zip": "double-bass_E2_phrase_mezzo-forte_arco-martele.mp3"
+      },
+      {
+        "file": "double-bass_E2_phrase_mezzo-forte_arco-portato.mp3",
+        "size": 72528,
+        "path_in_zip": "double-bass_E2_phrase_mezzo-forte_arco-portato.mp3"
+      },
+      {
+        "file": "double-bass_E2_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 70229,
+        "path_in_zip": "double-bass_E2_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "double-bass_E2_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 75871,
+        "path_in_zip": "double-bass_E2_phrase_mezzo-forte_arco-staccato.mp3"
+      },
+      {
+        "file": "double-bass_E2_phrase_mezzo-forte_arco-tenuto.mp3",
+        "size": 69602,
+        "path_in_zip": "double-bass_E2_phrase_mezzo-forte_arco-tenuto.mp3"
+      }
+    ],
+    "E3": [
+      {
+        "file": "double-bass_E3_1_forte_arco-normal.mp3",
+        "size": 11714,
+        "path_in_zip": "double-bass_E3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_1_fortissimo_arco-normal.mp3",
+        "size": 14431,
+        "path_in_zip": "double-bass_E3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_1_mezzo-forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_E3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_1_mezzo-piano_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_E3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_1_pianissimo_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_E3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_05_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_E3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_05_fortissimo_arco-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_E3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_05_mezzo-forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_E3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_05_mezzo-piano_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_E3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_05_pianissimo_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_E3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_15_forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_E3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_15_fortissimo_arco-normal.mp3",
+        "size": 16312,
+        "path_in_zip": "double-bass_E3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_15_mezzo-forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_E3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_15_mezzo-piano_arco-normal.mp3",
+        "size": 17356,
+        "path_in_zip": "double-bass_E3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_15_pianissimo_arco-normal.mp3",
+        "size": 17565,
+        "path_in_zip": "double-bass_E3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_025_forte_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_E3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_025_fortissimo_arco-normal.mp3",
+        "size": 6699,
+        "path_in_zip": "double-bass_E3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_E3_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_025_mezzo-piano_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_E3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_025_pianissimo_arco-normal.mp3",
+        "size": 5862,
+        "path_in_zip": "double-bass_E3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E3_phrase_cresc-decresc_arco-normal.mp3",
+        "size": 45569,
+        "path_in_zip": "double-bass_E3_phrase_cresc-decresc_arco-normal.mp3"
+      }
+    ],
+    "E4": [
+      {
+        "file": "double-bass_E4_1_forte_arco-normal.mp3",
+        "size": 11087,
+        "path_in_zip": "double-bass_E4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_1_fortissimo_arco-normal.mp3",
+        "size": 17357,
+        "path_in_zip": "double-bass_E4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_1_mezzo-forte_arco-normal.mp3",
+        "size": 14012,
+        "path_in_zip": "double-bass_E4_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_1_mezzo-piano_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_E4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_1_molto-pianissimo_arco-normal.mp3",
+        "size": 14430,
+        "path_in_zip": "double-bass_E4_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_E4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_05_mezzo-forte_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_E4_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_05_mezzo-piano_arco-normal.mp3",
+        "size": 9624,
+        "path_in_zip": "double-bass_E4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_05_pianissimo_arco-normal.mp3",
+        "size": 8161,
+        "path_in_zip": "double-bass_E4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_05_piano_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_E4_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_15_forte_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_E4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_15_mezzo-forte_arco-normal.mp3",
+        "size": 17356,
+        "path_in_zip": "double-bass_E4_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_15_mezzo-piano_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_E4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_15_molto-pianissimo_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_E4_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_025_forte_arco-normal.mp3",
+        "size": 7116,
+        "path_in_zip": "double-bass_E4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_025_fortissimo_arco-normal.mp3",
+        "size": 7326,
+        "path_in_zip": "double-bass_E4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_025_mezzo-forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_E4_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_E4_025_pianissimo_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_E4_025_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "F#1": [
+      {
+        "file": "double-bass_Fs1_1_forte_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_Fs1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_1_fortissimo_arco-normal.mp3",
+        "size": 14222,
+        "path_in_zip": "double-bass_Fs1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_1_mezzo-forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_Fs1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_1_mezzo-piano_arco-normal.mp3",
+        "size": 14012,
+        "path_in_zip": "double-bass_Fs1_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_1_molto-pianissimo_arco-normal.mp3",
+        "size": 14220,
+        "path_in_zip": "double-bass_Fs1_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_05_forte_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_Fs1_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_05_fortissimo_arco-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_Fs1_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_05_mezzo-forte_arco-normal.mp3",
+        "size": 9624,
+        "path_in_zip": "double-bass_Fs1_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_05_mezzo-piano_arco-normal.mp3",
+        "size": 10878,
+        "path_in_zip": "double-bass_Fs1_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_05_molto-pianissimo_arco-normal.mp3",
+        "size": 10668,
+        "path_in_zip": "double-bass_Fs1_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_15_forte_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_Fs1_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_15_fortissimo_arco-normal.mp3",
+        "size": 17148,
+        "path_in_zip": "double-bass_Fs1_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_15_mezzo-forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_Fs1_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_15_molto-pianissimo_arco-normal.mp3",
+        "size": 18400,
+        "path_in_zip": "double-bass_Fs1_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_025_forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Fs1_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_025_fortissimo_arco-normal.mp3",
+        "size": 6908,
+        "path_in_zip": "double-bass_Fs1_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_025_mezzo-forte_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_Fs1_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_025_mezzo-piano_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_Fs1_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs1_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6906,
+        "path_in_zip": "double-bass_Fs1_025_molto-pianissimo_arco-normal.mp3"
+      }
+    ],
+    "F#2": [
+      {
+        "file": "double-bass_Fs2_1_forte_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_Fs2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_1_fortissimo_arco-normal.mp3",
+        "size": 13595,
+        "path_in_zip": "double-bass_Fs2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_1_mezzo-forte_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_Fs2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_1_mezzo-piano_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_Fs2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_1_molto-pianissimo_arco-normal.mp3",
+        "size": 12339,
+        "path_in_zip": "double-bass_Fs2_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_05_forte_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_Fs2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_Fs2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Fs2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_05_pianissimo_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_Fs2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_05_piano_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_Fs2_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_15_forte_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_Fs2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_15_fortissimo_arco-normal.mp3",
+        "size": 17148,
+        "path_in_zip": "double-bass_Fs2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_15_mezzo-forte_arco-normal.mp3",
+        "size": 17356,
+        "path_in_zip": "double-bass_Fs2_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_15_mezzo-piano_arco-normal.mp3",
+        "size": 17356,
+        "path_in_zip": "double-bass_Fs2_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_15_molto-pianissimo_arco-normal.mp3",
+        "size": 14220,
+        "path_in_zip": "double-bass_Fs2_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_025_forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Fs2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_025_fortissimo_arco-normal.mp3",
+        "size": 6699,
+        "path_in_zip": "double-bass_Fs2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Fs2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_025_pianissimo_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Fs2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_025_piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Fs2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_phrase_mezzo-forte_arco-detache.mp3",
+        "size": 84857,
+        "path_in_zip": "double-bass_Fs2_phrase_mezzo-forte_arco-detache.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_phrase_mezzo-forte_arco-legato.mp3",
+        "size": 96142,
+        "path_in_zip": "double-bass_Fs2_phrase_mezzo-forte_arco-legato.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_phrase_mezzo-forte_arco-martele.mp3",
+        "size": 76498,
+        "path_in_zip": "double-bass_Fs2_phrase_mezzo-forte_arco-martele.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_phrase_mezzo-forte_arco-portato.mp3",
+        "size": 71901,
+        "path_in_zip": "double-bass_Fs2_phrase_mezzo-forte_arco-portato.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_phrase_mezzo-forte_arco-spiccato.mp3",
+        "size": 68975,
+        "path_in_zip": "double-bass_Fs2_phrase_mezzo-forte_arco-spiccato.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_phrase_mezzo-forte_arco-staccato.mp3",
+        "size": 74408,
+        "path_in_zip": "double-bass_Fs2_phrase_mezzo-forte_arco-staccato.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_phrase_mezzo-forte_arco-tenuto.mp3",
+        "size": 68139,
+        "path_in_zip": "double-bass_Fs2_phrase_mezzo-forte_arco-tenuto.mp3"
+      },
+      {
+        "file": "double-bass_Fs2_phrase_mezzo-forte_arco-tremolo.mp3",
+        "size": 64168,
+        "path_in_zip": "double-bass_Fs2_phrase_mezzo-forte_arco-tremolo.mp3"
+      }
+    ],
+    "F#3": [
+      {
+        "file": "double-bass_Fs3_1_forte_arco-normal.mp3",
+        "size": 12340,
+        "path_in_zip": "double-bass_Fs3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_1_fortissimo_arco-normal.mp3",
+        "size": 14222,
+        "path_in_zip": "double-bass_Fs3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_1_mezzo-forte_arco-normal.mp3",
+        "size": 11087,
+        "path_in_zip": "double-bass_Fs3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_1_mezzo-piano_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_Fs3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_1_pianissimo_arco-normal.mp3",
+        "size": 12131,
+        "path_in_zip": "double-bass_Fs3_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_05_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Fs3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_05_fortissimo_arco-normal.mp3",
+        "size": 10879,
+        "path_in_zip": "double-bass_Fs3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_05_mezzo-forte_arco-normal.mp3",
+        "size": 8788,
+        "path_in_zip": "double-bass_Fs3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_05_mezzo-piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Fs3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_05_pianissimo_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Fs3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_15_forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_Fs3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_15_fortissimo_arco-normal.mp3",
+        "size": 17148,
+        "path_in_zip": "double-bass_Fs3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_15_mezzo-forte_arco-normal.mp3",
+        "size": 15893,
+        "path_in_zip": "double-bass_Fs3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_15_mezzo-piano_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_Fs3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_15_pianissimo_arco-normal.mp3",
+        "size": 18192,
+        "path_in_zip": "double-bass_Fs3_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_Fs3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_025_fortissimo_arco-normal.mp3",
+        "size": 7117,
+        "path_in_zip": "double-bass_Fs3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 9207,
+        "path_in_zip": "double-bass_Fs3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Fs3_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Fs3_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_025_piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Fs3_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs3_025_piano_pizz-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_Fs3_025_piano_pizz-normal.mp3"
+      }
+    ],
+    "F#4": [
+      {
+        "file": "double-bass_Fs4_1_forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_Fs4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_1_fortissimo_arco-normal.mp3",
+        "size": 14222,
+        "path_in_zip": "double-bass_Fs4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_1_mezzo-forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_Fs4_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_1_mezzo-piano_arco-normal.mp3",
+        "size": 11505,
+        "path_in_zip": "double-bass_Fs4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_1_pianissimo_arco-normal.mp3",
+        "size": 11923,
+        "path_in_zip": "double-bass_Fs4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_05_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Fs4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_05_fortissimo_arco-normal.mp3",
+        "size": 11088,
+        "path_in_zip": "double-bass_Fs4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_05_mezzo-forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_Fs4_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_05_mezzo-piano_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Fs4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_05_pianissimo_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Fs4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_15_fortissimo_arco-normal.mp3",
+        "size": 17357,
+        "path_in_zip": "double-bass_Fs4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_15_mezzo-forte_arco-normal.mp3",
+        "size": 18401,
+        "path_in_zip": "double-bass_Fs4_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_15_mezzo-piano_arco-normal.mp3",
+        "size": 19028,
+        "path_in_zip": "double-bass_Fs4_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_15_pianissimo_arco-normal.mp3",
+        "size": 17147,
+        "path_in_zip": "double-bass_Fs4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_025_forte_arco-normal.mp3",
+        "size": 7534,
+        "path_in_zip": "double-bass_Fs4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_025_fortissimo_arco-normal.mp3",
+        "size": 6908,
+        "path_in_zip": "double-bass_Fs4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_025_mezzo-forte_arco-normal.mp3",
+        "size": 7325,
+        "path_in_zip": "double-bass_Fs4_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_025_mezzo-piano_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Fs4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Fs4_025_pianissimo_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Fs4_025_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "F1": [
+      {
+        "file": "double-bass_F1_1_forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_F1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_1_fortissimo_arco-normal.mp3",
+        "size": 15058,
+        "path_in_zip": "double-bass_F1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_1_mezzo-forte_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_F1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_1_mezzo-piano_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_F1_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_1_molto-pianissimo_arco-normal.mp3",
+        "size": 14220,
+        "path_in_zip": "double-bass_F1_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_05_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_F1_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_F1_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_05_mezzo-forte_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_F1_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_05_molto-pianissimo_arco-normal.mp3",
+        "size": 8996,
+        "path_in_zip": "double-bass_F1_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_05_piano_arco-normal.mp3",
+        "size": 11296,
+        "path_in_zip": "double-bass_F1_05_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_15_forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_F1_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_15_fortissimo_arco-normal.mp3",
+        "size": 17357,
+        "path_in_zip": "double-bass_F1_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_15_mezzo-forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_F1_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_15_mezzo-piano_arco-normal.mp3",
+        "size": 18610,
+        "path_in_zip": "double-bass_F1_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_15_pianissimo_arco-normal.mp3",
+        "size": 19237,
+        "path_in_zip": "double-bass_F1_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_025_forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_F1_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_025_fortissimo_arco-normal.mp3",
+        "size": 7744,
+        "path_in_zip": "double-bass_F1_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_025_mezzo-forte_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_F1_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6906,
+        "path_in_zip": "double-bass_F1_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_025_piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_F1_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_025_piano_pizz-normal.mp3",
+        "size": 10461,
+        "path_in_zip": "double-bass_F1_025_piano_pizz-normal.mp3"
+      },
+      {
+        "file": "double-bass_F1_phrase_mezzo-forte_arco-glissando.mp3",
+        "size": 108054,
+        "path_in_zip": "double-bass_F1_phrase_mezzo-forte_arco-glissando.mp3"
+      },
+      {
+        "file": "double-bass_F1_phrase_mezzo-forte_arco-major-trill.mp3",
+        "size": 88828,
+        "path_in_zip": "double-bass_F1_phrase_mezzo-forte_arco-major-trill.mp3"
+      },
+      {
+        "file": "double-bass_F1_phrase_mezzo-forte_molto-vibrato.mp3",
+        "size": 97814,
+        "path_in_zip": "double-bass_F1_phrase_mezzo-forte_molto-vibrato.mp3"
+      },
+      {
+        "file": "double-bass_F1_phrase_mezzo-forte_non-vibrato.mp3",
+        "size": 90709,
+        "path_in_zip": "double-bass_F1_phrase_mezzo-forte_non-vibrato.mp3"
+      }
+    ],
+    "F2": [
+      {
+        "file": "double-bass_F2_1_forte_arco-normal.mp3",
+        "size": 13385,
+        "path_in_zip": "double-bass_F2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_1_fortissimo_arco-normal.mp3",
+        "size": 14849,
+        "path_in_zip": "double-bass_F2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_1_mezzo-forte_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_F2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_1_mezzo-piano_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_F2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_1_pianissimo_arco-normal.mp3",
+        "size": 12340,
+        "path_in_zip": "double-bass_F2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_05_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_F2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_F2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_F2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_05_mezzo-piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_F2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_05_molto-pianissimo_arco-normal.mp3",
+        "size": 10041,
+        "path_in_zip": "double-bass_F2_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_15_forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_F2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_15_fortissimo_arco-normal.mp3",
+        "size": 16730,
+        "path_in_zip": "double-bass_F2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_15_mezzo-forte_arco-normal.mp3",
+        "size": 17147,
+        "path_in_zip": "double-bass_F2_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_15_mezzo-piano_arco-normal.mp3",
+        "size": 17565,
+        "path_in_zip": "double-bass_F2_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_15_pianissimo_arco-normal.mp3",
+        "size": 15684,
+        "path_in_zip": "double-bass_F2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_025_forte_arco-normal.mp3",
+        "size": 7325,
+        "path_in_zip": "double-bass_F2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_025_fortissimo_arco-normal.mp3",
+        "size": 6490,
+        "path_in_zip": "double-bass_F2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_F2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6697,
+        "path_in_zip": "double-bass_F2_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F2_025_piano_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_F2_025_piano_arco-normal.mp3"
+      }
+    ],
+    "F3": [
+      {
+        "file": "double-bass_F3_1_forte_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_F3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_1_fortissimo_arco-normal.mp3",
+        "size": 14222,
+        "path_in_zip": "double-bass_F3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_1_mezzo-forte_arco-normal.mp3",
+        "size": 14012,
+        "path_in_zip": "double-bass_F3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_1_mezzo-piano_arco-normal.mp3",
+        "size": 15266,
+        "path_in_zip": "double-bass_F3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_1_molto-pianissimo_arco-normal.mp3",
+        "size": 8997,
+        "path_in_zip": "double-bass_F3_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_05_forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_F3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_05_fortissimo_arco-normal.mp3",
+        "size": 10879,
+        "path_in_zip": "double-bass_F3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_05_mezzo-forte_arco-normal.mp3",
+        "size": 9415,
+        "path_in_zip": "double-bass_F3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_05_molto-pianissimo_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_F3_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_15_forte_arco-normal.mp3",
+        "size": 15475,
+        "path_in_zip": "double-bass_F3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_15_fortissimo_arco-normal.mp3",
+        "size": 16939,
+        "path_in_zip": "double-bass_F3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_15_mezzo-forte_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_F3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_15_mezzo-piano_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_F3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_15_molto-pianissimo_arco-normal.mp3",
+        "size": 17147,
+        "path_in_zip": "double-bass_F3_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_025_forte_arco-normal.mp3",
+        "size": 5862,
+        "path_in_zip": "double-bass_F3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_025_fortissimo_arco-normal.mp3",
+        "size": 7117,
+        "path_in_zip": "double-bass_F3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_F3_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_025_mezzo-piano_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_F3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F3_025_molto-pianissimo_arco-normal.mp3",
+        "size": 4817,
+        "path_in_zip": "double-bass_F3_025_molto-pianissimo_arco-normal.mp3"
+      }
+    ],
+    "F4": [
+      {
+        "file": "double-bass_F4_1_forte_arco-normal.mp3",
+        "size": 15475,
+        "path_in_zip": "double-bass_F4_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_1_fortissimo_arco-normal.mp3",
+        "size": 16521,
+        "path_in_zip": "double-bass_F4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_1_mezzo-forte_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_F4_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_1_mezzo-piano_arco-normal.mp3",
+        "size": 12131,
+        "path_in_zip": "double-bass_F4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_1_pianissimo_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_F4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_1_piano_arco-normal.mp3",
+        "size": 16102,
+        "path_in_zip": "double-bass_F4_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_05_forte_arco-normal.mp3",
+        "size": 7743,
+        "path_in_zip": "double-bass_F4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_05_fortissimo_arco-normal.mp3",
+        "size": 10879,
+        "path_in_zip": "double-bass_F4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_05_mezzo-forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_F4_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_05_mezzo-piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_F4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_05_pianissimo_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_F4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_15_pianissimo_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_F4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_025_fortissimo_arco-normal.mp3",
+        "size": 6908,
+        "path_in_zip": "double-bass_F4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_025_mezzo-forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_F4_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_025_mezzo-piano_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_F4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_F4_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_F4_025_molto-pianissimo_arco-normal.mp3"
+      }
+    ],
+    "G#1": [
+      {
+        "file": "double-bass_Gs1_1_forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_Gs1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_1_fortissimo_arco-normal.mp3",
+        "size": 14640,
+        "path_in_zip": "double-bass_Gs1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_1_mezzo-forte_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_Gs1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_1_mezzo-piano_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Gs1_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_1_molto-pianissimo_arco-normal.mp3",
+        "size": 17773,
+        "path_in_zip": "double-bass_Gs1_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_05_forte_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Gs1_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_Gs1_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_05_mezzo-forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_Gs1_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_05_mezzo-piano_arco-normal.mp3",
+        "size": 11296,
+        "path_in_zip": "double-bass_Gs1_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_05_molto-pianissimo_arco-normal.mp3",
+        "size": 12757,
+        "path_in_zip": "double-bass_Gs1_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_05_pianissimo_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_Gs1_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_15_forte_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_Gs1_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_15_mezzo-forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_Gs1_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_15_mezzo-piano_arco-normal.mp3",
+        "size": 17774,
+        "path_in_zip": "double-bass_Gs1_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_025_forte_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_Gs1_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_025_fortissimo_arco-normal.mp3",
+        "size": 6490,
+        "path_in_zip": "double-bass_Gs1_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Gs1_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_025_mezzo-piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_Gs1_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs1_025_pianissimo_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_Gs1_025_pianissimo_arco-normal.mp3"
+      }
+    ],
+    "G#2": [
+      {
+        "file": "double-bass_Gs2_1_forte_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_Gs2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_1_fortissimo_arco-normal.mp3",
+        "size": 17148,
+        "path_in_zip": "double-bass_Gs2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_1_mezzo-forte_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_Gs2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_1_mezzo-piano_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_Gs2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_1_pianissimo_arco-normal.mp3",
+        "size": 11923,
+        "path_in_zip": "double-bass_Gs2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_1_piano_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Gs2_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_05_forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_Gs2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_Gs2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_05_mezzo-forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_Gs2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_15_forte_arco-normal.mp3",
+        "size": 21327,
+        "path_in_zip": "double-bass_Gs2_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_15_mezzo-piano_arco-normal.mp3",
+        "size": 17356,
+        "path_in_zip": "double-bass_Gs2_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_15_pianissimo_arco-normal.mp3",
+        "size": 18401,
+        "path_in_zip": "double-bass_Gs2_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_025_forte_arco-normal.mp3",
+        "size": 5862,
+        "path_in_zip": "double-bass_Gs2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_025_fortissimo_arco-normal.mp3",
+        "size": 6490,
+        "path_in_zip": "double-bass_Gs2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_Gs2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_Gs2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6488,
+        "path_in_zip": "double-bass_Gs2_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs2_025_piano_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_Gs2_025_piano_arco-normal.mp3"
+      }
+    ],
+    "G#3": [
+      {
+        "file": "double-bass_Gs3_025_mezzo-piano_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Gs3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_Gs3_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_1_forte_arco-normal.mp3",
+        "size": 12340,
+        "path_in_zip": "double-bass_Gs3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_1_fortissimo_arco-normal.mp3",
+        "size": 14222,
+        "path_in_zip": "double-bass_Gs3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_1_mezzo-forte_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_Gs3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_1_mezzo-piano_arco-normal.mp3",
+        "size": 13176,
+        "path_in_zip": "double-bass_Gs3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_1_molto-pianissimo_arco-normal.mp3",
+        "size": 12131,
+        "path_in_zip": "double-bass_Gs3_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_1_piano_arco-normal.mp3",
+        "size": 16729,
+        "path_in_zip": "double-bass_Gs3_1_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_05_forte_arco-normal.mp3",
+        "size": 10669,
+        "path_in_zip": "double-bass_Gs3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_Gs3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_05_mezzo-forte_arco-normal.mp3",
+        "size": 8997,
+        "path_in_zip": "double-bass_Gs3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_05_mezzo-piano_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_Gs3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_05_molto-pianissimo_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_Gs3_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_15_forte_arco-normal.mp3",
+        "size": 17565,
+        "path_in_zip": "double-bass_Gs3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_15_fortissimo_arco-normal.mp3",
+        "size": 17357,
+        "path_in_zip": "double-bass_Gs3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_15_mezzo-forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_Gs3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_025_forte_arco-normal.mp3",
+        "size": 5653,
+        "path_in_zip": "double-bass_Gs3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_025_fortissimo_arco-normal.mp3",
+        "size": 6490,
+        "path_in_zip": "double-bass_Gs3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_Gs3_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_Gs3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_Gs3_025_mezzo-forte_arco-normal.mp3"
+      }
+    ],
+    "G1": [
+      {
+        "file": "double-bass_G1_1_forte_arco-normal.mp3",
+        "size": 12758,
+        "path_in_zip": "double-bass_G1_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_1_fortissimo_arco-normal.mp3",
+        "size": 13804,
+        "path_in_zip": "double-bass_G1_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_1_mezzo-forte_arco-normal.mp3",
+        "size": 11923,
+        "path_in_zip": "double-bass_G1_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_1_mezzo-piano_arco-normal.mp3",
+        "size": 11714,
+        "path_in_zip": "double-bass_G1_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_1_pianissimo_arco-normal.mp3",
+        "size": 13803,
+        "path_in_zip": "double-bass_G1_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_05_forte_arco-normal.mp3",
+        "size": 9624,
+        "path_in_zip": "double-bass_G1_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_05_fortissimo_arco-normal.mp3",
+        "size": 10879,
+        "path_in_zip": "double-bass_G1_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_05_mezzo-forte_arco-normal.mp3",
+        "size": 8997,
+        "path_in_zip": "double-bass_G1_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_05_mezzo-piano_arco-normal.mp3",
+        "size": 11296,
+        "path_in_zip": "double-bass_G1_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_05_pianissimo_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_G1_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_15_forte_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_G1_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_15_fortissimo_arco-normal.mp3",
+        "size": 17357,
+        "path_in_zip": "double-bass_G1_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_15_mezzo-forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_G1_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_15_pianissimo_arco-normal.mp3",
+        "size": 18610,
+        "path_in_zip": "double-bass_G1_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_025_forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_G1_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_025_fortissimo_arco-normal.mp3",
+        "size": 6699,
+        "path_in_zip": "double-bass_G1_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_025_mezzo-forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_G1_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_025_mezzo-piano_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_G1_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_025_molto-pianissimo_arco-normal.mp3",
+        "size": 6697,
+        "path_in_zip": "double-bass_G1_025_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G1_025_piano_pizz-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_G1_025_piano_pizz-normal.mp3"
+      }
+    ],
+    "G2": [
+      {
+        "file": "double-bass_G2_1_forte_arco-normal.mp3",
+        "size": 13803,
+        "path_in_zip": "double-bass_G2_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_1_fortissimo_arco-normal.mp3",
+        "size": 14222,
+        "path_in_zip": "double-bass_G2_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_1_mezzo-forte_arco-normal.mp3",
+        "size": 13803,
+        "path_in_zip": "double-bass_G2_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_1_mezzo-piano_arco-normal.mp3",
+        "size": 10878,
+        "path_in_zip": "double-bass_G2_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_1_pianissimo_arco-normal.mp3",
+        "size": 11923,
+        "path_in_zip": "double-bass_G2_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_05_forte_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_G2_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_05_fortissimo_arco-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_G2_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_05_mezzo-forte_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_G2_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_05_mezzo-piano_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_G2_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_05_pianissimo_arco-normal.mp3",
+        "size": 10251,
+        "path_in_zip": "double-bass_G2_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_15_fortissimo_arco-normal.mp3",
+        "size": 17775,
+        "path_in_zip": "double-bass_G2_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_15_mezzo-forte_arco-normal.mp3",
+        "size": 16938,
+        "path_in_zip": "double-bass_G2_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_15_molto-pianissimo_arco-normal.mp3",
+        "size": 17146,
+        "path_in_zip": "double-bass_G2_15_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_15_piano_arco-normal.mp3",
+        "size": 19864,
+        "path_in_zip": "double-bass_G2_15_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_025_forte_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_G2_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_025_fortissimo_arco-normal.mp3",
+        "size": 6490,
+        "path_in_zip": "double-bass_G2_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_025_mezzo-forte_arco-col-legno-battuto.mp3",
+        "size": 9625,
+        "path_in_zip": "double-bass_G2_025_mezzo-forte_arco-col-legno-battuto.mp3"
+      },
+      {
+        "file": "double-bass_G2_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_G2_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_025_pianissimo_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_G2_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_025_piano_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_G2_025_piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_025_piano_pizz-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_G2_025_piano_pizz-normal.mp3"
+      },
+      {
+        "file": "double-bass_G2_phrase_piano_natural-harmonic.mp3",
+        "size": 159463,
+        "path_in_zip": "double-bass_G2_phrase_piano_natural-harmonic.mp3"
+      }
+    ],
+    "G3": [
+      {
+        "file": "double-bass_G3_1_forte_arco-normal.mp3",
+        "size": 12131,
+        "path_in_zip": "double-bass_G3_1_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_1_fortissimo_arco-normal.mp3",
+        "size": 15058,
+        "path_in_zip": "double-bass_G3_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_1_mezzo-forte_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_G3_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_1_mezzo-piano_arco-normal.mp3",
+        "size": 12549,
+        "path_in_zip": "double-bass_G3_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_1_molto-pianissimo_arco-normal.mp3",
+        "size": 18401,
+        "path_in_zip": "double-bass_G3_1_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_05_forte_arco-normal.mp3",
+        "size": 10460,
+        "path_in_zip": "double-bass_G3_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_05_fortissimo_arco-normal.mp3",
+        "size": 10043,
+        "path_in_zip": "double-bass_G3_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_05_mezzo-forte_arco-normal.mp3",
+        "size": 9833,
+        "path_in_zip": "double-bass_G3_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_05_mezzo-piano_arco-normal.mp3",
+        "size": 9624,
+        "path_in_zip": "double-bass_G3_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_05_molto-pianissimo_arco-normal.mp3",
+        "size": 12340,
+        "path_in_zip": "double-bass_G3_05_molto-pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_05_pianissimo_arco-normal.mp3",
+        "size": 5653,
+        "path_in_zip": "double-bass_G3_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_15_forte_arco-normal.mp3",
+        "size": 16520,
+        "path_in_zip": "double-bass_G3_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_15_fortissimo_arco-normal.mp3",
+        "size": 17775,
+        "path_in_zip": "double-bass_G3_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_15_mezzo-forte_arco-normal.mp3",
+        "size": 15893,
+        "path_in_zip": "double-bass_G3_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_15_mezzo-piano_arco-normal.mp3",
+        "size": 17565,
+        "path_in_zip": "double-bass_G3_15_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_025_forte_arco-normal.mp3",
+        "size": 7116,
+        "path_in_zip": "double-bass_G3_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_025_fortissimo_arco-normal.mp3",
+        "size": 7117,
+        "path_in_zip": "double-bass_G3_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_025_mezzo-forte_arco-normal.mp3",
+        "size": 6071,
+        "path_in_zip": "double-bass_G3_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_025_mezzo-piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_G3_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_025_pianissimo_arco-normal.mp3",
+        "size": 12340,
+        "path_in_zip": "double-bass_G3_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G3_025_piano_pizz-normal.mp3",
+        "size": 10670,
+        "path_in_zip": "double-bass_G3_025_piano_pizz-normal.mp3"
+      }
+    ],
+    "G4": [
+      {
+        "file": "double-bass_G4_1_fortissimo_arco-normal.mp3",
+        "size": 14849,
+        "path_in_zip": "double-bass_G4_1_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_1_mezzo-forte_arco-normal.mp3",
+        "size": 14430,
+        "path_in_zip": "double-bass_G4_1_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_1_mezzo-piano_arco-normal.mp3",
+        "size": 15893,
+        "path_in_zip": "double-bass_G4_1_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_1_pianissimo_arco-normal.mp3",
+        "size": 14639,
+        "path_in_zip": "double-bass_G4_1_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_05_forte_arco-normal.mp3",
+        "size": 12967,
+        "path_in_zip": "double-bass_G4_05_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_05_fortissimo_arco-normal.mp3",
+        "size": 11088,
+        "path_in_zip": "double-bass_G4_05_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_05_mezzo-forte_arco-normal.mp3",
+        "size": 8997,
+        "path_in_zip": "double-bass_G4_05_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_05_mezzo-piano_arco-normal.mp3",
+        "size": 13594,
+        "path_in_zip": "double-bass_G4_05_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_05_pianissimo_arco-normal.mp3",
+        "size": 10042,
+        "path_in_zip": "double-bass_G4_05_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_15_forte_arco-normal.mp3",
+        "size": 20909,
+        "path_in_zip": "double-bass_G4_15_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_15_fortissimo_arco-normal.mp3",
+        "size": 34493,
+        "path_in_zip": "double-bass_G4_15_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_15_mezzo-forte_arco-normal.mp3",
+        "size": 20073,
+        "path_in_zip": "double-bass_G4_15_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_15_pianissimo_arco-normal.mp3",
+        "size": 16311,
+        "path_in_zip": "double-bass_G4_15_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_025_forte_arco-normal.mp3",
+        "size": 6907,
+        "path_in_zip": "double-bass_G4_025_forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_025_fortissimo_arco-normal.mp3",
+        "size": 7117,
+        "path_in_zip": "double-bass_G4_025_fortissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_025_mezzo-forte_arco-normal.mp3",
+        "size": 6280,
+        "path_in_zip": "double-bass_G4_025_mezzo-forte_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_025_mezzo-piano_arco-normal.mp3",
+        "size": 9624,
+        "path_in_zip": "double-bass_G4_025_mezzo-piano_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_025_pianissimo_arco-normal.mp3",
+        "size": 6698,
+        "path_in_zip": "double-bass_G4_025_pianissimo_arco-normal.mp3"
+      },
+      {
+        "file": "double-bass_G4_025_piano_arco-normal.mp3",
+        "size": 6489,
+        "path_in_zip": "double-bass_G4_025_piano_arco-normal.mp3"
+      }
+    ]
+  }
+}

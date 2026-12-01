@@ -1,0 +1,1802 @@
+{
+  "instrument": "meta_nylon_guitar",
+  "source": "Meta Open Sound (CC0)",
+  "zip": "meta-nylon-guitar-ogg.zip",
+  "total_samples": 348,
+  "notes": {
+    "A2": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_A2_01.ogg",
+        "size": 101583,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_A2_01.ogg",
+        "size": 94086,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_A2_01.ogg",
+        "size": 104601,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_A2_01.ogg",
+        "size": 91567,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_A2_01.ogg",
+        "size": 97744,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_A2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_A2_01.ogg",
+        "size": 118130,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_A2_01.ogg"
+      }
+    ],
+    "A3": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_A3_01.ogg",
+        "size": 42270,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_A3_01.ogg",
+        "size": 49803,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_A3_01.ogg",
+        "size": 69835,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_A3_01.ogg",
+        "size": 63624,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_A3_01.ogg",
+        "size": 71657,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_A3_01.ogg",
+        "size": 88197,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_A3_01.ogg",
+        "size": 44661,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_A3_01.ogg",
+        "size": 41499,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_A3_01.ogg",
+        "size": 49025,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_A3_01.ogg",
+        "size": 47813,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_A3_01.ogg",
+        "size": 63886,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_A3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_A3_01.ogg",
+        "size": 72208,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_A3_01.ogg"
+      }
+    ],
+    "A4": [
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_A4_01.ogg",
+        "size": 38902,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_A4_01.ogg",
+        "size": 43492,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_A4_01.ogg",
+        "size": 49076,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_A4_01.ogg",
+        "size": 30388,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_A4_01.ogg",
+        "size": 37380,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_A4_01.ogg",
+        "size": 41338,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_A4_01.ogg",
+        "size": 33805,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_A4_01.ogg",
+        "size": 27327,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_A4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_A4_01.ogg",
+        "size": 33566,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_A4_01.ogg"
+      }
+    ],
+    "A5": [
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_A5_01.ogg",
+        "size": 18750,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_A5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_A5_01.ogg",
+        "size": 19155,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_A5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_A5_01.ogg",
+        "size": 28147,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_A5_01.ogg"
+      }
+    ],
+    "B2": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_B2_01.ogg",
+        "size": 66866,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_B2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_B2_01.ogg",
+        "size": 69022,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_B2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_B2_01.ogg",
+        "size": 65176,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_B2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_B2_01.ogg",
+        "size": 67561,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_B2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_B2_01.ogg",
+        "size": 64838,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_B2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_B2_01.ogg",
+        "size": 86265,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_B2_01.ogg"
+      }
+    ],
+    "B3": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_B3_01.ogg",
+        "size": 40501,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_B3_01.ogg",
+        "size": 50316,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_B3_01.ogg",
+        "size": 51833,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_B3_01.ogg",
+        "size": 41191,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_B3_01.ogg",
+        "size": 40344,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_B3_01.ogg",
+        "size": 42013,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_B3_01.ogg",
+        "size": 64890,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_B3_01.ogg",
+        "size": 63227,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_B3_01.ogg",
+        "size": 65551,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_B3_01.ogg",
+        "size": 45258,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_B3_01.ogg",
+        "size": 49875,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_B3_01.ogg",
+        "size": 57518,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_B3_01.ogg",
+        "size": 33827,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_B3_01.ogg",
+        "size": 29119,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_B3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_B3_01.ogg",
+        "size": 32398,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_B3_01.ogg"
+      }
+    ],
+    "B4": [
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_B4_01.ogg",
+        "size": 29031,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_B4_01.ogg",
+        "size": 32419,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_B4_01.ogg",
+        "size": 32773,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_B4_01.ogg",
+        "size": 25933,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_B4_01.ogg",
+        "size": 23371,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_B4_01.ogg",
+        "size": 25306,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_B4_01.ogg",
+        "size": 22097,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_B4_01.ogg",
+        "size": 29360,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_B4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_B4_01.ogg",
+        "size": 31276,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_B4_01.ogg"
+      }
+    ],
+    "B5": [
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_B5_01.ogg",
+        "size": 17627,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_B5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_B5_01.ogg",
+        "size": 18762,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_B5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_B5_01.ogg",
+        "size": 20980,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_B5_01.ogg"
+      }
+    ],
+    "C3": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_C3_01.ogg",
+        "size": 79431,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_C3_01.ogg",
+        "size": 87844,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_C3_01.ogg",
+        "size": 90862,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_C3_01.ogg",
+        "size": 54235,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_C3_01.ogg",
+        "size": 62819,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_C3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_C3_01.ogg",
+        "size": 76321,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_C3_01.ogg"
+      }
+    ],
+    "C4": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_C4_01.ogg",
+        "size": 39130,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_C4_01.ogg",
+        "size": 40977,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_C4_01.ogg",
+        "size": 44983,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_C4_01.ogg",
+        "size": 39067,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_C4_01.ogg",
+        "size": 37620,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_C4_01.ogg",
+        "size": 35904,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_C4_01.ogg",
+        "size": 52506,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_C4_01.ogg",
+        "size": 55710,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_C4_01.ogg",
+        "size": 57810,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_C4_01.ogg",
+        "size": 51555,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_C4_01.ogg",
+        "size": 50174,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_C4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_C4_01.ogg",
+        "size": 49644,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_C4_01.ogg"
+      }
+    ],
+    "C5": [
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_C5_01.ogg",
+        "size": 21799,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_C5_01.ogg",
+        "size": 23957,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_C5_01.ogg",
+        "size": 24330,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_C5_01.ogg",
+        "size": 17027,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_C5_01.ogg",
+        "size": 18725,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_C5_01.ogg",
+        "size": 20008,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_C5_01.ogg",
+        "size": 20465,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_C5_01.ogg",
+        "size": 25707,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_C5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_C5_01.ogg",
+        "size": 26584,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_C5_01.ogg"
+      }
+    ],
+    "D3": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_D3_01.ogg",
+        "size": 84240,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_D3_01.ogg",
+        "size": 90597,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_D3_01.ogg",
+        "size": 100156,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_D3_01.ogg",
+        "size": 97995,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_D3_01.ogg",
+        "size": 92650,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_D3_01.ogg",
+        "size": 100654,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_D3_01.ogg",
+        "size": 66754,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_D3_01.ogg",
+        "size": 77223,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_D3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_D3_01.ogg",
+        "size": 83879,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_D3_01.ogg"
+      }
+    ],
+    "D4": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_D4_01.ogg",
+        "size": 58449,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_D4_01.ogg",
+        "size": 58953,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_D4_01.ogg",
+        "size": 58887,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_D4_01.ogg",
+        "size": 48368,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_D4_01.ogg",
+        "size": 42940,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_D4_01.ogg",
+        "size": 48033,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_D4_01.ogg",
+        "size": 48673,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_D4_01.ogg",
+        "size": 66130,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_D4_01.ogg",
+        "size": 59081,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_D4_01.ogg",
+        "size": 53935,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_D4_01.ogg",
+        "size": 53959,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_D4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_D4_01.ogg",
+        "size": 60371,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_D4_01.ogg"
+      }
+    ],
+    "D5": [
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_D5_01.ogg",
+        "size": 17411,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_D5_01.ogg",
+        "size": 23464,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_D5_01.ogg",
+        "size": 23088,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_D5_01.ogg",
+        "size": 16312,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_D5_01.ogg",
+        "size": 24761,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_D5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_D5_01.ogg",
+        "size": 25818,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_D5_01.ogg"
+      }
+    ],
+    "E2": [
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_E2_01.ogg",
+        "size": 77832,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_E2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_E2_01.ogg",
+        "size": 95801,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_E2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_E2_01.ogg",
+        "size": 73132,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_E2_01.ogg"
+      }
+    ],
+    "E3": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_E3_01.ogg",
+        "size": 83474,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_E3_01.ogg",
+        "size": 32000,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_E3_01.ogg",
+        "size": 88775,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_E3_01.ogg",
+        "size": 67345,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_E3_01.ogg",
+        "size": 70226,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_E3_01.ogg",
+        "size": 74781,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_E3_01.ogg",
+        "size": 51882,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_E3_01.ogg",
+        "size": 72638,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_E3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_E3_01.ogg",
+        "size": 106246,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_E3_01.ogg"
+      }
+    ],
+    "E4": [
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_E4_01.ogg",
+        "size": 46515,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_E4_01.ogg",
+        "size": 46506,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_E4_01.ogg",
+        "size": 48820,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_E4_01.ogg",
+        "size": 47126,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_E4_01.ogg",
+        "size": 48528,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_E4_01.ogg",
+        "size": 56148,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_E4_01.ogg",
+        "size": 48131,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_E4_01.ogg",
+        "size": 43369,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_E4_01.ogg",
+        "size": 50199,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_E4_01.ogg",
+        "size": 44864,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_E4_01.ogg",
+        "size": 47464,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_E4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_E4_01.ogg",
+        "size": 51113,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_E4_01.ogg"
+      }
+    ],
+    "E5": [
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_E5_01.ogg",
+        "size": 23590,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_E5_01.ogg",
+        "size": 19445,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_E5_01.ogg",
+        "size": 26566,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_E5_01.ogg",
+        "size": 16869,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_E5_01.ogg",
+        "size": 24559,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_E5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_E5_01.ogg",
+        "size": 23849,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_E5_01.ogg"
+      }
+    ],
+    "F2": [
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_F2_01.ogg",
+        "size": 76657,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_F2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_F2_01.ogg",
+        "size": 82211,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_F2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_F2_01.ogg",
+        "size": 74222,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_F2_01.ogg"
+      }
+    ],
+    "F3": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_F3_01.ogg",
+        "size": 50479,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_F3_01.ogg",
+        "size": 51175,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_F3_01.ogg",
+        "size": 50964,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_F3_01.ogg",
+        "size": 54782,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_F3_01.ogg",
+        "size": 61013,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_F3_01.ogg",
+        "size": 62170,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_F3_01.ogg",
+        "size": 36416,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_F3_01.ogg",
+        "size": 43439,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_F3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_F3_01.ogg",
+        "size": 54434,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_F3_01.ogg"
+      }
+    ],
+    "F4": [
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_F4_01.ogg",
+        "size": 35944,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_F4_01.ogg",
+        "size": 39231,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_F4_01.ogg",
+        "size": 45710,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_F4_01.ogg",
+        "size": 38073,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_F4_01.ogg",
+        "size": 60274,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_F4_01.ogg",
+        "size": 46867,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_F4_01.ogg",
+        "size": 43592,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_F4_01.ogg",
+        "size": 45375,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_F4_01.ogg",
+        "size": 43182,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_F4_01.ogg",
+        "size": 39778,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_F4_01.ogg",
+        "size": 38344,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_F4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_F4_01.ogg",
+        "size": 40280,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_F4_01.ogg"
+      }
+    ],
+    "F5": [
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_F5_01.ogg",
+        "size": 18799,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_F5_01.ogg",
+        "size": 16727,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_F5_01.ogg",
+        "size": 20852,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_F5_01.ogg",
+        "size": 18011,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_F5_01.ogg",
+        "size": 21321,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_F5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_F5_01.ogg",
+        "size": 26133,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_F5_01.ogg"
+      }
+    ],
+    "G2": [
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_G2_01.ogg",
+        "size": 79197,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_G2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_G2_01.ogg",
+        "size": 69257,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_G2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_G2_01.ogg",
+        "size": 79530,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_G2_01.ogg"
+      }
+    ],
+    "G3": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_G3_01.ogg",
+        "size": 68607,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_G3_01.ogg",
+        "size": 54627,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_G3_01.ogg",
+        "size": 63019,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_G3_01.ogg",
+        "size": 59905,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_G3_01.ogg",
+        "size": 61397,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_G3_01.ogg",
+        "size": 64358,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_G3_01.ogg",
+        "size": 49013,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_G3_01.ogg",
+        "size": 49696,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_G3_01.ogg",
+        "size": 36883,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_G3_01.ogg",
+        "size": 49844,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_G3_01.ogg",
+        "size": 65344,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_G3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_G3_01.ogg",
+        "size": 74931,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_G3_01.ogg"
+      }
+    ],
+    "G4": [
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_G4_01.ogg",
+        "size": 34808,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_G4_01.ogg",
+        "size": 40463,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_G4_01.ogg",
+        "size": 44396,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_G4_01.ogg",
+        "size": 38310,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_G4_01.ogg",
+        "size": 40918,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_G4_01.ogg",
+        "size": 40607,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_G4_01.ogg",
+        "size": 27924,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_G4_01.ogg",
+        "size": 32843,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_G4_01.ogg",
+        "size": 35758,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_G4_01.ogg",
+        "size": 35869,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_G4_01.ogg",
+        "size": 39584,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_G4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_G4_01.ogg",
+        "size": 43712,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_G4_01.ogg"
+      }
+    ],
+    "G5": [
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_G5_01.ogg",
+        "size": 18750,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_G5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_G5_01.ogg",
+        "size": 21205,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_G5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_G5_01.ogg",
+        "size": 22538,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_G5_01.ogg"
+      }
+    ],
+    "unknown": [
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_As2_01.ogg",
+        "size": 64844,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_As3_01.ogg",
+        "size": 40944,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_Cs3_01.ogg",
+        "size": 61917,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_Cs4_01.ogg",
+        "size": 40577,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_Ds3_01.ogg",
+        "size": 112551,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_Ds4_01.ogg",
+        "size": 33237,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_Fs3_01.ogg",
+        "size": 49155,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel01Finger_Gs3_01.ogg",
+        "size": 34067,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel01Finger_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_As2_01.ogg",
+        "size": 60186,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_As3_01.ogg",
+        "size": 45605,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_Cs3_01.ogg",
+        "size": 54326,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_Cs4_01.ogg",
+        "size": 45272,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_Ds3_01.ogg",
+        "size": 116125,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_Ds4_01.ogg",
+        "size": 32299,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_Fs3_01.ogg",
+        "size": 67626,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel02Pick_Gs3_01.ogg",
+        "size": 37623,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_As2_01.ogg",
+        "size": 86632,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_As3_01.ogg",
+        "size": 60738,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_Cs3_01.ogg",
+        "size": 61520,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_Cs4_01.ogg",
+        "size": 49091,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_Ds3_01.ogg",
+        "size": 112364,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_Ds4_01.ogg",
+        "size": 37885,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_Fs3_01.ogg",
+        "size": 60673,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringA_Vel03Pick_Gs3_01.ogg",
+        "size": 48312,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel03Pick_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_As4_01.ogg",
+        "size": 32833,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_Cs4_01.ogg",
+        "size": 34055,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_Cs5_01.ogg",
+        "size": 22658,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_Ds4_01.ogg",
+        "size": 53377,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_Ds5_01.ogg",
+        "size": 20883,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_Fs4_01.ogg",
+        "size": 44955,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel01Finger_Gs4_01.ogg",
+        "size": 38554,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel01Finger_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_As4_01.ogg",
+        "size": 38672,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_Cs4_01.ogg",
+        "size": 33097,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_Cs5_01.ogg",
+        "size": 26919,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_Ds4_01.ogg",
+        "size": 51734,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_Ds5_01.ogg",
+        "size": 19394,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_Fs4_01.ogg",
+        "size": 48053,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel02Pick_Gs4_01.ogg",
+        "size": 39080,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_As4_01.ogg",
+        "size": 43144,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_Cs4_01.ogg",
+        "size": 36770,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_Cs5_01.ogg",
+        "size": 27872,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_Ds4_01.ogg",
+        "size": 55472,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_Ds5_01.ogg",
+        "size": 26086,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_Fs4_01.ogg",
+        "size": 48557,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringB_Vel03Pick_Gs4_01.ogg",
+        "size": 39107,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel03Pick_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_As3_01.ogg",
+        "size": 55458,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_Cs4_01.ogg",
+        "size": 41519,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_Ds3_01.ogg",
+        "size": 76070,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_Ds4_01.ogg",
+        "size": 52207,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_Fs3_01.ogg",
+        "size": 58905,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_Fs4_01.ogg",
+        "size": 40140,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_Gs3_01.ogg",
+        "size": 40506,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel01Finger_Gs4_01.ogg",
+        "size": 20093,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel01Finger_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_As3_01.ogg",
+        "size": 63661,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_Cs4_01.ogg",
+        "size": 50935,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_Ds3_01.ogg",
+        "size": 80052,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_Ds4_01.ogg",
+        "size": 42059,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_Fs3_01.ogg",
+        "size": 69695,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_Fs4_01.ogg",
+        "size": 43853,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_Gs3_01.ogg",
+        "size": 46493,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel02Pick_Gs4_01.ogg",
+        "size": 26482,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel02Pick_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_As3_01.ogg",
+        "size": 71946,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_Cs4_01.ogg",
+        "size": 46439,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_Ds3_01.ogg",
+        "size": 79158,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_Ds4_01.ogg",
+        "size": 39490,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_Fs3_01.ogg",
+        "size": 66190,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_Fs4_01.ogg",
+        "size": 43257,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_Gs3_01.ogg",
+        "size": 49081,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringD_Vel03Pick_Gs4_01.ogg",
+        "size": 32279,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringD_Vel03Pick_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_As3_01.ogg",
+        "size": 38061,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_As4_01.ogg",
+        "size": 33071,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_Cs4_01.ogg",
+        "size": 53892,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_Cs5_01.ogg",
+        "size": 17829,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_Ds4_01.ogg",
+        "size": 39369,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_Fs4_01.ogg",
+        "size": 33653,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_Gs3_01.ogg",
+        "size": 34436,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel01Finger_Gs4_01.ogg",
+        "size": 21909,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel01Finger_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_As3_01.ogg",
+        "size": 45374,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_As4_01.ogg",
+        "size": 34091,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_Cs4_01.ogg",
+        "size": 52041,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_Cs5_01.ogg",
+        "size": 16163,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_Ds4_01.ogg",
+        "size": 63647,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_Fs4_01.ogg",
+        "size": 32409,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_Gs3_01.ogg",
+        "size": 34678,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel02Pick_Gs4_01.ogg",
+        "size": 27705,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel02Pick_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_As3_01.ogg",
+        "size": 50556,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_As4_01.ogg",
+        "size": 30646,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_Cs4_01.ogg",
+        "size": 49371,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_Cs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_Cs5_01.ogg",
+        "size": 20542,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_Ds4_01.ogg",
+        "size": 61989,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_Ds4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_Fs4_01.ogg",
+        "size": 48042,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_Gs3_01.ogg",
+        "size": 40180,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringG_Vel03Pick_Gs4_01.ogg",
+        "size": 30558,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringG_Vel03Pick_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_As4_01.ogg",
+        "size": 20884,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_As5_01.ogg",
+        "size": 18013,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_As5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_Cs5_01.ogg",
+        "size": 23324,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_Ds5_01.ogg",
+        "size": 19882,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_Fs4_01.ogg",
+        "size": 33598,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_Fs5_01.ogg",
+        "size": 19202,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_Fs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_Gs4_01.ogg",
+        "size": 33017,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel01Finger_Gs5_01.ogg",
+        "size": 14058,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel01Finger_Gs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_As4_01.ogg",
+        "size": 31960,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_As5_01.ogg",
+        "size": 17900,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_As5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_Cs5_01.ogg",
+        "size": 25789,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_Ds5_01.ogg",
+        "size": 24891,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_Fs4_01.ogg",
+        "size": 35326,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_Fs5_01.ogg",
+        "size": 23187,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_Fs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_Gs4_01.ogg",
+        "size": 35091,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel02Pick_Gs5_01.ogg",
+        "size": 21359,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_Gs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_As4_01.ogg",
+        "size": 31901,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_As4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_As5_01.ogg",
+        "size": 20863,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_As5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_Cs5_01.ogg",
+        "size": 31131,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_Cs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_Ds5_01.ogg",
+        "size": 22054,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_Ds5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_Fs4_01.ogg",
+        "size": 37378,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_Fs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_Fs5_01.ogg",
+        "size": 21972,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_Fs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_Gs4_01.ogg",
+        "size": 38313,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_Gs4_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringHighE_Vel03Pick_Gs5_01.ogg",
+        "size": 24038,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel03Pick_Gs5_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_As2_01.ogg",
+        "size": 70070,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_As3_01.ogg",
+        "size": 31081,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_Cs3_01.ogg",
+        "size": 77618,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_Ds3_01.ogg",
+        "size": 85375,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_Fs2_01.ogg",
+        "size": 59690,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_Fs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_Fs3_01.ogg",
+        "size": 38375,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_Gs2_01.ogg",
+        "size": 93733,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_Gs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel01Finger_Gs3_01.ogg",
+        "size": 36330,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel01Finger_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_As2_01.ogg",
+        "size": 76838,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_As3_01.ogg",
+        "size": 29715,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_Cs3_01.ogg",
+        "size": 66338,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_Ds3_01.ogg",
+        "size": 54071,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_Fs2_01.ogg",
+        "size": 65596,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_Fs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_Fs3_01.ogg",
+        "size": 42744,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_Gs2_01.ogg",
+        "size": 69505,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_Gs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel02Pick_Gs3_01.ogg",
+        "size": 42443,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_Gs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_As2_01.ogg",
+        "size": 82531,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_As2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_As3_01.ogg",
+        "size": 41439,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_As3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_Cs3_01.ogg",
+        "size": 75593,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_Cs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_Ds3_01.ogg",
+        "size": 92889,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_Ds3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_Fs2_01.ogg",
+        "size": 92349,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_Fs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_Fs3_01.ogg",
+        "size": 66471,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_Fs3_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_Gs2_01.ogg",
+        "size": 89213,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_Gs2_01.ogg"
+      },
+      {
+        "file": "INSGuitarNylon_StringLowE_Vel03Pick_Gs3_01.ogg",
+        "size": 42884,
+        "path_in_zip": "meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel03Pick_Gs3_01.ogg"
+      }
+    ]
+  }
+}

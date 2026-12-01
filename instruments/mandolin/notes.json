@@ -1,0 +1,486 @@
+{
+  "instrument": "mandolin",
+  "name": "mandolin",
+  "zip": "mandolin.zip",
+  "total_samples": 80,
+  "notes": {
+    "A#3": [
+      {
+        "file": "mandolin_As3_very-long_forte_tremolo.mp3",
+        "size": 45349,
+        "path_in_zip": "mandolin_As3_very-long_forte_tremolo.mp3"
+      },
+      {
+        "file": "mandolin_As3_very-long_piano_normal.mp3",
+        "size": 38452,
+        "path_in_zip": "mandolin_As3_very-long_piano_normal.mp3"
+      }
+    ],
+    "A#4": [
+      {
+        "file": "mandolin_As4_very-long_piano_normal.mp3",
+        "size": 40333,
+        "path_in_zip": "mandolin_As4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_As4_very-long_piano_tremolo.mp3",
+        "size": 35631,
+        "path_in_zip": "mandolin_As4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "A#5": [
+      {
+        "file": "mandolin_As5_very-long_piano_normal.mp3",
+        "size": 42214,
+        "path_in_zip": "mandolin_As5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_As5_very-long_piano_tremolo.mp3",
+        "size": 40333,
+        "path_in_zip": "mandolin_As5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "A3": [
+      {
+        "file": "mandolin_A3_very-long_forte_tremolo.mp3",
+        "size": 47857,
+        "path_in_zip": "mandolin_A3_very-long_forte_tremolo.mp3"
+      },
+      {
+        "file": "mandolin_A3_very-long_piano_normal.mp3",
+        "size": 41587,
+        "path_in_zip": "mandolin_A3_very-long_piano_normal.mp3"
+      }
+    ],
+    "A4": [
+      {
+        "file": "mandolin_A4_very-long_forte_tremolo.mp3",
+        "size": 31243,
+        "path_in_zip": "mandolin_A4_very-long_forte_tremolo.mp3"
+      },
+      {
+        "file": "mandolin_A4_very-long_piano_normal.mp3",
+        "size": 43154,
+        "path_in_zip": "mandolin_A4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_A4_very-long_piano_tremolo.mp3",
+        "size": 31870,
+        "path_in_zip": "mandolin_A4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "A5": [
+      {
+        "file": "mandolin_A5_very-long_forte_tremolo.mp3",
+        "size": 45035,
+        "path_in_zip": "mandolin_A5_very-long_forte_tremolo.mp3"
+      },
+      {
+        "file": "mandolin_A5_very-long_piano_normal.mp3",
+        "size": 37825,
+        "path_in_zip": "mandolin_A5_very-long_piano_normal.mp3"
+      }
+    ],
+    "A6": [
+      {
+        "file": "mandolin_A6_very-long_piano_normal.mp3",
+        "size": 39706,
+        "path_in_zip": "mandolin_A6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_A6_very-long_piano_tremolo.mp3",
+        "size": 37512,
+        "path_in_zip": "mandolin_A6_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "B3": [
+      {
+        "file": "mandolin_B3_very-long_piano_normal.mp3",
+        "size": 39706,
+        "path_in_zip": "mandolin_B3_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_B3_very-long_piano_tremolo.mp3",
+        "size": 38766,
+        "path_in_zip": "mandolin_B3_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "B4": [
+      {
+        "file": "mandolin_B4_very-long_piano_normal.mp3",
+        "size": 37199,
+        "path_in_zip": "mandolin_B4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_B4_very-long_piano_tremolo.mp3",
+        "size": 37825,
+        "path_in_zip": "mandolin_B4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "B5": [
+      {
+        "file": "mandolin_B5_very-long_piano_normal.mp3",
+        "size": 43468,
+        "path_in_zip": "mandolin_B5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_B5_very-long_piano_tremolo.mp3",
+        "size": 48483,
+        "path_in_zip": "mandolin_B5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "C#4": [
+      {
+        "file": "mandolin_Cs4_very-long_piano_normal.mp3",
+        "size": 43154,
+        "path_in_zip": "mandolin_Cs4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Cs4_very-long_piano_tremolo.mp3",
+        "size": 31243,
+        "path_in_zip": "mandolin_Cs4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "C#5": [
+      {
+        "file": "mandolin_Cs5_very-long_piano_normal.mp3",
+        "size": 28735,
+        "path_in_zip": "mandolin_Cs5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Cs5_very-long_piano_tremolo.mp3",
+        "size": 39393,
+        "path_in_zip": "mandolin_Cs5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "C#6": [
+      {
+        "file": "mandolin_Cs6_very-long_piano_normal.mp3",
+        "size": 28735,
+        "path_in_zip": "mandolin_Cs6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Cs6_very-long_piano_tremolo.mp3",
+        "size": 37825,
+        "path_in_zip": "mandolin_Cs6_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "C4": [
+      {
+        "file": "mandolin_C4_very-long_piano_normal.mp3",
+        "size": 36885,
+        "path_in_zip": "mandolin_C4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_C4_very-long_piano_tremolo.mp3",
+        "size": 36258,
+        "path_in_zip": "mandolin_C4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "C5": [
+      {
+        "file": "mandolin_C5_very-long_piano_normal.mp3",
+        "size": 42528,
+        "path_in_zip": "mandolin_C5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_C5_very-long_piano_tremolo.mp3",
+        "size": 36572,
+        "path_in_zip": "mandolin_C5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "C6": [
+      {
+        "file": "mandolin_C6_very-long_piano_normal.mp3",
+        "size": 28108,
+        "path_in_zip": "mandolin_C6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_C6_very-long_piano_tremolo.mp3",
+        "size": 39706,
+        "path_in_zip": "mandolin_C6_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "D#4": [
+      {
+        "file": "mandolin_Ds4_very-long_piano_normal.mp3",
+        "size": 38766,
+        "path_in_zip": "mandolin_Ds4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Ds4_very-long_piano_tremolo.mp3",
+        "size": 43781,
+        "path_in_zip": "mandolin_Ds4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "D#5": [
+      {
+        "file": "mandolin_Ds5_very-long_piano_normal.mp3",
+        "size": 41901,
+        "path_in_zip": "mandolin_Ds5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Ds5_very-long_piano_tremolo.mp3",
+        "size": 35945,
+        "path_in_zip": "mandolin_Ds5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "D#6": [
+      {
+        "file": "mandolin_Ds6_very-long_piano_normal.mp3",
+        "size": 35945,
+        "path_in_zip": "mandolin_Ds6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Ds6_very-long_piano_tremolo.mp3",
+        "size": 41901,
+        "path_in_zip": "mandolin_Ds6_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "D4": [
+      {
+        "file": "mandolin_D4_very-long_piano_normal.mp3",
+        "size": 43154,
+        "path_in_zip": "mandolin_D4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_D4_very-long_piano_tremolo.mp3",
+        "size": 42214,
+        "path_in_zip": "mandolin_D4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "D5": [
+      {
+        "file": "mandolin_D5_very-long_forte_tremolo.mp3",
+        "size": 48797,
+        "path_in_zip": "mandolin_D5_very-long_forte_tremolo.mp3"
+      },
+      {
+        "file": "mandolin_D5_very-long_piano_normal.mp3",
+        "size": 43154,
+        "path_in_zip": "mandolin_D5_very-long_piano_normal.mp3"
+      }
+    ],
+    "D6": [
+      {
+        "file": "mandolin_D6_very-long_piano_normal.mp3",
+        "size": 29048,
+        "path_in_zip": "mandolin_D6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_D6_very-long_piano_tremolo.mp3",
+        "size": 38139,
+        "path_in_zip": "mandolin_D6_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "E4": [
+      {
+        "file": "mandolin_E4_very-long_piano_normal.mp3",
+        "size": 37825,
+        "path_in_zip": "mandolin_E4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_E4_very-long_piano_tremolo.mp3",
+        "size": 43154,
+        "path_in_zip": "mandolin_E4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "E5": [
+      {
+        "file": "mandolin_E5_very-long_piano_normal.mp3",
+        "size": 45662,
+        "path_in_zip": "mandolin_E5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_E5_very-long_piano_tremolo.mp3",
+        "size": 43154,
+        "path_in_zip": "mandolin_E5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "E6": [
+      {
+        "file": "mandolin_E6_very-long_piano_normal.mp3",
+        "size": 42841,
+        "path_in_zip": "mandolin_E6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_E6_very-long_piano_tremolo.mp3",
+        "size": 33437,
+        "path_in_zip": "mandolin_E6_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "F#4": [
+      {
+        "file": "mandolin_Fs4_very-long_piano_normal.mp3",
+        "size": 42214,
+        "path_in_zip": "mandolin_Fs4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Fs4_very-long_piano_tremolo.mp3",
+        "size": 38139,
+        "path_in_zip": "mandolin_Fs4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "F#5": [
+      {
+        "file": "mandolin_Fs5_very-long_piano_normal.mp3",
+        "size": 43154,
+        "path_in_zip": "mandolin_Fs5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Fs5_very-long_piano_tremolo.mp3",
+        "size": 37199,
+        "path_in_zip": "mandolin_Fs5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "F#6": [
+      {
+        "file": "mandolin_Fs6_very-long_piano_normal.mp3",
+        "size": 38766,
+        "path_in_zip": "mandolin_Fs6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Fs6_very-long_piano_tremolo.mp3",
+        "size": 49110,
+        "path_in_zip": "mandolin_Fs6_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "F4": [
+      {
+        "file": "mandolin_F4_very-long_piano_normal.mp3",
+        "size": 39079,
+        "path_in_zip": "mandolin_F4_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_F4_very-long_piano_tremolo.mp3",
+        "size": 40647,
+        "path_in_zip": "mandolin_F4_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "F5": [
+      {
+        "file": "mandolin_F5_very-long_piano_normal.mp3",
+        "size": 39706,
+        "path_in_zip": "mandolin_F5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_F5_very-long_piano_tremolo.mp3",
+        "size": 35318,
+        "path_in_zip": "mandolin_F5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "F6": [
+      {
+        "file": "mandolin_F6_very-long_piano_normal.mp3",
+        "size": 40960,
+        "path_in_zip": "mandolin_F6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_F6_very-long_piano_tremolo.mp3",
+        "size": 45349,
+        "path_in_zip": "mandolin_F6_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "G#3": [
+      {
+        "file": "mandolin_Gs3_very-long_piano_normal.mp3",
+        "size": 43468,
+        "path_in_zip": "mandolin_Gs3_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Gs3_very-long_piano_tremolo.mp3",
+        "size": 36885,
+        "path_in_zip": "mandolin_Gs3_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "G#4": [
+      {
+        "file": "mandolin_Gs4_very-long_forte_tremolo.mp3",
+        "size": 45976,
+        "path_in_zip": "mandolin_Gs4_very-long_forte_tremolo.mp3"
+      },
+      {
+        "file": "mandolin_Gs4_very-long_piano_normal.mp3",
+        "size": 41274,
+        "path_in_zip": "mandolin_Gs4_very-long_piano_normal.mp3"
+      }
+    ],
+    "G#5": [
+      {
+        "file": "mandolin_Gs5_very-long_piano_normal.mp3",
+        "size": 30616,
+        "path_in_zip": "mandolin_Gs5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Gs5_very-long_piano_tremolo.mp3",
+        "size": 43154,
+        "path_in_zip": "mandolin_Gs5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "G#6": [
+      {
+        "file": "mandolin_Gs6_very-long_piano_normal.mp3",
+        "size": 40960,
+        "path_in_zip": "mandolin_Gs6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_Gs6_very-long_piano_tremolo.mp3",
+        "size": 45349,
+        "path_in_zip": "mandolin_Gs6_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "G3": [
+      {
+        "file": "mandolin_G3_very-long_forte_tremolo.mp3",
+        "size": 48483,
+        "path_in_zip": "mandolin_G3_very-long_forte_tremolo.mp3"
+      },
+      {
+        "file": "mandolin_G3_very-long_piano_normal.mp3",
+        "size": 29675,
+        "path_in_zip": "mandolin_G3_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_G3_very-long_piano_tremolo.mp3",
+        "size": 35318,
+        "path_in_zip": "mandolin_G3_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "G4": [
+      {
+        "file": "mandolin_G4_very-long_forte_tremolo.mp3",
+        "size": 45035,
+        "path_in_zip": "mandolin_G4_very-long_forte_tremolo.mp3"
+      },
+      {
+        "file": "mandolin_G4_very-long_piano_normal.mp3",
+        "size": 37825,
+        "path_in_zip": "mandolin_G4_very-long_piano_normal.mp3"
+      }
+    ],
+    "G5": [
+      {
+        "file": "mandolin_G5_very-long_piano_normal.mp3",
+        "size": 40020,
+        "path_in_zip": "mandolin_G5_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_G5_very-long_piano_tremolo.mp3",
+        "size": 45035,
+        "path_in_zip": "mandolin_G5_very-long_piano_tremolo.mp3"
+      }
+    ],
+    "G6": [
+      {
+        "file": "mandolin_G6_very-long_piano_normal.mp3",
+        "size": 43781,
+        "path_in_zip": "mandolin_G6_very-long_piano_normal.mp3"
+      },
+      {
+        "file": "mandolin_G6_very-long_piano_tremolo.mp3",
+        "size": 43154,
+        "path_in_zip": "mandolin_G6_very-long_piano_tremolo.mp3"
+      }
+    ]
+  }
+}
